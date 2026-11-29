@@ -1,5 +1,192 @@
 [
  {
+  "id": "2026-11-29-08",
+  "hour": 8,
+  "date": "2026-11-29",
+  "generated": "29.11.2026 17:10",
+  "overview": "Uken preges av diskusjoner rundt AI-boblens potensielle konsekvenser i finansmarkedene og geopolitiske spenninger i Midtøsten som påvirker energimarkedene. Samtidig viser tall fra USA at forbrukerne opprettholder handelen tross stramme budsjetter.",
+  "stories": [
+   {
+    "title": "Advarer mot alvorlige konsekvenser hvis AI-boblen sprekker",
+    "summary": "Analytikere og eksperter frykter at en eventuell korreksjon i kunstig intelligens-sektoren kan få ringvirkninger for bredere finansmarkeder. Sektoren har drevet store deler av børsoppgangen de siste årene.",
+    "why_it_matters": "Dette er avgjørende for norske investorer og globalfinansen på grunn av teknologiaksjenes enorme vekt i indeksene.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Vedvarende uro rundt verdsettelsen av teknologiselskaper kan presse investorer mot sikrere plasseringer og redusere risikoappetitten."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Selskaper som baserer sin vekst på høye forventninger til kunstig intelligens, kan oppleve kapitalinnstramming dersom finansieringskostnadene stiger."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/boers-og-finans/i/mMBB6g/hvis-ai-boblen-sprekker-vil-det-faa-alvorlige-konsekvenser?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "OPEC+ holder produksjonskvotene flate i første kvartal",
+    "summary": "Oljekartellet OPEC+ opprettholder dagens produksjonsnivåer til tross for geopolitisk uro og kapasitetskonflikter. Beslutningen bidrar til å stabilisere råoljeprisene på kort sikt.",
+    "why_it_matters": "Dette påvirker direkte de norske olje- og gassinntektene samt kronekursen.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Uendrede produksjonskvoter kan holde energiprisene stabile, noe som demper inflasjonspresset knyttet til drivstoffkostnader for forbrukere."
+     },
+     {
+      "area": "Kronekurs",
+      "effect": "Stabile oljepriser gir en forutsigbar kontantstrøm for norsk økonomi, noe som kan styrke kronekursen mot internasjonale valutaer."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdEdtT0xObEZ3Qk8zRmU1RmlESHZtdE9xQXI5SXRJaFBVcUtlQ3FqdFJaejVfSnRia0tleHdyZ3ZVdDktY19fZVV4R1ZnYnBWdjBWMUloUmFQMWJ1Z3FkTkszbGVtcnBzWHJZNGw4RGZKSGgwNW5NeGdsUVd2TkNSNWVmLUZoM0dObmN6SnZlMkNiNVdxUnNBOV96T29zUEpJM1lLSVNicjlCU1A5TGNMN0NwOA?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Sparebanktopp frykter at regjeringen vil vingeklippe lokale banker",
+    "summary": "Sparebanken Norges sjef advarer om at kommende politiske grep kan ramme sparebankenes posisjon hardt. Han kaller utviklingen et potensielt nådestøtet for den tradisjonelle bankstrukturen.",
+    "why_it_matters": "Dette berører rammevilkårene for finansnæringen og kredittilgangen i norske regioner.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Offentlige finanser",
+      "effect": "Endrede rammevilkår for regionale banker kan påvirke deres utbyttekapasitet, noe som indirekte berører lokale samfunnsmidler og lag."
+     },
+     {
+      "area": "Konkurranse",
+      "effect": "Strammere reguleringer kan svekke sparebankenes konkurransekraft mot de store gigantenes markedsandeler i personmarkedet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/boers-og-finans/i/5309VK/frykter-for-sparebankenes-fremtid-naadestoetet?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Demokratene vil tette skattehull for amerikanske teknologimilliardærer",
+    "summary": "Amerikanske politikere retter søkelyset mot skatteordninger som har kommet teknologieliten til gode. Forslaget kan føre til økt skattetrykk på formuer knyttet til store aksjeposter.",
+    "why_it_matters": "Dette kan endre kapitalstrømmer og skattemodeller som også inspirerer europeisk politikk.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Regulering",
+      "effect": "Strengere skatteregler for milliardærer kan tvinge frem nedsalg av aksjer for å dekke skattekrav, noe som kan påvirke likviditeten i markedet."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "Økt beskatning av formuer kan bidra til å tette budsjetthull i USA, men kan samtidig øke risikoen for at kapital flyttes ut av landet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFhtSGROLUlZSG1BZFdBYVdfajBocHc1cV9tR0xSOEk5bVU5ZlNpQnlRdjdoMHVLOGJpdXNDMnJaNllkNjFab3F3TlpuV0xsTnRvTHBXX3NQRmJLRVd2d2RsSHBTaWRwWmdWZ2J3RGROd0FKcUk1LWI1S0ttYV93Sk5HWVg?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "USAs største bankkollaps siden 2024 et faktum da United Fidelity Bank blir beslaglagt",
+    "summary": "Amerikanske myndigheter har tatt kontroll over United Fidelity Bank i det som fremstår som landets største bankkollaps på flere år. Hendelsen skaper uro rundt mindre finansinstitusjoners robusthet.",
+    "why_it_matters": "Det setter søkelyset på konsekvensene av høye renter for regionale banker med svakere balanser.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Renter",
+      "effect": "Stramme finansieringsvilkår og høye kapitalkostnader kan fortsette å presse sårbare institusjoner som har store bindinger i illikvide eiendeler."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Frykten for at flere regionale banker skal oppleve problemer, kan skape kortsiktig volatilitet i banksektoren internasjonalt."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC International",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFNMakFiaWlRTE51Q1Juc2RsNE1wOGhhckg0dlkwcTdZc0NHREpiZU92LXRGWkNram90Yi13SEhDVjVHVS1tMXdzMWcxdmFnLUFFOVFLb0JNOEhfYkNlaWh2SGVMWDBMZ1VpRGdERmtDcjF6ZVRmZktYU3B1RkRKeDJGTDRPWjlJM1pneGtkLTJKUW1Ic1N5c0JNTHB4NUhYVDhmddIBqgFBVV95cUxPZEVSbVlaemZRMFlWNVliVV9fZXBDLUVhMEdLbGhoZFNQaFN1Wldsd3prQ01ZRmhzdXAwZm9ONWJ4QnoxRGJIcFFjS1NRaUp0QkFjZGI2VThORk9pUzUxekg2UGJ6MFlqMUJxaFc1bGZLSERxakM2RU9ZNXBlQWVNTXAzb1JWQ0FyVUdBclFHUXJFcEJfbEhSWEl4RkRNaWdqQ1dpeFByRXAtZw?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Britiske husbyggere i storstilt tilbakekjøp av egne aksjer",
+    "summary": "Flere toneangivende britiske boligbyggere velger å bruke store summer på å kjøpe tilbake egne aksjer for å støtte opp om kursen i et krevende marked.",
+    "why_it_matters": "Viser hvordan selskaper i eiendoms- og byggesektoren håndterer lav etterspørsel og høye renter.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Aksjetilbakekjøp kan gi en kunstig støtte til verdsettelsen, men reflekterer samtidig mangel på mer lønnsomme investeringsmuligheter i nybygg."
+     },
+     {
+      "area": "Bolig",
+      "effect": "Lav nybyggingstakt kan opprettholde ubalanser i boligmarkedet på sikt, noe som holder prisene oppe når rentene faller igjen."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWR3cG5nSGIzdGM3RkRNNDNlVzR5WE9rYVMxQjJ4anU4S2k3c1VGWTVLWEcxdFp5X08wRTlXbU5aSkVuenF6aGJuaUlRVWZJZF9fWGJTTjAzR2xBd09tNy1DcFZVNy04b3I4ZG9DXzdoUUI2V1U0cEV2a0puR19qc05pZTE?oc=5",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "USAs forbrukere brukte milliarder på Black Friday",
+    "summary": "Handelsstatistikker viser at amerikanere brukte enorme summer under årets Black Friday, til tross for bekymringer rundt generell kjøpekraft og inflasjon.",
+    "why_it_matters": "Gir en tidlig indikasjon på styrken i det private forbruket før den viktige julehandelen.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Forbrukertrender",
+      "effect": "Høye omsetningstall viser at forbrukerne fortsatt prioriterer handel når varene prises med rabatter."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmQ4UmVJampWWTVTbVRZUXdmOWV3NTJjUmtEandlYjJHMmxUNjVHekdQTzNtR3ktdUZ1WHNtQWV6a1I5ZkkyT0didzczVlhhZHcydnc0V0xjdnRBRzVPMk1RQ0E1bzkyYUItSENJVl8wWlRkYXNWajlsbE1LRmJuTlQtRjhSZTNUemxBSHg0M3FuaDlqdV9ENzQ5Yw?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Pakistan sender tropper til Saudi-Arabia for å styrke forsvaret",
+    "summary": "Pakistan har besluttet å sende militære styrker til Saudi-Arabia for å bidra til landets forsvar etter nylige angrep fra houthi-militsen.",
+    "why_it_matters": "Markerer en opptrapping av de regionale sikkerhetsalliansene i Midtøsten.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Endrede maktbalanser og styrkede forsvarsavtaler kan påvirke stabiliteten i regionen der en stor del av verdens olje utvinnes."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-11-28-08",
   "hour": 8,
   "date": "2026-11-28",
@@ -853,183 +1040,6 @@
      {
       "name": "Aftenposten",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOWczbDhhYmtOVFpqWmtKMUhubV9tTFNPdDhWMTVJOTI3NGJBMVVfSndLQU9IUEJDX0pDWG1qZG1INUtTUXpCQ3NTXzBxQ2hvT0dLVzd6ZnVLd1FDdEdTc0U5b1RwN0FOZ01laDFHSnVnczFJVHhka0dnTlpTYzNyd19Nbi1tMF9hVjhnSjJYTjBFN0MxRXZ4UldLTV8?oc=5",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-11-14-20",
-  "hour": 20,
-  "date": "2026-11-14",
-  "generated": "14.11.2026 23:56",
-  "overview": "Dagens marked preges av teknologiske milepæler som gjenbrukbare raketter og diskusjoner rundt kunstig intelligens, samtidig som tyske budsjettforhandlinger viser høye statlige gjeldsnivåer. Norsk økonomi merker høyt forbruk mot julehandelen og debatt om offentlige støtteordninger.",
-  "stories": [
-   {
-    "title": "SpaceX fanget Starship-rakett: Tekniske milepæler for gjenbrukbare raketter",
-    "summary": "SpaceX har for første gang klart å fange det enorme Starship-romskipet med mekaniske armer ved oppskytingstårnet etter en testflyging. Dette markerer et stort skritt fremover i Elon Musks visjon om å utvikle fullt gjenbrukbare rakettsystemer for fremtidig romfart.",
-    "why_it_matters": "Betyr potensielt drastisk lavere oppytingskostnader for satellitter og last, noe som vil endre den kommersielle romfartsindustrien globalt.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Reduserte kostnader for oppskyting kan gi romfartsleverandører og teknologiselskaper økte marginer og nye forretningsmuligheter."
-     },
-     {
-      "area": "Teknologi",
-      "effect": "Full gjenbrukbarhet kan fremskynde utplasseringen av kommersielle satellittnettverk og endre konkurranselandskapet for romfartstjenester."
-     },
-     {
-      "area": "Geopolitikk",
-      "effect": "Sikardere og billigere tilgang til bane rundt jorden kan øke den strategiske konkurransen om rombasert infrastruktur og forsvar."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/yz3vvx/elon-musks-spacex-rakett-tilbake-paa-jorden?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "VG",
-      "url": "https://www.vg.no/nyheter/i/R1RG08/spacex-landet-romskip-uten-landingsbein-det-er-helt-utrolig?utm_medium=rss",
-      "paywall": false
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/spacex-carries-out-first-ever-spaceship-capture/a-79950275?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Tysklands statsbudsjett for 2027 viser rekordmye gjeld og høye utgifter",
-    "summary": "Det tyske statsbudsjettet for 2027 på enorme 561 milliarder euro er endelig ferdigforhandlet og klart for avstemning i parlamentet. Budsjettet bærer preg av store låneopptak for å dekke økte prioriteringer innen forsvar, infrastruktur og sosial utjevning.",
-    "why_it_matters": "Tysklands finanspolitikk setter standarden for hele EU og kan påvirke europeisk renteutvikling og økonomisk vekst.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Offentlige finanser",
-      "effect": "Økt statlig låneopptak fra Europas største økonomi kan leggepress på europeiske obligasjonsrenter og endre kapitalmarkedenes prising."
-     },
-     {
-      "area": "Handel",
-      "effect": "Høyere tysk offentlig etterspørsel etter infrastruktur og forsvar kan gi økt eksport for europeiske og norske underleverandører."
-     },
-     {
-      "area": "Regulering",
-      "effect": "Stramme budsjetter og store gjeldsbyrder kan tvinge fram nye debatter om EUs finanspolitiske regler og budsjettdisiplin."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/germany-s-2027-budget-a-record-%E2%82%AC561-billion-and-a-mountain-of-debt/a-79943216?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Spår tidenes norske julehandel til tross for trangere tider",
-    "summary": "Ferske prognoser anslår at nordmenn i snitt vil bruke om lag 27.000 kroner hver på årets julehandel. Samtidig viser andre tall at nordmenn sparer betydelige summer månedlig, noe som vitner om et delt husholdningsmarked.",
-    "why_it_matters": "Viktig temperaturmåler på norsk konsumadferd og detaljhandel i en periode med høye renter og pressede husholdningsbudsjetter.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Forbrukere",
-      "effect": "Høyt forbruk i julemånedene viser at mange husholdninger har opprettholdt kjøpekraften til tross for det historiske rentetrykket."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Sterk julehandel kan redde årsresultatet for pressede detaljhandelsbedrifter og kjøpesentre som sliter med økte driftskostnader."
-     },
-     {
-      "area": "Inflasjon",
-      "effect": "Høy etterspørsel etter varer og tjenester mot slutten av året kan bidra til å holde prisveksten oppe og utsette Norges Banks rentenedsettelser."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/naeringsliv/i/z0LBE5/spaar-tidenes-julehandel?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "E24",
-      "url": "https://e24.no/norsk-oekonomi/i/EboOpa/sparer-25-000-i-maaneden-sett-pengene-der-du-ikke-ser-dem?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Reguleringsmyndigheter gransker strømstøtten til næringslivet",
-    "summary": "Reguleringsmyndigheten for energi undersøker nå om bedrifter som mottar strømstøtte faktisk videresender fordelene til husholdningene eller om ordningen fungerer etter hensikten. Myndighetene mener det er helt naturlig å gå etterseffekten av ordningen i sømmene.",
-    "why_it_matters": "Avdekker mulige utilsiktede konsekvenser av statlige krisetiltak og kan føre til endringer i fremtidige energisubsidier.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Offentlige finanser",
-      "effect": "Strengere kontroll med strømstøtten kan avdekke ineffektiv bruk av statlige midler og redusere statens utgifter til subsidier."
-     },
-     {
-      "area": "Konkurranse",
-      "effect": "Bedrifter som har nytt godt av rause støtteordninger uten å dele med forbrukerne, kan risikere politisk press og endrede rammevilkår."
-     },
-     {
-      "area": "Energi og råvarer",
-      "effect": "Tydeligere regler for energistøtte kan påvirke hvordan kraftintensive bedrifter priser sine varer til sluttkunden."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/energi-og-klima/i/wdEBwA/sjekker-stroemstoette-til-bedrifter-naturlig-at-vi-ser-paa-dette?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "USAs luftfartsmyndigheter rammet av omfattende teknologistans",
-    "summary": "En utdatert kobbertråd og aldrende teknologi pekes på som den mulige årsaken til at over 15.000 flygninger i USA ble forsinket eller innstilt fredag. Flytrafikken har nå begynt å gjenopptas, men hendelsen har satt søkelyset på sårbar kritisk infrastruktur.",
-    "why_it_matters": "Illustrerer hvor sårbare moderne samfunn er for svikt i foreldede teknologiske systemer.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Infrastruktur og samfunnssikkerhet",
-      "effect": "Hendelsen viser at store vestlige økonomier har et etterslep i vedlikeholdet av kritisk digital og fysisk infrastruktur som må utbedres."
-     }
-    ],
-    "sources": [
-     {
-      "name": "NRK",
-      "url": "https://www.nrk.no/nyheter/flystansen-i-usa_-bytting-av-kabel-mulig-arsak-1.18082036",
-      "paywall": false
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/14/us-flights-resume-after-ageing-technology-blamed-for-outage?traffic_source=rss",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Zelenskyj: USA har spilt ut idé om at Ukraina kan avstå Donbas for Nato-medlemskap",
-    "summary": "Ukrainas president Volodimir Zelenskyj opplyser at USA har vurdert en modell der Ukraina avstår territorium i Donbas i bytte mot Nato-medlemskap. Amerikanske tjenestepersoner bekrefter ikke detaljene direkte, men opplyser at mange ideer diskuteres.",
-    "why_it_matters": "Dette representerer et potensielt skifte i diplomatiske og sikkerhetspolitiske diskusjoner rundt en fremtidig fredsslutning i Europa.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk og sikkerhet",
-      "effect": "Diskusjoner om landbytte for sikkerhetsgarantier kan endre grunnlaget for fremtidige forhandlinger mellom Russland og Vesten."
-     }
-    ],
-    "sources": [
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2l312ylqo?at_medium=RSS&at_campaign=rss",
       "paywall": false
      }
     ]
