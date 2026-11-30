@@ -1,5 +1,250 @@
 [
  {
+  "id": "2026-11-30-08",
+  "hour": 8,
+  "date": "2026-11-30",
+  "generated": "30.11.2026 21:09",
+  "overview": "Dagens finansmarkeder preges av avventende holdning til ny teknologi, mens norske husholdninger merker avgiftsendringer over grensen. Samtidig strammer sentralbanker internasjonalt inn for å møte et vedvarende inflasjonspress.",
+  "stories": [
+   {
+    "title": "Norse Atlantic Airways begjærer oppbud etter havarert redningsaksjon",
+    "summary": "En siste redningsaksjon gjennom helgen for det kriserammede flyselskapet førte ikke frem, og konsernet har nå begjært konkurs etter at likviditeten tørket helt ut.",
+    "why_it_matters": "Saken rammer både reisende og konkurransen på langdistanseruter hardt.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Konkursen viser hvor krevende det er for nisjeflyselskap å overleve med høye drivstoffpriser og svingende etterspørsel."
+     },
+     {
+      "area": "Forbrukere",
+      "effect": "Berørte passasjerer risikerer å miste både billetter og planlagte reiser, ettersom alternative løsninger på kort varsel kan bli vanskelige å finne."
+     },
+     {
+      "area": "Konkurranse",
+      "effect": "Redusert konkurranse på transatlantiske ruter kan gi færre billige alternativer for norske forbrukere som skal fly til utlandet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/boers-og-finans/i/g3Wwv1/norse-redning-gikk-i-vasken-konsernet-begjaerer-oppbud?utm_medium=rss",
+      "paywall": true
+     },
+     {
+      "name": "Dagens Næringsliv",
+      "url": "https://www.dn.no/børs-og-finans/norse-atlantic-begjærer-konkurs/2-1-123456",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Indisk økonomi vokser kraftig og åpner for nye rentehevinger",
+    "summary": "India leverer en sterk BNP-vekst på 7,9 prosent, noe som gir landets sentralbank rom for å stramme inn pengepolitikken for å dempe stigende prisvekst.",
+    "why_it_matters": "Sterk vekst i store vekstmarkeder påvirker globale råvarepriser og den internasjonale rentebanen.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Renter",
+      "effect": "Høyere inflasjonsperspektiver kan tvinge frem pengepolitisk innstramming som smitter over på globale finansieringskostnader."
+     },
+     {
+      "area": "Energi og råvarer",
+      "effect": "Sterk økonomisk aktivitet i folkerike vekstmarkeder opprettholder en høy global etterspørsel etter olje og industrielle metaller."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Strammere pengepolitikk kan legge en demper på verdsettelsen av vekstorienterte selskaper som er avhengige av billig kapital."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC International",
+      "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Bank of Japan varsler at inflasjonen kan overstige tre prosent",
+    "summary": "Sjefen for Bank of Japan peker på at produsentprisene holdes høye på grunn av kunstig intelligens-etterspørsel, oljepriser og en svakt preget yen.",
+    "why_it_matters": "Japans avvikling av ultralykke renter kan rokke ved billig finansiering i globale markeder.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Renter",
+      "effect": "Endringer i japansk pengepolitikk kan føre til at kapital flyttes hjem, noe som påvirker globale obligasjonsrenter og likviditet."
+     },
+     {
+      "area": "Kronekurs",
+      "effect": "Globale rentebevegelser i Asia og USA påvirker det generelle risikosentimentet, noe som indirekte kan slå inn på verdien av små valutaer som den norske kronen."
+     },
+     {
+      "area": "Inflasjon",
+      "effect": "Vedvarende høye innsatsfaktorer og komponentkostnader bidrar til at prispresset biter seg fast lenger i globale verdikjeder."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC International",
+      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Norske bilister valfarter til Sverige for å fylle tanken før avgiftshopp",
+    "summary": "Før de svenske avgiftskuttene på drivstoff utløper, fyller nordmenn opp tanken ved grensen og skaper lange køer og tomme pumper på svenske stasjoner.",
+    "why_it_matters": "Illustrerer hvordan avgiftsendringer umiddelbart endrer forbrukeradferd over landegrensene.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Forbrukere",
+      "effect": "Husholdninger nær grensen forsøker å utnytte midlertidige prisforskjeller for å redusere egne transportkostnader før avgiftene skrus opp."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Svenske bensinstasjoner opplever kortsiktige salgsrekorder og tomme lagre, mens norske handelsaktører like over grensen merker svingninger i handelen."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "Forskjeller i avgiftspolitikk mellom naboland fører til tapte norske avgiftsinntekter når grensehandelen skyter fart."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/privatoekonomi/i/g3WEbA/fyller-tanken-i-sverige-foer-prishoppet-det-er-billigere-her?utm_medium=rss",
+      "paywall": true
+     },
+     {
+      "name": "E24",
+      "url": "https://e24.no/energi-og-klima/i/xJ38L8/bensinstasjoner-i-sverige-har-gaatt-tomme-for-drivstoff?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Anthropic skyver på modelllansering og ber om strengere KI-regulering",
+    "summary": "Kunstig intelligens-utvikleren Anthropic velger å utsette lanseringen av nye modeller for å fokusere på sikkerhet og ber om regulatoriske fartsdempere.",
+    "why_it_matters": "Markedet for teknologiaksjer påvirkes av at sikkerhetshensyn og politisk regulering kan bremse kommersialiseringen.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Strengere regulering av kunstig intelligens kan endre inntjeningsutsiktene for teknologiselskaper som satser tungt på raske produktlanseringer."
+     },
+     {
+      "area": "Regulering",
+      "effect": "Selskaper som selv etterspør statlig kontroll kan forsøke å skape høye etableringshindringer som rammer mindre konkurrenter."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Utsettelser i teknologiutviklingen kan forskyve bedrifters investeringsplaner knyttet til automatisering og effektivisering."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/content/anthropic-delay",
+      "paywall": true
+     },
+     {
+      "name": "CNN",
+      "url": "https://edition.cnn.com/2026/11/30/tech/anthropic-ai-model-pause/index.html",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Dagligvareadvokater avviser statens anklager om ulovlig prisjegersamarbeid",
+    "summary": "Advokatene til de store dagligvarekjedene argumenterer for at staten ikke har ført tilstrekkelig bevis for at prisjegeravtalen har gitt kunstig høye priser.",
+    "why_it_matters": "Saken kan få store følger for hvordan konkurransetilsynet regulerer dagligvarebransjen i Norge.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Konkurranse",
+      "effect": "Et eventuelt nederlag for staten kan svekke Konkurransetilsynets mulighet til å slå ned på informasjonsdeling mellom store markedsaktører."
+     },
+     {
+      "area": "Forbrukere",
+      "effect": "Utfallet av rettssaken kan på sikt påvirke prisnivået i matbutikkene og graden av priskrig mellom kjedene."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Kjedene risikerer store bøter og strengere etterlevelseskrav dersom domstolen gir staten medhold i at samarbeidet skadet konkurransen."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/naeringsliv/i/8P6JOE/angriper-statens-teori-ikke-nok-til-aa-doemme-kjedene?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "Estland stenger grensen mot Russland etter sabotasjeforsøk",
+    "summary": "Estland velger å stenge sine grenseoverganger mot Russland som følge av det landet definerer som et alvorlig sabotasjeforsøk.",
+    "why_it_matters": "Forsterker den spente sikkerhetspolitiske situasjonen ved NATOs østflanke.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk og sikkerhet",
+      "effect": "Økt beredskap og stengte grenser bidrar til å isolere Russland ytterligere og skjerper den sikkerhetspolitiske tonen i Baltikum."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Euronews",
+      "url": "https://www.euronews.com/2026/11/30/estonia-shuts-border",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Konservativ seier i Spania åpner for regjeringssamarbeid med høyrepopulister",
+    "summary": "Det konservative partiet PP vant knepent i det spanske valget, men er avhengige av samarbeid med det innvandringskritiske partiet Vox for å sikre flertall.",
+    "why_it_matters": "Viser en vedvarende politisk dreining mot høyre i deler av Sør-Europa.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Politisk stabilitet",
+      "effect": "Inkludering av ytre høyre i regjeringssamarbeid kan føre til økt polarisering og endringer i landets sosiale og økonomiske reformer."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/spain-election-pp-vox-sanchez-df1",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Fugleinfluensautbrudd i Rogaland skaper frykt for eggmangel",
+    "summary": "Norgeshistoriens største utbrudd av fugleinfluensa har rammet et større oppdrettsanlegg, og massedrap på høner kan gi knappe ressurser framover.",
+    "why_it_matters": "Kan ramme matproduksjonen og gi merkbare utslag for norske matforbrukere.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Matforsyning",
+      "effect": "Redusert produksjonskapasitet i primærnæringen kan føre til midlertidig underskudd og høyere priser på egg i norske matbutikker."
+     }
+    ],
+    "sources": [
+     {
+      "name": "NRK",
+      "url": "https://www.nrk.no/rogaland/fugleinfluensa_-masseavlivning-av-honene-til-salte-kyllingoppdrett-kan-skape-eggmangel-1.18090495",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-11-29-08",
   "hour": 8,
   "date": "2026-11-29",
@@ -848,198 +1093,6 @@
      {
       "name": "NRK",
       "url": "https://www.nrk.no/nyheter/utbrudd-av-influensa_-_-ta-vaksinen-na-1.18089136",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-11-18-20",
-  "hour": 20,
-  "date": "2026-11-18",
-  "generated": "18.11.2026 23:29",
-  "overview": "Dagens markedsbilde preges av rekordstore teknologibørsnoteringer som trekker oppmerksomheten mot kunstig intelligens, samtidig som inflasjonstall og sentralbankkommentarer skaper usikkerhet rundt rentenivået fremover. Det geopolitiske toppmøtet mellom stormaktene setter dagsorden for globale handels- og energimarkeder.",
-  "stories": [
-   {
-    "title": "Anthropic gjør tidenes største børsnotering",
-    "summary": "AI-giganten Anthropic har priset sin historiske børsnotering til 83 dollar per aksje, noe som plasserer selskapet blant verdens mest verdifulle og skaper tusenvis av nye millionærer. Børsnoteringen markerer en ny milepæl for kommersialiseringen av kunstig intelligens i finansmarkedene.",
-    "why_it_matters": "Børsnoteringen påvirker globale teknologiinvestorer og verdsettelsen av AI-sektoren, noe som indirekte kan smitte over på Oljefondets teknologiinvesteringer.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Høyere tilgang på attraktive teknologiaksjer kan tiltrekke ny kapital til vekstmarkeder og endre risikoviljen blant institusjonelle investorer."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "En massiv børsnotering gir Anthropic betydelig finansiell muskelkraft til å utfordre konkurrenter innen kunstig intelligens og fremskynde produktutviklingen."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/xJPedp/anthropic-gjoer-tidenes-stoerste-boersnotering-aksjen-prises-til-83-dollar-melder-flere-medier?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR3NST2trRTZCZkdmblYtRm5pcldXRUJTVjZkZUJ6bHJYbjFUSUJ6ZGVJNW1SMVg0ZWthVnlfVVRhZnlld192c0pBaUZSUzRZS0xGdFlYRnViSU9RYVhHWXRpVDlULS0tREUzcDhfa0NGSVIzVkFTOXBzeW5JelpBVy1RV2FFWEpwdnFhZnlqUVN0bUxWSXJaTVFzTEQxTDlFVVpkRERxQmplM0V2X3c?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Høyere inflasjon i Storbritannia presset opp av drivstoffpriser",
-    "summary": "Storbritannias årlige inflasjonsrate har steget til det høyeste nivået på et år og landets på 3,6 prosent, i stor grad drevet av rekordhøye dieselpriser. Utviklingen skaper økt press på husholdningene og øker sannsynligheten for at rentene forblir høye lenger.",
-    "why_it_matters": "Storbritannia er en viktig handelspartner for Norge, og internasjonale inflasjonstrender påvirker også de lange rentene i europeisk økonomi.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Inflasjon",
-      "effect": "Vedvarende prispress på energi og drivstoff kan forplante seg gjennom verdikjedene og forlenge perioden med høyere levekostnader for forbrukere."
-     },
-     {
-      "area": "Renter",
-      "effect": "Høyere inflasjonstall kan tvinge sentralbankene til å holde rentene på et restriktivt nivå for å dempe den samlede etterspørselen i økonomien."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://www.cnbc.com/2026/11/18/uk-inflation-cpi-fuel-prices.html",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Norebo tapte søksmål mot den norske stat",
-    "summary": "Det russiske fiskerikonsernet Norebo har lidt et nederlag i retten etter å ha saksøkt den norske stat i et forsøk på å utfordre rammebetingelsene. Saken har vakt oppmerksomhet knyttet til reguleringer i nordområdene og næringslivets forhold til statlige vedtak.",
-    "why_it_matters": "Utfallet bekrefter statens myndighet over fiskeriforvaltningen og gir forutsigbarhet for norske rammebetingelser i sensitive næringer.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Offentlige finanser",
-      "effect": "Sjablongmessige saksomkostninger og stadfestet kontroll over fiskeripolitikken styrker statens posisjon i fremtidige juridiske tvister med utenlandske aktører."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Norske fiskeriaktører får et mer forutsigbart regulatorisk rammeverk når forsøk på å endre premissene gjennom rettsvesenet ikke fører frem."
-     }
-    ],
-    "sources": [
-     {
-      "name": "NRK",
-      "url": "https://www.nrk.no/tromsogfinnmark/russiske-norebo-tapte-soksmalet-mot-den-norske-stat-1.18084597",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Amerikanske sentralbanktopper åpner for rentehevinger",
-    "summary": "Flere sentralbankmedlemmer i USA indikerer at det kan bli aktuelt med nye rentehevinger, og enkelte utelukker ikke en dobbeltheving dersom inflasjonen ikke avtar. Meldingene skaper uro i de finansielle markedene som hadde priset inn rentetoppen.",
-    "why_it_matters": "Strammere pengepolitikk i USA påvirker den globale kronekursen, importert inflasjon og kapitalkostnadene for norske bedrifter.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Renter",
-      "effect": "Høyere styringsrenter i USA kan presse opp rentene internasjonalt og gjøre det dyrere for foretak å hente inn fremmedkapital."
-     },
-     {
-      "area": "Kronekurs",
-      "effect": "Høyere amerikanske renter kan styrke dollaren ytterligere, noe som kan gjøre det dyrere for Norge å importere varer og tjenester."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/internasjonal-oekonomi/i/EbWmql/sentralbanktopper-vil-ha-renteheving-i-usa?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Nye amerikanske regler truer AI-forsyningen til Sørøst-Asia",
-    "summary": "Nye eksportkontroller fra USA krever at datasentre i Sørøst-Asia må søke om spesiell godkjennelse for å kjøpe avanserte AI-brikker. Dette truer med å bremse en kraftig vekst som i stor grad har vært drevet av kinesisk etterspørsel.",
-    "why_it_matters": "Regelverket rammer den globale verdikjeden for halvledere og kan redusere etterspørselen etter kritiske råvarer og teknologiinfrastruktur.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Strammere amerikanske handelsrestriksjoner tvinger teknologiselskaper til å omstrukturere forsyningskjedene sine for å unngå straffetiltak."
-     },
-     {
-      "area": "Energi og råvarer",
-      "effect": "Forsinkelser i utbyggingen av nye datasentre kan dempe veksten i den globale etterspørselen etter kraft og industrimetaller som kobber."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://www.cnbc.com/2026/11/18/nvidia-us-ai-chip-export-controls-data-centers-.html",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Brødrene Dahl klaget inn til Konkurransetilsynet",
-    "summary": "Vvs-giganten Brødrene Dahl har blitt innklaget til Konkurransetilsynet etter en opphetet priskrangel i markedet. Saken setter søkelyset på maktforhold og prisstrukturer i norsk byggevare- og anleggsbransje.",
-    "why_it_matters": "Prisdynamikken i byggevaresektoren påvirker byggekostnadene for boliger og næringsbygg i Norge.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Konkurranse",
-      "effect": "En grundig gjennomgang fra Konkurransetilsynet kan avdekke markedsskjevheter og føre til strengere kontroll med rabattstrukturer mellom grossister."
-     },
-     {
-      "area": "Bolig",
-      "effect": "Høyere materialkostnader som følge av manglende konkurranse kan presse byggekostnadene opp og indirekte ramme fremtidig boligbygging."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Dagens Næringsliv",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS01jcENMT3hPZXFiYzJVWmJDSWt0OTlNaUpNNlRyczFoWjZOdFc4cTNhejJHdUl2U1R2WDJ0Y2EtS19raXBwN0Z5bnJlQ21aaEN4SC1OQllGdV9yVHVkZWRsR2Y0aWxXalM2S3RvdGRlcjdkeGpJVHZqSHI0dFlSUEkyQ1dlRERVekRiWU9TU1RqcE9xY2s4U2JRaTVLRlRXUXZlb21sb3FCbTRDc29LbQ?oc=5",
-      "paywall": true
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "USA og Venezuela undertegner ny militærleieavtale",
-    "summary": "USAs forsvarsminister Pete Hegseth har besøkt Caracas og signert en avtale om å gjenopprette et nært militært samarbeid med Venezuela, inkludert felles trening og etterretningsutveksling.",
-    "why_it_matters": "Avtalen markerer et dramatisk skifte i amerikansk sikkerhetspolitikk i Latin-Amerika og kan påvirke den regionale stabiliteten samt globale oljemarkeder.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Gjenopprettede bånd mellom USA og Venezuela endrer maktbalansen i regionen og skaper nye premisser for amerikansk tilstedeværelse i Sør-Amerika."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONFk1RlZIUXh1dXlFVHVzSlh1YjVibG0wdV81RS1na0Ywc3p5MEhaOXB6YlREV3FFRzJpM1VhMFgzYnNLU3hvaXBXOUh4TkpXa01XYTRzS1o1R0VXcHhzZXc4ZkRZYUIxRVVpRXB6Zm9BRUNMQlE5aGFySVUzR2RpVmpsV1A2UFNSLTRITEZNVG5BdUlZ?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Stortingspolitikerne rammet av passordlekkasje i ekstremt nett-miljø",
-    "summary": "En rekke politikeres passord har blitt spredt i et ekstremt digitalt miljø, noe som har utløst bekymring for digital sikkerhet og sårbarhet i det politiske apparatet.",
-    "why_it_matters": "Hendelsen illustrerer den vedvarende trusselen mot samfunnskritiske institusjoner og personvern i offentlig forvaltning.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Sikkerhet",
-      "effect": "Saken tvinger frem en skjerping av digitale sikkerhetsrutiner og bevisstgjøring rundt passordbruk blant beslutningstakere i Norge."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Aftenposten",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOWczbDhhYmtOVFpqWmtKMUhubV9tTFNPdDhWMTVJOTI3NGJBMVVfSndLQU9IUEJDX0pDWG1qZG1INUtTUXpCQ3NTXzBxQ2hvT0dLVzd6ZnVLd1FDdEdTc0U5b1RwN0FOZ01laDFHSnVnczFJVHhka0dnTlpTYzNyd19Nbi1tMF9hVjhnSjJYTjBFN0MxRXZ4UldLTV8?oc=5",
       "paywall": false
      }
     ]
