@@ -1,5 +1,209 @@
 [
  {
+  "id": "2026-12-02-20",
+  "hour": 20,
+  "date": "2026-12-02",
+  "generated": "02.12.2026 16:34",
+  "overview": "Dagens markedsbilde preges av oppdaterte arbeidsmarkedstall, reguleringspress mot teknologi giganter og varsler om strammere energiforsyning. Sentralbankene og investorer følger nøye med på den videre den inflasjons- og renteutviklingen globalt.",
+  "stories": [
+   {
+    "title": "NVE advarer: Strømprisene kan bli brutalt høye i Sør-Norge",
+    "summary": "Norges vassdrags- og energidirektorat (NVE) krever nå ekstra rapportering fra kraftbransjen i Sør-Norge som følge av svært lave vannmagasiner. Det varsles om at strømprisene kan bli uvanlig høye i tiden fremover dersom situasjonen vedvarer.",
+    "why_it_matters": "Svært høye strømpriser rammer både norske husholdningers kjøpekraft og kraftkrevende industri hardt.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Forbrukere",
+      "effect": "Høyere strømpriser reduserer den disponible inntekten for husholdningene og demper den private etterspørselen i handels- og tjenestesektoren."
+     },
+     {
+      "area": "Energi og råvarer",
+      "effect": "Knappe vannmagasiner presser spotprisene på kraft oppover og øker sannsynligheten for midlertidige pristoppene gjennom vintermånedene."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Kraftkrevende industri kan oppleve vesentlig redusert lønnsomhet og svekket konkurransekraft internasjonalt som følge av økte produksjonskostnader."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/energi-og-klima/i/536L6b/nve-tar-grep-stroemprisene-kan-bli-brutalt-hoeye?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Nvidia under press i Kongressen om eksportkontroll og brikke-omdirigering",
+    "summary": "Nvidias toppsjef og øverste juridiske rådgiver må tåle tøffe spørsmål fra amerikanske lovgivere angående overholdelse av eksportregler og påstander om at avanserte brikker har blitt omdirigert til Kina.",
+    "why_it_matters": "Strengere regulering og politisk press mot teknologigigantene kan ramme den globale halvlederindustrien og påvirke brede aksjeindekser.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Økt regulatorisk risiko kan skape større volatilitet i teknologisektoren og presse verdsettelsen av selskaper med høy eksponering mot det kinesiske markedet."
+     },
+     {
+      "area": "Regulering",
+      "effect": "Skjerpede amerikanske eksportkontroller kan tvinge teknologiselskaper til å omstrukturere forsyningskjedene sine og øke kostnadene for etterlevelse."
+     },
+     {
+      "area": "Geopolitikk",
+      "effect": "Teknologihandelen blir et stadig tydeligere verktøy i stormaktsrivaliseringen, noe som kan føre til langvarig fragmentering av det globale markedet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzVQVUUwb2gxSzU0dzJWMk5ma2JqYWtrVzV0dnVYOU5DaFB3RHZQUnhLQ3ZhMVI3X055Q1ZPR2Q2aTFvSV9nUDdCYXVKLVhJQVdpcWo5NUh0dkxpcGN5X0ZvdkJ1Y0l6R0o5ZkpVS2JOdTFDU2lNMEJWWUJaVHZCT2RaQy05MzZJWm8xc3FMdjRheVQ0d3hnZFpMT05iWi1HM2VNQ1J1NHphZ1dBNU5maGlIR2c?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORlc5dVlLcGtrRDVXSFZXQlJ1amUtUXo4Skg1Z3pfR09TVjZpOFVRYld3RVUxanRENlBwZERwamxzZHVzaFhBSlkyR0lCWUZTZFV2UEhVanJjNFJLZUFtNjhoVzVIUjJuVWRBLXRoZFhCN3RveXljQmU4emJSd3ljWEs1MUlIYTNOVlRpWHp6U3g4aDl6QlIwS1MzaGJxajRDWFhfazIyeTdIVjRtM0tXQ3VGMTFMT3NCY2gzbVVsMWRXcmVS?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Stabil jobbvekst i amerikansk privat sektor før viktige jobbtall",
+    "summary": "Ferske tall viser at private selskaper i USA la til 76 000 arbeidsplasser i november, noe som var ganske i tråd med markedets forventninger forut for den offisielle arbeidsmarkedsrapporten.",
+    "why_it_matters": "Arbeidsmarkedstallene gir sentralbanken viktige holdepunkter for den videre rentebanen i verdens største økonomi.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Renter",
+      "effect": "Et moderat, men stabilt arbeidsmarked reduserer sannsynligheten for akutte rentekutt fra Federal Reserve og holder lange renter på et stabilt nivå."
+     },
+     {
+      "area": "Arbeidsmarked",
+      "effect": "Lavere ansettelsestakt enn under boomen viser at lønns- og prispresset i amerikansk økonomi gradvis kjøler seg ned mot mer bærekraftige nivåer."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Forutsigbare makrotall kan dempe frykten for en brå økonomisk resesjon og gi bedre investortillit i de brede aksjemarkedene."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC International",
+      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Australia opplever svakere vekst og lavest BNP-tall på over ett år",
+    "summary": "Oekonomiske tall fra Australia viser at veksten avtok til 1,9 prosent i tredje kvartal, noe som er svakere enn ventet og skaper hodebry for sentralbankens videre pengepolitikk.",
+    "why_it_matters": "Svekket vekst i nøkkeløkonomier utenfor vesten påvirker globale råvarepriser og etterspørselen etter internasjonale investeringer.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Renter",
+      "effect": "Svakere veksttall gjør det vanskeligere for sentralbanken å forsvare ytterligere rentehevinger i forsøket på å kvele den gjenstående inflasjonen."
+     },
+     {
+      "area": "Energi og råvarer",
+      "effect": "Lavere økonomisk aktivitet i råvaretunge markeder kan dempe den internasjonale etterspørselen etter industrimetaller og fossile brensler."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC International",
+      "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Business Insider kutter en fjerdedel av arbeidsstokken på grunn av AI",
+    "summary": "Medieselskapet Business Insider kutter 25 prosent av de ansatte i et forsøk på å tilpasse seg en ny hverdag der kunstig intelligens fundamentalt endrer netttrafikken.",
+    "why_it_matters": "Utviklingen illustrerer hvordan kunstig intelligens raskt forandrer forretningsmodeller og rammer tradisjonelle næringer hardt.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Arbeidsmarked",
+      "effect": "Økt automatisering gjennom kunstig intelligens fører til strukturelle endringer og kutt i hvitstripe- og kontorjobber innen media og digital markedsføring."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Mediebedrifter må finne nye inntektsstrømmer når tradisjonelle søkemotorer og AI-verktøy reduserer den organiske trafikken til redaksjonelle nettsider."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSll6a2dtQW1HTEExUHFyUUZVMkExM3U5ZFhaSzhOQ050NVdLUmdTM0RLLUlUWWZBeEFEaWV2VmNOLWJSS1FsUkR4OWMycnlmVWxIUHptdldFR3B1TlQ1bEN6dTZubkN4MTduMzd4WWtlR19nbE9MbWJMWVpvbVhHa0hfMXBHZU1kZDVLZm5KeXphX0RubEI0bGxiSFJ4Q2FvcGdsY2xxcGk0VmNaSkE3MXNR?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Arbeidstakere merker ikke prisveksten selv om reallønnen har steget",
+    "summary": "Statistikk viser at nordmenn har fått nesten fire prosent bedre råd de siste to årene, men folk flest sitter likevel igjen med følelsen av at privatøkonomien har blitt strammere.",
+    "why_it_matters": "Forskjellen mellom makroøkonomisk vekst og den subjektive opplevelsen av økonomien har stor betydning for forbrukernes tillit og forbruksmønster.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Forbrukere",
+      "effect": "Manglende tillit til egen kjøpekraft gjør at husholdningene holder igjen på forbruket til tross for reell inntektsvekst på sikt."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "Politikere og sentralbankfolk må ta hensyn til at befolkningens opplevde økonomiske stress skiller seg fra de faktiske statistiske målingene."
+     }
+    ],
+    "sources": [
+     {
+      "name": "NRK",
+      "url": "https://www.nrk.no/rogaland/xl/skattelistene-2025_-folk-flest-har-fatt-betre-rad_-merkar-dei-det_-1.18082654",
+      "paywall": false
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "USAs administrasjon advarer om fare for ukontrollert eskalering i Ukraina-krigen",
+    "summary": "Amerikanske myndigheter advarer om at risikoen for en utvidelse av krigen i Ukraina er reell og bringer med seg store sikkerhetspolitiske farer for hele Europa.",
+    "why_it_matters": "Økt geopolitisk spenning påvirker europeisk sikkerhet og skaper uforutsigbarhet for finansmarkedene.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Forhøyet risiko for direkte sammenstøt mellom Russland og Nato skaper økt usikkerhet rundt stabiliteten i det europeiske kontinentet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSm1pZktKV1lNMDBzcTdRNFBvLW1IVnNsaEE0V1BQb3lad00xeGRsQS00Nl8zT212NFRHLXFBcW5hSzJiUGJmemFGbU52ZDZPWmNTcmRZMEdBamlWdXJHU1pYN3FuRS0yWEsxaUduR3l6MmZxZlV0SS1YNDlxd0dyY253cDN5eHY3S1FNMS1WVFdQLTF4M0x6dDdnSkIzNEN6NTMzdzdDalBNVDNpaTJNNnBxemZDUQ?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Nord-Korea og Kina lover tettere samarbeid i historisk møte",
+    "summary": "Nordkoreanske og kinesiske ledere har under et felles møte avtalt å styrke de bilaterale båndene og gjøre samarbeidet til en utenrikspolitisk topprioritet.",
+    "why_it_matters": "Endrede maktforhold i Asia kan endre sikkerhetsbalansen og påvirke den globale handelsflyten.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Tettere bånd mellom Beijing og Pyongyang utfordrer den vestlige sikkerhetsarkitekturen i Asia og øker spenningen i regionen."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC International",
+      "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-02-08",
   "hour": 8,
   "date": "2026-12-02",
@@ -910,221 +1114,6 @@
      {
       "name": "Associated Press",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-11-28-08",
-  "hour": 8,
-  "date": "2026-11-28",
-  "generated": "28.11.2026 17:07",
-  "overview": "Dagens økonomiske landskap preges av en historisk konkurs i flybransjen og ny bankuro i USA, samtidig som geopolitiske spenninger og energipriser legger press på globale markeder. I Norge fortsetter debatten rundt statsbudsjettets innvirkning på Norges Banks rentebane.",
-  "stories": [
-   {
-    "title": "Norse-konkurs: Gjeld på 6,3 milliarder og krass kritik",
-    "summary": "Flyselskapet Norse har gått konkurs med en samlet gjeld på 6,3 milliarder kroner. Selskapet har i tillegg møtt kraftig kritikk for å ha tilbudt et betalingsalternativ like før kollapsen som reduserte forbrukerrettighetene til de reisende.",
-    "why_it_matters": "Saken illustrerer de ekstreme utfordringene langdistanseflyselskaper møter i dagens marked, og rammer både kreditorer og lojale kunder hardt.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Konkursen kan påføre underleverandører og samarbeidspartnere store tap på grunn av utestående fordringer."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Strandede passasjerer risikerer å miste både billetter og innbetalte beløp dersom de ikke får dekket kravene sine gjennom reiseforsikring."
-     },
-     {
-      "area": "Konkurranse",
-      "effect": "Fraværet av aktøren kan redusere konkurransen på enkelte langdistanseruter og potensielt gi høyere billettpriser for forbrukerne fremover."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Finansavisen",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV214T05jODFsMFc3X2oyZ2VsSUxfMGg2YkIxbTNCTHFCZklKQjBUQTA2bjJxMllfSkdlbUxzekxpemtFTHMtRER2WVhEVVNVcHY4M3Q4RmUyZmw1dGdYdUdKVzc0VWNybTdmQXVkVlV1QVNtQmMxeDhWX2hRejlyWlBTeDRwSWFub2lzRktzTFdKd1JxWGxULVFrS0htdVdheUE?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/JnoK04/ut-mot-norse-grep-foer-konkursen-uetisk-og-kynisk?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "USA: Største bankkollaps på to år",
-    "summary": "Den amerikanske regionale banken United Fidelity har blitt stengt av myndighetene i det som er landets største bankkollaps på to år. Myndighetene konkludert med at videre drift var uforsvarlig på grunn av for stor finansiell risiko.",
-    "why_it_matters": "Uro i det amerikanske bankmarkedet kan raskt spre seg til resten av verdensøkonomien og påvirke den globale risikoappetiten.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Renter",
-      "effect": "Økt finansiell usikkerhet kan føre til at investorer søker seg mot sikrere papirer, noe som kan presse markedsrentene nedover."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Bankkollapsen kan skape generell nervøsitet rundt helsen til regionale banker og tynge finansaksjer internasjonalt."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM25wZVJvWGxOdGd3a0hjTUs1d1g1SFhsSThpUlptWlpDektzQklqUk4yWU9JbTVlTjJVbUJIMmthWkFOWlFWUWhoOW95X2VpOFhTeHh6cUtvclNDVTdGM0pyd0kwbHlQZHAyVkI5aEs4aEJXUHhpY0dBaGlGM3VmRGlOaVNza0xZNXZNamxCWmFvbHExMVF0SEtWX1NQVkdSb0liZ19raHN5ZkVvLVdXUWxHNUhQdw?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/VxqRel/usa-stoerste-bankkollaps-paa-to-aar?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Budsjettavtalen: – Norges Bank får lite drahjelp",
-    "summary": "Flere økonomer peker på at den nylige budsjettavtalen i Norge opprettholder et høyt innenlandsk etterspørselspress. Det betyr at Finansdepartementet ikke gir Norges Bank noen merkbar drahjelp i kampen mot inflasjonen.",
-    "why_it_matters": "Manglendestøtte fra finanspolitikerne kan tvinge Norges Bank til å holde renten på et høyt nivå over lengre tid for å avkjøle økonomien.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Renter",
-      "effect": "Uendrede eller for lengre tid høye styringsrenter opprettholder de høye lånekostnadene for norske husholdninger og bedrifter."
-     },
-     {
-      "area": "Kronekurs",
-      "effect": "En rentebane som forblir høy sammenlignet med utlandet, kan bidra til å styrke eller stabilisere den norske kronen over tid."
-     },
-     {
-      "area": "Bolig",
-      "effect": "Vedvarende høye kapitalkostnader kan fortsette å dempe aktiviteten og prisveksten i det norske boligmarkedet."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/norsk-oekonomi/i/4EqyBg/budsjettavtalen-norges-bank-faar-lite-drahjelp?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Oljefondet sier nei til Elon Musks Tesla-lønnspakke",
-    "summary": "Norges Bank Investment Management har for andre gang stemt imot styrets anbefaling om en enorm opsjons- og lønnspakke til Tesla-sjef Elon Musk på selskapets generalforsamling.",
-    "why_it_matters": "Som en av verdens største institusjonelle investorer setter Oljefondets stemmegivning en internasjonal standard for eierstyring og selskapsledelse.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Regulering",
-      "effect": "Slike prinsipielle standpunkt kan øke fokuset på lederlønninger og etisk ansvarlighet blant store globale teknologiselskaper."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Diskusjonene rundt lederlønninger kan påvirke investorenes tillit til selskapets interne kontroll og fremtidige strategiske retning."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVTV2UG9KVElYR1hhMk5wbnF1YmNLX0lxUzV6XzFNeTdGOFA4LUZKMnNXanpCbndyODluM3FKTlpUWUhSVUo4NF8wOTE4Q2xWLVpLcDZ3RnFyaHFQLXRzY3Q2aUZselVqRE1kUXM2WlR0enU2QTUxMUZkejN4Yk5XVFRzQTlxci1kOUVnWWFzVkh5M3gzWllPcnFLeXdHMmNKLU9kZTlNaE1GR3BzNEpzQ05YaWI?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/bknKo3/sier-nei-til-musk-loenn?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Saudi-Arabia bremser pengebruken i Vision 2030",
-    "summary": "Saudi-Arabia varsler at de legger om sin økonomiske strategi fra vekst og levering til enhver pris, til strengere kostnadskontroll for å tilpasse seg et tøffere økonomisk klima.",
-    "why_it_matters": "Endringer i de gigantiske investeringsplanene i Midtøsten påvirker internasjonale entreprenører, energimarkeder og den globale etterspørselen etter råvarer.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Energi og råvarer",
-      "effect": "Lavere offentlig pengebruk i regionen kan på sikt dempe den globale veksten i etterspørselen etter industrielle råvarer og byggetjenester."
-     },
-     {
-      "area": "Geopolitikk",
-      "effect": "Strammere budsjetter kan tvinge landet til å prioritere annerledes i sine utenlandske investeringer og politiske allianser."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
-    "summary": "Kraftige fall i drivstoffprisene girrt kjærkommen avlastning for både hardt pressede bilister og sentralbanker som sliter med å få inflasjonen ned til målet.",
-    "why_it_matters": "Lavere energipriser reduserer de generelle produksjons- og transportkostnadene i økonomien, noe som demper den importerte prisveksten.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Inflasjon",
-      "effect": "Reduserte energipriser bidrar direkte til å trekke ned den samlede prisveksten og kan gi sentralbankene rom til å myke opp pengepolitikken."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Husholdningene får mer disponibel inntekt til overs for annet konsum når utgiftene til drivstoff og transport faller."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFF0a1JMSzd6S0h6Ull2bUUxSmlfTW5NTnp3UnFrRmN2V3ItUnk5NTFuWWtHNlJwMVNMN3NmQkFLVUlqN2pTUmNrY1B6X0p3NkZIcGx3SVhHWV9vV1pnVUsxdEFfeGJJTUotMm4tTDVXUnVKNjNvdVduVF9rUjc1Mjl2TThOaGlPUlZtMXZSOXZsZFU3dHNySF83ZXo0NGpneGlwZWZPbW5sMkRla1FoQlluNW8?oc=5",
-      "paywall": true
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "Argentina's bid to stop Falklands oil drilling rejected",
-    "summary": "En internasjonal domstol har avvist Argentinas forsøk på å stoppe britisk olje- og gassvirksomhet i et omstridt område nær Falklandsøyene, noe Storbritannia feirer som en seier.",
-    "why_it_matters": "Avgjørelsen demper umiddelbar geopolitisk støy i Sør-Atlanteren, men opprettholder den langvarige suverenitetsstriden mellom landene.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Internasjonale relasjoner",
-      "effect": "Domstolens kjennelse gir Storbritannia juridisk medhold i å fortsette energiutvinningen, til tross for skarpe protester fra Buenos Aires."
-     }
-    ],
-    "sources": [
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "paywall": false
-     },
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Violent clashes erupt at anti-government protests in Albania",
-    "summary": "Tusenvis av demonstranter samlet seg i Albania for å kreve statsministerens avgang, noe som raskt utviklet seg til voldelige sammenstøt med opprørspolitiet.",
-    "why_it_matters": "Politisk uro i landet skaper bekymring for stabiliteten i regionen og landets fremtidige europeiske integrasjonsprosesser.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Samfunn og sikkerhet",
-      "effect": "De voldelige demonstrasjonene fører til økte spenninger mellom demonstranter og sikkerhetsstyrker i hovedstaden."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
       "paywall": false
      }
     ]
