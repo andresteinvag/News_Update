@@ -1,5 +1,283 @@
 [
  {
+  "id": "2026-12-02-08",
+  "hour": 8,
+  "date": "2026-12-02",
+  "generated": "02.12.2026 05:18",
+  "overview": "Finansverdenen preges av bortgangen til investorlegenden Warren Buffett, samtidig som politisk og regulatorisk gransking av teknologisektoren tilspisser seg i Washington. Samtidig viser ferske nøkkeltall avtagende vekst i Australia og vedvarende press i valutamarkedene der den japanske yenen svekker seg markant mot dollar.",
+  "stories": [
+   {
+    "title": "Investorlegenden Warren Buffett er død, 96 år gammel",
+    "summary": "Warren Buffett, administrerende direktør i Berkshire Hathaway og en av verdens mest innflytelsesrike verdiinvestorer, har gått bort i en alder av 96 år. Buffett bygde gjennom seks tiår opp et massivt konglomerat og ble verdenskjent for sin langsiktige verdiinvesteringsfilosofi og nøkterne tilnærming til kapitalallokering. Dødsfallet markerer et historisk skifte for Berkshire Hathaway og det globale investormiljøet.",
+    "why_it_matters": "Buffetts investeringsstrategi og kontantbeholdning har lenge fungert som et uformelt barometer for global risikovilje og kapitalallokering.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Lederskiftet i Berkshire Hathaway kan føre til økt kortsiktig usikkerhet og verdsettelsesrabatt på aksjen ettersom markedet vurderer om etterfølgerne klarer å opprettholde Buffetts unike kapitalallokeringsresultater."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Buffetts ettermæle og mangeårige fokus på sunne kontantstrømmer og disiplinert gjeldsgrad kan forsterke investorenes krav til lønnsomhet fremfor urealistiske vekstvisjoner i internasjonale selskaper."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazVtUmdVX21SUkZxUzBrb096M2hMMUFwNk5fV29maElLSENEakZPZ0RNUy16UG1jcVo4QlZqcXA2bDhnZVdBSDNvOUVzUkoyelRiRkpCUFJ4TzMtZTZrRGRMRVJYQ2V2U2swWXVwSDdxYWc5Zkk3MTNSX1lUaFJGZzUyYWFmSlU2c0U2dng0aXAwQW8wcW5WQTd4NXNZbGsxSmYwN1Q3WnczaFFEanpKMklacXI?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlhFV1ltakM5OWtsNW5SVVV1LXlaMXhmN25wczl2SlFtVU5oeDVtaFA1azlYYi11emk4SnB1MkhJTlBUem5ubkJveXYxVDlKd0lqZGwyNFVIQVgtbXhKOHpqTGFoQ3AtbGFobV9GMzlqeHZIZFhfT0ZPUlcyZDJ5TG9LVmxMMk4zR1ZmNWxDOHdrMTI4VDFZVnpQd09BRUFfMUFEYzNlWl81LWtYVHByUDFWLVhUZldU?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX1FKNEJibklMTkphMjE3aWo5VUFKa0QyOEVISFcydjFsM0JaRDViX3NjaWlRelJXaWRlamF2WUNLeHduWUJ2cFo2R0lXckRDeUxVOThoTE1QaDFQd2tFTkNLSkl4X0U4amNybW1ZQmI2Ty14UFJDVks3eE4tb2NpQTRabTQ?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Nvidia under hardt press fra Kongressen og justisdepartementet",
+    "summary": "Nvidias toppsjef Jensen Huang har måttet forklare seg i en maratonhøring i den amerikanske Kongressen om påstander om brikkesmugling og ulovlig eksport av avanserte KI-brikker til Kina. Samtidig har det amerikanske justisdepartementet sendt stevninger til selskapet for å etterforske lekkasjer i forsyningskjeden. Saken kompliseres ytterligere av intern uro og permisjoner i selskapets toppledelse.",
+    "why_it_matters": "Amerikanske eksportrestriksjoner på halvledere utgjør selve kjernen i handelskonflikten mellom USA og Kina med store konsekvenser for globale forsyningskjeder.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Regulering",
+      "effect": "Strengere håndheving av eksportkontroller kan tvinge vestlige teknologiselskaper til å kutte salgskanaler i Asia og etablere langt mer kostbare sporingssystemer for avansert maskinvare."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Økt politisk risiko og frykt for formelle sanksjoner kan tynge verdsettelsen av halvlederselskaper og skape betydelige svingninger i det bredere teknologimarkedet."
+     },
+     {
+      "area": "Geopolitikk",
+      "effect": "Et ytterligere tilstrammet teknologiforbud mot Kina kan akselerere kinesiske investeringer i egen halvlederindustri og splitte den globale teknologiinfrastrukturen i to adskilte blokker."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     },
+     {
+      "name": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZHpmM2RhOW5CSGt5VFpVMlZCZWpDUTJRbUl2Y2laWWEyUU5pT1JpRTlTZzc4QlJRZVEtaHQ0eWRpRVVXak1UWDZYaVZTVWFGQ2VOWHZtVlpCZFJKUHpYWFRER2V0a3VOREJScHpVQ21rRF82LTNvdWJZTDV1ZW15WGtFYmljN1dhbEJ5SUxJb2RLUUJKZmc2R3FnNVVrREttTWxSbWNUYU42cFFxazNVNlFWOA?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Skattelistene offentliggjort: Witzøe på formuestoppen og debatt om Sveits-utflytting",
+    "summary": "Skatteetaten har lagt frem skattelistene for inntektsåret 2025, og Gustav Magnar Witzøe topper nok en gang listen over Norges mest velstående privatpersoner. Samtidig viser tallene at flere av landets største personlige skattytere og inntektstoppere har flyttet utenlands, med Sveits som det dominerende mottakerlandet. Offentliggjøringen fyrer opp under den pågående politiske debatten om formuesskatt, eierbeskatning og næringslivets rammebetingelser.",
+    "why_it_matters": "Formuesbeskatning og kapitalflukt påvirker norske kommuners skatteinntekter og tilgangen på privat risikokapital i norsk næringsliv.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Offentlige finanser",
+      "effect": "Utflytting av formuende skattytere reduserer det lokale skattegrunnlaget i flere kommuner og kan på sikt tvinge frem justeringer i det nasjonale inntektssystemet for kommunesektoren."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Vedvarende debatt om formuesbeskatning kan motivere norske bedriftseiere til å flytte eierskap til utlandet for å unngå tapping av selskapskapital til privat formuesskatt."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/naeringsliv/i/EbWddP/dette-er-norges-rikeste?utm_medium=rss",
+      "paywall": true
+     },
+     {
+      "name": "Dagens Næringsliv",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZkY4NTVQUDZIbW9YajRfVTIzVzVBS2FaSTN6Q0dXZDMwcjlJM3RVMnREaGg1SGJLUFEtZEhsZnkzcFJlXzlfYXE1SUx4YU84UkhuaEdLbmxhd1QxclNmOXhpZnF0dHZselFHZ1Ewak9qZ3U3MERPZ1NFeExMTXNITTdjdzNoQ1VLRG5ORzUzUi14MTQ1Zk01R3c4YUJweDRIc1ZWREx5X1RlRGFyeFlGenZn?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "VG",
+      "url": "https://www.vg.no/spesial/skattelister/2025/?utm_medium=rss",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Avtagende vekst i Australia skaper hodebry for sentralbanken",
+    "summary": "Australias økonomiske vekst falt til 1,9 prosent på årsbasis i tredje kvartal, det svakeste nivået på over ett år, og bommet på analytikernes forventninger. Finansminister Jim Chalmers vedgår at tallene legger politisk press på regjeringen, samtidig som han avviser krav om nye gasskatter eller drastiske kursendringer. Den svake veksttakten gjør det langt vanskeligere for landets sentralbank å forsvare eventuelle ytterligere rentehevinger mot inflasjonen.",
+    "why_it_matters": "Utviklingen i Australia gir verdifulle signaler om hvordan vestlige råvarebaserte økonomier takler kombinasjonen av høye renter og fallende forbruksetterspørsel.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Renter",
+      "effect": "Lavere økonomisk aktivitet kan tvinge den australske sentralbanken til å stanse innstrammingene og vurdere rentekutt tidligere for å hindre en dypere resesjon."
+     },
+     {
+      "area": "Forbrukere",
+      "effect": "Svakere reallønnsutvikling og høye lånekostnader fortsetter å dempe husholdningenes disponible inntekt og fører til mer forsiktige handlemønstre blant forbrukerne."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC International",
+      "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+      "paywall": false
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Rapport: Trumps innvandringspolitikk kutter USAs økonomiske vekst",
+    "summary": "En fersk analyse viser at Donald Trumps omfattende innstramminger i innvandringspolitikken kan redusere USAs bruttonasjonalprodukt med omtrent 0,2 prosentpoeng inneværende år. Nedgangen skyldes kraftig fall i antallet nye innvandrere kombinert med økt utreise, noe som fører til at USAs befolkning krymper. Dette skaper akutt mangel på arbeidskraft i flere nøkkelsektorer som jordbruk, bygg og tjenesteyting.",
+    "why_it_matters": "Lavere vekst og tilstramming i arbeidsstyrken i verdens største økonomi kan forsterke det globale kostnadspresset og påvirke internasjonal handel.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Arbeidsmarked",
+      "effect": "Færre tilgjengelige utenlandske arbeidere kan presse lønningene opp i lavlønnsyrker og skape vedvarende kapasitetsproblemer for amerikanske bedrifter."
+     },
+     {
+      "area": "Inflasjon",
+      "effect": "Økende lønnspress som følge av mangel på arbeidskraft kan holde kjerneinflasjonen i USA forhøyet og begrense Federal Reserves handlingsrom for fremtidige rentekutt."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC International",
+      "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Japanske yen svekkes forbi 160 mot dollar mens sterke amerikanske jobbdata løfter rentene",
+    "summary": "Den japanske yenen har igjen brutt den psykologisk viktige grensen på 160 mot amerikanske dollar, noe som øker presset på finansdepartementet i Tokyo for å intervenere i valutamarkedet. Samtidig har sterke sysselsettingstall fra USA ført til at forventningene om vedvarende høye amerikanske renter holder seg oppe, mens gullprisen faller tilbake. Renteforskjellen mellom USA og Japan fortsetter dermed å være en kilde til betydelige spenninger i valutamarkedet.",
+    "why_it_matters": "En svak yen og høye amerikanske renter forsterker globale kapitalstrømmer og kan tvinge frem uventede grep fra toneangivende asiatiske sentralbanker.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Kronekurs",
+      "effect": "En generelt sterk amerikansk dollar mot asiatiske og europeiske valutaer kan legge et indirekte nedadgående press på den norske kronen i perioder med økt rentedifferanse mot USA."
+     },
+     {
+      "area": "Energi og råvarer",
+      "effect": "Vedvarende høye dollarrenter gjør ikke-rentebærende aktiva som gull mindre attraktive og kan dempe etterspørselen etter råvarer priset i dollar."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVhyb0h4MDVUbHM3LW5FZ3VkWm4wTDFVU2JVTktTdmhWSkl4dXlYd0RSYjlaUjlBNXZ6QmRVTkFnWWxyelhEVjdqT1p0c2JmdHMzZ1FiWDdHYlZmYUNnNnQwbTZkeFdzaTIzZFZ0NzBlVEFKYnRsUWNWWDJnUV85Q2huRExITlR4MTd5MV9IdnhYZmZaT0JUWVh6Rmw0T3hlMHdvNEIyQW9VZU9xa0duSQ?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeE9KbVRoOThXYkJuMW13bDdfOWJ0TFAtNDNld2Y2bnFLSzJya3lWaVVmSHNaTWdDUVhkUG9HMzZDT243a25sN1ExU1dMT2ZmVUh6Q0RuaWZWV3ZtWlMtOUI5T2pnXzltLWs1MlhQVE1sS2RPMk51bl9YajVKS2hZUGQ5TThEOHZIcnlGOVJiM2JiVy16RXliUE1FcEVWdTVHMmRnX0RRYV9WM1BYemFrendXdFBqZw?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "USAs representanthus vedtar omfattende lov om energi- og konsesjonsreformer",
+    "summary": "Representantenes hus i USA har stemt gjennom et historisk lovforslag som skal forenkle og fremskynde konsesjonsprosessene for store energi- og infrastrukturprosjekter. Reformen har som mål å kutte byråkratiske forsinkelser for både fornybar energi, overføringskabler og tradisjonelle fossilprosjekter. Loven har bred støtte blant energiutviklere, men møter motstand fra miljøgrupper som frykter svekket miljøovervåking.",
+    "why_it_matters": "Forenklede godkjenningsprosesser i USA kan stimulere til raskere utbygging av kraftkrevende industri og påvirke globale energipriser og investeringsstrømmer.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Kortere saksbehandlingstid for rørledninger og eksportterminaler for flytende gass kan øke det globale energitilbudet og stabilisere leveransene til Europa."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Større forutsigbarhet i konsesjonstildelinger kan utløse betydelige private kapitalinvesteringer i datasentre og ren energiproduksjon over hele Nord-Amerika."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUzduSTVWQTRsWG5wM25zQmo2TU9IX0NLMTBtSVVjOERBbmZNb3RCX1hydkdfaXpRbzNHd3BtYno1VklmUjNJM2hOc3lkUjR4MTRFT1Bnck94UXZ5REZoR21JQUMwWVUtWVN2TGVSX1RCdk5yYjc5cURUZGJIOEwwOURrUU16aDZrN2gybkhVcklCejRWdXlManN2WmhLTHowNEE?oc=5",
+      "paywall": false
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "Ulykke på E6 ved Saltfjellet deler Norge i to",
+    "summary": "Flere biler har kollidert i Randalen langs E6 i Rana, noe som førte til full stenging av hovedfartsåren over Saltfjellet i begge retninger. Hendelsen har i praksis kuttet veiforbindelsen mellom Nord- og Sør-Norge, slik at reisende og tungtransport må ta omkjøring via Sverige.",
+    "why_it_matters": "Stengingen synliggjør sårbarheten i norsk samferdselsinfrastruktur og skaper store forsinkelser for godstransporten mellom landsdelene.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Betydelige forsinkelser i fremføringen av ferskvarer og industrigods kan påføre transportnæringen merkostnader og skape logistikkproblemer for bedrifter i Nord-Norge."
+     }
+    ],
+    "sources": [
+     {
+      "name": "NRK",
+      "url": "https://www.nrk.no/nordland/e6-stengt-etter-ulykke-med-flere-biler-i-nordland-_-saltfjellet-stengt-1.18091829",
+      "paywall": false
+     },
+     {
+      "name": "VG",
+      "url": "https://www.vg.no/nyheter/i/vkA6e4/norge-er-delt-i-to-etter-trafikkulykke-paa-e6?utm_medium=rss",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Hezbollah-demonstranter lammet Beirut etter regjeringsvedtak",
+    "summary": "Tilhengere av den sjiamuslimske bevegelsen Hezbollah har sperret hovedveier og satt fyr på bildekk i Beirut i protest mot at regjeringen overførte en sak om beslaglagte våpen til en spesialdomstol. Uroen eskalerte da en libanesisk soldat mistet livet etter å ha blitt påkjørt under opptøyene.",
+    "why_it_matters": "Protestene øker den politiske spenningen i et allerede hardt prøvet Libanon og kan undergrave den skjøre sikkerhetssituasjonen i regionen.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Ny intern uro i Libanon kan destabilisere landets styringsevne og øke faren for fornyede voldelige sammenstøt i hele Midtøsten."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/lebanon-hezbollah-protesters-block-roads-over-weapons-case/a-80112514?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Canada rammet av massivt datainnbrudd med KI-verktøy",
+    "summary": "Canadiske myndigheter opplyser at over 125 000 graderte filer fra landets utenriksdepartement er kompromittert i et omfattende cyberangrep. Ifølge tjenestepersoner benyttet hackerne avanserte KI-verktøy for å trenge gjennom sikkerhetsbarrierene og hente ut sensitivt diplomatisk materiale.",
+    "why_it_matters": "Hendelsen illustrerer hvordan kunstig intelligens senker terskelen for sofistikerte cyberangrep mot statlige institusjoner internasjonalt.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Regulering",
+      "effect": "Lekkasjen kan tvinge vestlige etterretnings- og forsvarsmyndigheter til å skjerpe kravene til digital sikkerhet og innføre strengere regulering av kommersielle KI-verktøy."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks?traffic_source=rss",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-01-20",
   "hour": 20,
   "date": "2026-12-01",
@@ -847,227 +1125,6 @@
      {
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-11-27-08",
-  "hour": 8,
-  "date": "2026-11-27",
-  "generated": "27.11.2026 18:24",
-  "overview": "Fly- og luftfartsmarkedet preges av at Norse Atlantic slår driftsselskapet konkurs, samtidig som den globale teknologisektoren opplever oppgang og geopolitiske spenninger påvirker forsyningskjeder og energimarkeder.",
-  "stories": [
-   {
-    "title": "Flyseselskapet Norse Atlantic slår driftsselskapet konkurs",
-    "summary": "Etter lengre tids økonomisk turbulens og tomme kasser har flyselskapet Norse Atlantic meldt oppbud for sitt norske driftsselskap. Selskapet har innkalt de ansatte til møte, og leieselskaper har startet arbeidet med å kansellere kontrakter.",
-    "why_it_matters": "Konkursen rammer hardt for ansatte og kunder i det norske markedet, og illustrerer sårbarheten for nisjeflyselskaper i langdistansesegmentet med høye drivstoff- og finansieringskostnader.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Arbeidsmarked",
-      "effect": "Over 300 ansatte i Norge mister arbeidet og må håndtere en svært krevende situasjon med usikkerhet knyttet til utbetalinger fra garantifond."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Leieselskaper og samarbeidspartnere opplever direkte tap gjennom kansellerte flykontrakter og må raskt omplassere flymateriell til andre aktører."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Rammede passasjerer risikerer å lide økonomiske tap på ubenyttede billetter og må navigere i en kompleks konkursbehandling for å kreve refusjon."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/mMRJB4/flyselskapet-slaar-driftsselskap-konkurs?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/11/27/norse-atlantic-files-for-bankruptcy-halts-flights-and-ticket-sales?traffic_source=rss",
-      "paywall": false
-     },
-     {
-      "name": "Dagens Næringsliv",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNHhZcktLbzk1SS1jNTBobGRhaDVtZWgyZ0ZNc2hIaURfX0FJMnRYR19jY0R0SEhlLUJuVUhWRHdHTzk4Y1p4ODFvMnBQYV92b3VWeXZNVkM1bEU3dXFfZTJFSTRQQnJBYkxfUlJYeEpwY1VBNXF1b0ZfRVZoYm5La194RXN5elc5N1Z3UHc1dHdjNW8xLUlTbzVBUHhNcjgyN2p3MkJn?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Teknologirally og AI-vekst løfter Wall Street etter fall",
-    "summary": "Teknologiindeksen Nasdaq og de amerikanske børsene har snudd opp etter to dager med fall, hjulpet av fornyet optimisme rundt kunstig intelligens og etterspørsel etter halvledere.",
-    "why_it_matters": "Utviklingen på Wall Street setter standarden for risikoviljen globalt og påvirker direkte avkastningen for internasjonale investorporteføljer, inkludert det norske Oljefondet.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Fornyet optimisme rundt kunstig intelligens løfter verdsettelsen av store teknologiselskaper og drar med seg bredere børser etter en periode med korreksjon."
-     },
-     {
-      "area": "Renter",
-      "effect": "Høyere statsrentemeldinger i USA i kjølvannet av kortere handelsdager kan legge et visst press på obligasjonsmarkedet og fremtidige lånekostnader."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/JnJWob/usa-boersene-stiger?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "Finansavisen",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUmYyOUNhTEwyc18wWmhZR0lwSUZCNm82SzcyRjRObC1ZOEZfaDVsMjAzR0dQWG03cjNWYWd1MDVlTEstNExYMlNRMWpOM3BNcmtKRVJ3VS0weE1nRkNaejRTeVNFWGRpZmozVnJUZERHRVdvNnBaOXFlYUNRbV9JLVZuOUZySVJ6RllN?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTW1zSXpjNUxaVHZQNEZGUnVUWHAzRmlkRzBrd01SbllIUmVUQUVHZFZ5WHlRcmxmd0tWODJwTGRvSGZXRWtIQXd4MEx0LVY5Qi1PazkyX0YyeGZ2TXhlaTNRLVpvUk1rTlB0Qk93bktRRi1UU0R6dU1XOWdjam5MTFByT0h2UG4wMkJTSFhpa0VsRlJlMkVoZUZZcFBfVFUwdzdiSk1LTkM5MC10?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Kina ser industriell lønnsvekst, men sliter med svak innenlandsk etterspørsel",
-    "summary": "Kinesiske selskaper opplever igjen vekst i industriprofitten, spesielt drevet av AI-relatert produksjon og eksport, mens tradisjonell konsumetterspørsel og eiendomssektoren fortsatt henger etter.",
-    "why_it_matters": "Kinas økonomiske todeling påvirker globale råvarepriser og handelsstrømmer, noe som har direkte konsekvenser for norske eksportører og energimarkeder.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Energi og råvarer",
-      "effect": "Vedvarende svakhet i kinesisk eiendomssektor kan dempe den samlede globale etterspørselen etter industrimetaller og fossile brensler."
-     },
-     {
-      "area": "Handel",
-      "effect": "Fokusendringen mot høyteknologisk eksport fra Kina intensiverer den globale konkurransen og øker presset på vestlige handelspartnere for å innføre strengere restriksjoner."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "EU vurderer strengere eksportkontroll for å hindre batteriavfall til Kina",
-    "summary": "Europeiske myndigheter ser på tettere reguleringer og eksportrestriksjoner for å sikre at verdifulle ressurser fra kasserte batterier beholdes innenfor unionens grenser fremfor å eksporteres til Kina.",
-    "why_it_matters": "Dette er et ledd i Europas grønne omstilling og kamp for å sikre kritiske råvarer, noe som kan påvirke forsyningskjedene for europeisk bil- og batteriindustri.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Europeiske resirkuleringsselskaper kan få bedre tilgang til råvarer og styrke sine markedsandeler i en raskt voksende grønn sektor."
-     },
-     {
-      "area": "Regulering",
-      "effect": "Strengere handelshindre overfor Kina kan øke kostnadene for batteriproduksjon i Europa på kort sikt, men redusere strategisk avhengighet på lang sikt."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcnpuc0FCRzZjNXFLRFJWSk02YlZ2SkVlV1ZsWTd0ck9Vdnh5bjFuMGc3UHBSdWlFSFpqbkU5dWNjUFV3dWFoTFJLdWZ5RVBWUzUwNWxxQnlIQV95aVhMQnFZSzk5dWpXV1NjTWVSem04ZmsyakVFczBxcUhUdTByTEpDblI?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Polen inngår millionkontrakt med Palantir om AI-forsvar",
-    "summary": "Polen har signert en femårig kontrakt verdt 300 millioner dollar med amerikanske Palantir for å ta i bruk kunstig intelligens i landets forsvarssystemer.",
-    "why_it_matters": "Kontrakten viser hvordan økte geopolitiske spenninger i Europa driver frem betydelige offentlige investeringer i avansert forsvarsteknologi.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Offentlige finanser",
-      "effect": "Polens forsvarsbudsjett belastes tungt over flere år, noe som reflekterer en generell europeisk trend med opprustning og styrket beredskap."
-     },
-     {
-      "area": "Geopolitikk",
-      "effect": "Tettere teknologisk integrasjon mellom europeiske stater og amerikanske teknologiselskaper styrker forsvarsinfrastrukturen mot østlige trusler."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcE9acGJ4ZnNpRGhDSXVvN1lpUWNyQTlJalVfQ25acTN3Q0JuTW9ydHFPb3paNUx4MEQxQUhpSnVfV0xwaEVvblo3NG8xOGtMZHlLdEs0Qi1iSGVhM1RYcVg4ZlhjU0VfYW9ReFk2cU1DdXVWMzVweElzQjkyN0ZZUFZjTDNaZmk4TF9jTnhFZFdDRnRuVWxaaUhxckxQTEJQYVJmTERxRFlGaFpNSGc?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNHNjNXhjcl81Z3N5aTFkZV9HcXgtcEZkclJXUXRoNE0tSFNEWjJ6TXFEVnFWWExOTDExUURUajlPUmxGN2dNeWlYVnBRcFVTSE0wYUxzWlg5S040alZSZ3dqOXlETDR0dG96VDljQndPWGNEXzUtS1Q2SHgzRklwbXEwN2dSQm9mY1NoYldyVWgxUTUyYlpfSno3YzN4T0RhWkFvR29yU1dsQjVUTWRrNw?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Global moteverden flytter ordrer fra Bangladesh til India",
-    "summary": "Uro og politisk instabilitet i Bangladesh gjør at flere internasjonale mote- og klesmerker flytter produksjonsordrer til nabolandet India for å sikre stabile leveranser.",
-    "why_it_matters": "Dette skaper store svingninger i den globale tekstilindustrien og rammer eksportinntektene til et land som er svært avhengig av klesproduksjon.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Indiske tekstilprodusenter opplever økt ordreinngang og kan styrke sin posisjon som ledende leverandør for globale merkevarer."
-     },
-     {
-      "area": "Handel",
-      "effect": "Uforutsigbarhet i forsyningskjedene kan tvinge internasjonale aktører til å spre produksjonen på flere land for å redusere fremtidig sårbarhet."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQWJhaVBEcEFiX2hwb0lHanFvdTJncnpwM3JVMEh6WTUxSmhaWjV6MHcwdGJueHd5M1pmcVB2VG9UbGxKbzlseklNR2FjNHFWMlFLbmxLQkxxeXptM1VWUVRkWngxS2dwNTVWTng2NXcyUlo4NHM5OFM3NWNsNUY2WkdJblJmcVFRaVV4X1IweXZQWUJya01ZVi1qc19IVjF1OGEtQU9aVDd0eW5xYnBkQkxhcWg0dHFUWEwyYzlPdkdqZw?oc=5",
-      "paywall": false
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "USA-godkjenning for millionvis av satellitter til Elon Musk",
-    "summary": "Elon Musk har fått grønt lys fra amerikanske myndigheter til å skyte opp opptil en million satellitter, med et langsiktig mål om å flytte AI-datasentre ut i verdensrommet der konstant solenergi kan drive dem.",
-    "why_it_matters": "Dette kan revolusjonere fremtidens digitale infrastruktur og databehandling, samtidig som det reiser nye spørsmål om regulering av verdensrommet.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Teknologi og infrastruktur",
-      "effect": "Prosjektet kan endre forutsetningene for global datalagring og energiforsyning til kunstig intelligens."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/elon-musk-gets-the-greenlight-from-the-us-to-launch-one-million-satellites?traffic_source=rss",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Splid i EU etter fastlåst toppmøte om budsjett og Ukraina-støtte",
-    "summary": "Et toppmøte mellom EU-lederne falt fra hverandre på grunn av dype uenigheter om unionens sjuårige budsjett og hvordan man skal finansiere videre lån og støtte til Ukraina.",
-    "why_it_matters": "Interne konflikter i EU svekker unionens handlekraft i utenrikspolitikken og skaper usikkerhet rundt den langsiktige finansielle støtten til Ukraina.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Politikk og samarbeid",
-      "effect": "Manglende enighet utfordrer EUs indre samhold og forsinker viktige beslutninger om både forsvar og felles budsjetter."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/divisions-deepen-between-eu-member-states-after-tense-budget-summit/a-80078599?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     },
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObUt5bnNUdEVaVjhETTRjWFI5cnZYaUtyV0R1VE50ZGFPcnJyVmppY2xxeVFpOEtPWURRSFpKUGFXcDVkZGVtZnF2Ykg5aEk2NXY4VTVBVHZQWEstSk9CRGp6cHZLUWhyQkdDQ2ktQjl6WldZSlFRdzhfVUQ0dGNkNlZJaFZKMkFYeWdFUmNQSXdSTDJscjlEcXBZdVdhZWs?oc=5",
       "paywall": false
      }
     ]
