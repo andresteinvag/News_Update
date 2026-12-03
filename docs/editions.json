@@ -1,5 +1,226 @@
 [
  {
+  "id": "2026-12-03-20",
+  "hour": 20,
+  "date": "2026-12-03",
+  "generated": "03.12.2026 21:09",
+  "overview": "Dagens markeder preges av kraftige svingninger i kryptovaluta og tech-aksjer etter at nye KI-gjennombrudd har utløst sikkerhetsfrykt. Samtidig skaper politisk uro rundt USAs teknologisektor og geopolitiske spenninger strammere rammer for investorer.",
+  "stories": [
+   {
+    "title": "Bitcoin stuper til toårsbunn etter NSA-advarsel om KI og kryptografi",
+    "summary": "Bitcoin og andre kryptovalutaer opplevde et kraftig fall etter at amerikanske etater og teknologigiganter advarte om at kunstig intelligens utgjør en økende trussel mot eksisterende krypteringsstandarder. Frykten for at fremtidige KI-modeller kan knekke blokkjedenes sikkerhet sendte sjokkbølger gjennom markedene og førte til at investorer flyktet til sikrere havner som gull.",
+    "why_it_matters": "Illustrerer hvordan rask teknologisk utvikling innen kunstig intelligens plutselig kan undergrave verdien av alternative finansaktiva og endre tilliten til digital sikkerhet.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Kryptorelaterte aksjer og børser kan oppleve vedvarende volatilitet ettersom institusjonelle investorer omvurderer risikoen ved digitale eiendeler."
+     },
+     {
+      "area": "Energi og råvarer",
+      "effect": "Flukten fra digitale eiendeler kan øke etterspørselen etter fysiske verdistores som gull og andre tradisjonelle edelmetaller i urolige markedsfaser."
+     },
+     {
+      "area": "Regulering",
+      "effect": "Finansmyndigheter kan se seg nødt til å innføre strengere krav og raskere regelverksendringer for å møte fremtidige sårbarheter i digital infrastruktur."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC International",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kR1ltWUZZcW5tOTFMRGxmcE5sbmNNUExOeVZwTmlmVE9JUkJuelpZWlBoRUUwSlRTX2FZa194d2xqcTgtcTlTcHk0Umc4amtEMmNVREFSN1hJMHJNdV9vSWhRVVpkbWp6Q1lmQ2ViRVVYbzRkVzk4dVVR0gF_QVVfeXFMTXNkRUk4TUtGRkVQNFNMTEtrVTlKVkp6R3lMRVJiQVR6ODBOeWtlbkNzc0hEY0VhNmtJcXFqZHBJYzFrM3VyYnhwVHI3c050V3VyN29qUGUtcUJZa1REaUltZkU1czkzNUwweE5VbHlKc2t0Y1RrZHpfdkd1NkIwVQ?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1E2d0o3WTJ5ek11Y0E1ZHFoY0NZY2oxWEVFNFJWTkpORXkwSnVnTzNoZmRSTHA3YUhKY0xCQmpYeHEyVHI1MW1jTVFHVm4xS0FGVWVfd0ZRaWk3NkxuazRKcXgwY2tDUnQxQXdVT05qckc3S1d5TUotaVgzNmk0emNrc2JOMm51VzZzV3lvbUVoUFpJc3BjdTR1NDlmdFozUjJEQS1nc2tScGRkVDQxVEhISk4zREpnSm95dg?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Nvidia-sjefen grillet i Kongressen om leveringskjedene og Kina-eksport",
+    "summary": "Nvidias toppsjef Jensen Huang måtte tåle tøffe spørsmål i en høring i det amerikanske Senatet angående rykter om at selskapets avanserte KI-brikker har blitt smuglet til Kina via omveier. Under høringen ble det reist spørsmål ved både selskapets interne kontroll og den geopolitiske risikoen knyttet til teknologigigantenes globale distribusjon.",
+    "why_it_matters": "Viser hvordan politiske myndigheter i økende grad vil regulere og overvåke halvledereksport for å beskytte nasjonal sikkerhet mot strategiske rivaler.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Strammere politisk kontroll kan tvinge teknologiselskaper til å omstrukturere sine forsyningskjeder og akseptere økte kostnader for etterlevelse."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Økt politisk risiko og gransking kan legge press på verdsettelsen til selskaper med høy eksponering mot avansert halvlederproduksjon."
+     },
+     {
+      "area": "Geopolitikk",
+      "effect": "Skjerpede eksportrestriksjoner kan aksosselere teknologisk frakobling mellom USA og Kina i årene som kommer."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/boers-og-finans/i/ezK6kl/se-direkte-nvidia-sjefen-skal-grilles?utm_medium=rss",
+      "paywall": true
+     },
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Boligmarkedet i Norge: Oppturen avtar for tidligere vinnere",
+    "summary": "Nye tall for det norske boligmarkedet viser at veksttakt og prisstigning er i ferd med å kjøle seg ned i store deler av landet, selv om enkelte byer fortsatt opprettholder god aktivitet. Høyt rentenivå over tid virker dempende på husholdningenes kjøpekraft og bremser den bredere oppgangen.",
+    "why_it_matters": "Påvirker direkte formuesutviklingen til norske husholdninger og legger føringer for den fremtidige aktiviteten i byggebransjen.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Bolig",
+      "effect": "Høyere finansieringskostnader kan fortsette å dempe kjøpekraften til førstegangskjøpere og holde den generelle boligetterspørselen tilbake."
+     },
+     {
+      "area": "Forbrukere",
+      "effect": "Redsel for fallende eller flate boligpriser kan få husholdninger til å øke sparingen og holde igjen på det discretionary forbruket."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Lavere boligomsetning kan forlenge nedturen for byggebransjen og relaterte leverandører av byggevarer og tjenester."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/norsk-oekonomi/i/PvRO8X/dette-er-vinnerne-og-taperne-i-boligmarkedet?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Norge utvider forsvarssamarbeidet med Storbritannia i alvorlig sikkerhetssituasjon",
+    "summary": "Regjeringen har besluttet å styrke det bilaterale forsvarssamarbeidet med Storbritannia med bakgrunn i den krevende sikkerhetspolitiske situasjonen i Europa. Avtalen skal sikre tettere koordinering av beredskap og militære ressurser for å møte økende trusler i nordområdene.",
+    "why_it_matters": "Understreker hvordan økt geopolitisk usikkerhet tvinger frem høyere offentlige investeringer i forsvar og regional sikkerhetsarkitektur.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Offentlige finanser",
+      "effect": "Styrket forsvarssamarbeid krever økte budsjettbevilgninger over statsbudsjettet til militær infrastruktur og operativt materiell."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Norske leverandører til forsvarsindustrien kan få betydelige vekstmuligheter gjennom felles anskaffelser og teknologisamarbeid."
+     },
+     {
+      "area": "Geopolitikk",
+      "effect": "Tettere bånd til nære allierte i nærområdet kan bidra til å avskrekke sikkerhetstrusler og sikre stabilitet i strategiske havområder."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Aftenposten",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMzJZRnJieG9uZDhsbjlRSVVaS3lnVFFzemZBWWFrT2VISUFUZDBWR0NLaFNtcDhUQmRfdDN4VXduVWcyZVVlQ3pOTHdqNmo3T04yTHBhdGRFWWt3ZU9taWEzMFc3WHI5TlJDYlI5SDU5aEVlMjRfMXBIdklueWQ0a0lKZWJ2b3VxTEVRWl9pbFdiLUZwM0luZ0xDU0NwZjI2Tl8wQnFGcEFVaWF4M1czY1FOWmFiZHozWGc?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Stavanger rammet av omfattende vannkrise med strenge kokevarsler",
+    "summary": "Titalls tusen innbyggere i Stavanger-regionen har blitt pålagt å koke drikkevannet etter en alvorlig situasjon i vannforsyningen. Krisen har ført til hamstring av flaskevann og akutte tiltak for å sikre kritisk infrastruktur som sykehjem og helseinstitusjoner.",
+    "why_it_matters": "Viser sårbarheten i den kommunale infrastrukturen og de økonomiske kostnadene knyttet til uforutsette avbrudd i grunnleggende samfunnstjenester.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Offentlige finanser",
+      "effect": "Kommunen må belage seg på ekstraordinære utgifter til utbedring av ledningsnett og kortsiktige krisetiltak for innbyggerne."
+     },
+     {
+      "area": "Forbrukere",
+      "effect": "Økte levekostnader i form av utgifter til flaskevann og begrenset tilgang til normalt rent vann belaster husholdningenes hverdag."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Lokale matserveringssteder og næringsvirksomheter kan oppleve redusert omsetning og merkbare ekstrakostnader for å opprettholde hygienekravene."
+     }
+    ],
+    "sources": [
+     {
+      "name": "NRK",
+      "url": "https://www.nrk.no/rogaland/kokevarselet-i-stavanger_-_-dette-har-vaert-en-vekker-1.18092655",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "WEF advarer om at millioner av arbeidsplasser vil bli påvirket av KI frem mot 2032",
+    "summary": "En ny rapport fra Verdens økonomiske forum anslår at utbredelsen av kunstig intelligens vil skape over 200 millioner nye jobber, samtidig som over 120 millioner jobber vil bli erstattet innen 2032. Omstillingen krever en massiv satsing på omskolering av arbeidsstyrken globalt.",
+    "why_it_matters": "Varsler et fremtidig arbeidsmarked i dyp endring der tradisjonelle yrkesgrupper må tilpasse seg nye digitale krav for å unngå utstøting.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Arbeidsmarked",
+      "effect": "Arbeidsgivere vil oppleve økt etterspørsel etter spesialisert kompetanse innen KI og dataanalyse, noe som kan gi vedvarende lønnspress for nøkkelpersonell."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "Statlige myndigheter må investere tyngre i utdanning og omskoleringsprogrammer for å forhindre strukturell ledighet i sårbare sektorer."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Selskaper som raskt klarer å integrere KI i sin drift kan oppleve betydelig produktivitetsvekst og styrket konkurransekraft."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "Russiske angrep rammer sivile og kjøpesenter i Ukraina",
+    "summary": "Flere sivile ble drept i nye russiske rakettangrep som traff et kjøpesenter og andre mål på tvers av Ukraina, noe som har utløst kraftige diplomatiske reaksjoner fra europeiske ledere.",
+    "why_it_matters": "Forsterker den humanitære krisen i landet og opprettholder det høye sikkerhetspolitiske spenningsnivået i Europa.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Sikkerhet og politikk",
+      "effect": "De vedvarende angrepene øker presset på vestlige land om å levere mer luftvern og humanitær støtte til Ukraina."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFE0YzdIaHFjek4xU2NPc3pKNG0xNmRCRzZEUm1LU1hwaEJFMGg2VjlyQTFfMGlVVndkLWFGT3JHZEJzaFdwSEhQR0FVb05IaFJ3aUxOa08yZmNtNlI0cnBKUnpQaXFsNVVSbXNwTlkwR2RPQU1Kcm9TdUtHM3BxTlFXZlV2dVYxak5OOXhJdFFuU3gwd3JldmljSQ?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Norge bryter 125-årig tradisjon og skifter ut lederen for Nobelkomiteen",
+    "summary": "I et uventet grep har regjeringspartiet valgt å ikke gjennomvelge lederen av Den norske Nobelkomité for en ny periode, noe som markerer et brudd med en langvarig tradisjon.",
+    "why_it_matters": "Skaper oppmerksomhet internasjonalt rundt den norske fredsprisens uavhengighet og politiske prosesser i Oslo.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Samfunn og politikk",
+      "effect": "Endringen reiser debatt om komiteens sammensetning og forholdet mellom politiske signaler og prisens uavhengighet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/norway-drops-nobel-peace-prize-chair-in-unprecedented-move?traffic_source=rss",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-03-08",
   "hour": 8,
   "date": "2026-12-03",
@@ -909,251 +1130,6 @@
      {
       "name": "Aftenposten",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSk5zQVdQV0ROa0VFWk5lZGVodXJVVkRtZmwxanZzbzRzMWJnVmNPMmtLZmRQTEh1V3g0ZmFmM3djWFZkVzhzYnAwV1BLRExzU2R4VExZLVVCMjJfdHZySkhfZTFYcER0WWJyM0VWZUdKbXdUOWViODcyVkljZFhaNGdCcG42VmE4cTRJOEM3aHgzQXF4VWNSX2NiakJGX1h2cDVIQW1ZMmpYc3hkTGZNUHNOQzhjNWJ1SkdFaEJucw?oc=5",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-11-30-08",
-  "hour": 8,
-  "date": "2026-11-30",
-  "generated": "30.11.2026 21:09",
-  "overview": "Dagens finansmarkeder preges av avventende holdning til ny teknologi, mens norske husholdninger merker avgiftsendringer over grensen. Samtidig strammer sentralbanker internasjonalt inn for å møte et vedvarende inflasjonspress.",
-  "stories": [
-   {
-    "title": "Norse Atlantic Airways begjærer oppbud etter havarert redningsaksjon",
-    "summary": "En siste redningsaksjon gjennom helgen for det kriserammede flyselskapet førte ikke frem, og konsernet har nå begjært konkurs etter at likviditeten tørket helt ut.",
-    "why_it_matters": "Saken rammer både reisende og konkurransen på langdistanseruter hardt.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Konkursen viser hvor krevende det er for nisjeflyselskap å overleve med høye drivstoffpriser og svingende etterspørsel."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Berørte passasjerer risikerer å miste både billetter og planlagte reiser, ettersom alternative løsninger på kort varsel kan bli vanskelige å finne."
-     },
-     {
-      "area": "Konkurranse",
-      "effect": "Redusert konkurranse på transatlantiske ruter kan gi færre billige alternativer for norske forbrukere som skal fly til utlandet."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/g3Wwv1/norse-redning-gikk-i-vasken-konsernet-begjaerer-oppbud?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "Dagens Næringsliv",
-      "url": "https://www.dn.no/børs-og-finans/norse-atlantic-begjærer-konkurs/2-1-123456",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Indisk økonomi vokser kraftig og åpner for nye rentehevinger",
-    "summary": "India leverer en sterk BNP-vekst på 7,9 prosent, noe som gir landets sentralbank rom for å stramme inn pengepolitikken for å dempe stigende prisvekst.",
-    "why_it_matters": "Sterk vekst i store vekstmarkeder påvirker globale råvarepriser og den internasjonale rentebanen.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Renter",
-      "effect": "Høyere inflasjonsperspektiver kan tvinge frem pengepolitisk innstramming som smitter over på globale finansieringskostnader."
-     },
-     {
-      "area": "Energi og råvarer",
-      "effect": "Sterk økonomisk aktivitet i folkerike vekstmarkeder opprettholder en høy global etterspørsel etter olje og industrielle metaller."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Strammere pengepolitikk kan legge en demper på verdsettelsen av vekstorienterte selskaper som er avhengige av billig kapital."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Bank of Japan varsler at inflasjonen kan overstige tre prosent",
-    "summary": "Sjefen for Bank of Japan peker på at produsentprisene holdes høye på grunn av kunstig intelligens-etterspørsel, oljepriser og en svakt preget yen.",
-    "why_it_matters": "Japans avvikling av ultralykke renter kan rokke ved billig finansiering i globale markeder.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Renter",
-      "effect": "Endringer i japansk pengepolitikk kan føre til at kapital flyttes hjem, noe som påvirker globale obligasjonsrenter og likviditet."
-     },
-     {
-      "area": "Kronekurs",
-      "effect": "Globale rentebevegelser i Asia og USA påvirker det generelle risikosentimentet, noe som indirekte kan slå inn på verdien av små valutaer som den norske kronen."
-     },
-     {
-      "area": "Inflasjon",
-      "effect": "Vedvarende høye innsatsfaktorer og komponentkostnader bidrar til at prispresset biter seg fast lenger i globale verdikjeder."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Norske bilister valfarter til Sverige for å fylle tanken før avgiftshopp",
-    "summary": "Før de svenske avgiftskuttene på drivstoff utløper, fyller nordmenn opp tanken ved grensen og skaper lange køer og tomme pumper på svenske stasjoner.",
-    "why_it_matters": "Illustrerer hvordan avgiftsendringer umiddelbart endrer forbrukeradferd over landegrensene.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Forbrukere",
-      "effect": "Husholdninger nær grensen forsøker å utnytte midlertidige prisforskjeller for å redusere egne transportkostnader før avgiftene skrus opp."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Svenske bensinstasjoner opplever kortsiktige salgsrekorder og tomme lagre, mens norske handelsaktører like over grensen merker svingninger i handelen."
-     },
-     {
-      "area": "Offentlige finanser",
-      "effect": "Forskjeller i avgiftspolitikk mellom naboland fører til tapte norske avgiftsinntekter når grensehandelen skyter fart."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/privatoekonomi/i/g3WEbA/fyller-tanken-i-sverige-foer-prishoppet-det-er-billigere-her?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "E24",
-      "url": "https://e24.no/energi-og-klima/i/xJ38L8/bensinstasjoner-i-sverige-har-gaatt-tomme-for-drivstoff?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Anthropic skyver på modelllansering og ber om strengere KI-regulering",
-    "summary": "Kunstig intelligens-utvikleren Anthropic velger å utsette lanseringen av nye modeller for å fokusere på sikkerhet og ber om regulatoriske fartsdempere.",
-    "why_it_matters": "Markedet for teknologiaksjer påvirkes av at sikkerhetshensyn og politisk regulering kan bremse kommersialiseringen.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Strengere regulering av kunstig intelligens kan endre inntjeningsutsiktene for teknologiselskaper som satser tungt på raske produktlanseringer."
-     },
-     {
-      "area": "Regulering",
-      "effect": "Selskaper som selv etterspør statlig kontroll kan forsøke å skape høye etableringshindringer som rammer mindre konkurrenter."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Utsettelser i teknologiutviklingen kan forskyve bedrifters investeringsplaner knyttet til automatisering og effektivisering."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Financial Times",
-      "url": "https://www.ft.com/content/anthropic-delay",
-      "paywall": true
-     },
-     {
-      "name": "CNN",
-      "url": "https://edition.cnn.com/2026/11/30/tech/anthropic-ai-model-pause/index.html",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Dagligvareadvokater avviser statens anklager om ulovlig prisjegersamarbeid",
-    "summary": "Advokatene til de store dagligvarekjedene argumenterer for at staten ikke har ført tilstrekkelig bevis for at prisjegeravtalen har gitt kunstig høye priser.",
-    "why_it_matters": "Saken kan få store følger for hvordan konkurransetilsynet regulerer dagligvarebransjen i Norge.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Konkurranse",
-      "effect": "Et eventuelt nederlag for staten kan svekke Konkurransetilsynets mulighet til å slå ned på informasjonsdeling mellom store markedsaktører."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Utfallet av rettssaken kan på sikt påvirke prisnivået i matbutikkene og graden av priskrig mellom kjedene."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Kjedene risikerer store bøter og strengere etterlevelseskrav dersom domstolen gir staten medhold i at samarbeidet skadet konkurransen."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/naeringsliv/i/8P6JOE/angriper-statens-teori-ikke-nok-til-aa-doemme-kjedene?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "Estland stenger grensen mot Russland etter sabotasjeforsøk",
-    "summary": "Estland velger å stenge sine grenseoverganger mot Russland som følge av det landet definerer som et alvorlig sabotasjeforsøk.",
-    "why_it_matters": "Forsterker den spente sikkerhetspolitiske situasjonen ved NATOs østflanke.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk og sikkerhet",
-      "effect": "Økt beredskap og stengte grenser bidrar til å isolere Russland ytterligere og skjerper den sikkerhetspolitiske tonen i Baltikum."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Euronews",
-      "url": "https://www.euronews.com/2026/11/30/estonia-shuts-border",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Konservativ seier i Spania åpner for regjeringssamarbeid med høyrepopulister",
-    "summary": "Det konservative partiet PP vant knepent i det spanske valget, men er avhengige av samarbeid med det innvandringskritiske partiet Vox for å sikre flertall.",
-    "why_it_matters": "Viser en vedvarende politisk dreining mot høyre i deler av Sør-Europa.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Politisk stabilitet",
-      "effect": "Inkludering av ytre høyre i regjeringssamarbeid kan føre til økt polarisering og endringer i landets sosiale og økonomiske reformer."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Associated Press",
-      "url": "https://apnews.com/article/spain-election-pp-vox-sanchez-df1",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Fugleinfluensautbrudd i Rogaland skaper frykt for eggmangel",
-    "summary": "Norgeshistoriens største utbrudd av fugleinfluensa har rammet et større oppdrettsanlegg, og massedrap på høner kan gi knappe ressurser framover.",
-    "why_it_matters": "Kan ramme matproduksjonen og gi merkbare utslag for norske matforbrukere.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Matforsyning",
-      "effect": "Redusert produksjonskapasitet i primærnæringen kan føre til midlertidig underskudd og høyere priser på egg i norske matbutikker."
-     }
-    ],
-    "sources": [
-     {
-      "name": "NRK",
-      "url": "https://www.nrk.no/rogaland/fugleinfluensa_-masseavlivning-av-honene-til-salte-kyllingoppdrett-kan-skape-eggmangel-1.18090495",
       "paywall": false
      }
     ]
