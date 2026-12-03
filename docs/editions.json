@@ -1,5 +1,232 @@
 [
  {
+  "id": "2026-12-03-08",
+  "hour": 8,
+  "date": "2026-12-03",
+  "generated": "03.12.2026 09:55",
+  "overview": "Oslo Børs faller markant tynget av en nedgang i oljeprisen, samtidig som globale markeder reagerer på nye kvante- og sikkerhetstrusler knyttet til kunstig intelligens og kryptovaluta. Sentrale aktører og myndigheter diskuterer fremtidens arbeidsmarked, der kunstig intelligens vil kreve omfattende kompetanseheving i årene som kommer.",
+  "stories": [
+   {
+    "title": "Nedgang på Oslo Børs og lavere oljepris",
+    "summary": "Oslo Børs åpner i rødt etter at oljeprisen har falt. Lavere energipriser legger umiddelbart press på de toneangivende olje- og gassaksjene på Oslo Børs.",
+    "why_it_matters": "Svingninger i oljeprisen rammer direkte de norske statsfinansene og verdien på store selskaper som finansierer velferdsstaten.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Oljeprisnedgangen reduserer inntjeningsforventningene for energiselskaper og drar dermed hele hovedindeksen på Oslo Børs nedover."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "Lavere petroleumsinntekter over tid kan svekke handlingsrommet i statsbudsjettet og redusere statens netto kontantstrøm fra oljevirksomheten."
+     },
+     {
+      "area": "Kronekurs",
+      "effect": "Svakere oljepris kan føre til at den norske kronekursen svekker seg ytterligere ettersom utenlandsk etterspørsel etter norske kroner avtar."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/boers-og-finans/i/7PKBk9/nedgang-paa-oslo-boers?utm_medium=rss",
+      "paywall": true
+     },
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ2M2R2p4WENHYWd0QS1nN1Nmanl4SGZZZUZDUDhaVnM1MUUxYU43eC1CTVBJckl1NHQ3TXBabnNPNU1YVWpVbGc1amNPemdCZXFXSFU2bWE4OWhWbmFOb0ZLQVlnLVE2UWpDQWd6NjNGUjYzSXNnY1lZZXFhNG1rMmp0bnBsTF9hM0pHdGRnUm5BbHVhTXlfanp3?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Kryptovaluta faller etter kvante- og sikkerhetsadvarsler",
+    "summary": "Kryptoprisene faller kraftig og Bitcoin nærmer seg 56.000 dollar etter at amerikanske teknologiselskaper og myndigheter har slått alarm om at avansert kunstig intelligens utgjør en alvorlig trussel mot nåværende krypteringsstandarder.",
+    "why_it_matters": "Trusler mot grunnleggende digital sikkerhet kan ramme tilliten til finansielle systemer og digitale aktiva globalt.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Økt usikkerhet rundt digital infrastruktur kan føre til at investorer trekker kapital ut av spekulative markeder som kryptovaluta og over til sikrere havner."
+     },
+     {
+      "area": "Regulering",
+      "effect": "Teknologitruslene kan tvinge frem strengere statlige reguleringer og krav til rask oppgradering av digital sikkerhet i finanssektoren."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZTNKZnNHcVlvSjRhQkNPSWpQSzRlQTlkNlQ2enpJRW5mcXNXRnNjdVBoaHA1ME9mMG8wcVVmd05abXlPeEoyRnFBN0VfNjNMZ3hVTzhabFAtdXF4T1Z4T2xUWXZsUnlScm5EXzVyRjZrSHpRWXljZGtHd2tDMTJFNXRNX0tkaTNubWppUGZjN3AzaENqLWtFakJfaXZ0ZmxidnlDZ1k5NGQwdUZtaFc2RA?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Verdensbanken og WEF: 89 millioner nye jobber innen 2032",
+    "summary": "En ny global rapport anslår at verdensøkonomien vil skape 89 millioner nye nettosjobber innen 2032, men advarer samtidig om at 64 prosent av arbeidstakerne vil trenge omskolering på grunn av automatisering og kunstig intelligens.",
+    "why_it_matters": "Mangelen på relevant kompetanse kan hemme produktivitetsveksten og skape flaskehalser i den globale økonomiske utviklingen.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Arbeidsmarked",
+      "effect": "Endrede kompetansekrav kan føre til strukturell arbeidsledighet for ufaglærte, samtidig som virksomheter må betale mer for spesialisert arbeidskraft."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Bedrifter blir nødt til å investere massive summer i opplæringsprogrammer for å unngå tapt konkurransekraft i takt med at teknologien utvikler seg."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "Stater må trolig styrke sine budsjetter for yrkesrettet utdanning og omskolering for å motvirke utenforskap i arbeidslivet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC International",
+      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Nvidia-sjefen grilles i Kongressen om AI-dominans",
+    "summary": "Toppleder Jensen Huang har vært gjennom omfattende høringer i Washington der amerikanske politikere har stilt kritiske spørsmål om selskapets markedsdominans og internasjonale teknologitransaksjoner.",
+    "why_it_matters": "Politiske restriksjoner og økt kontroll med teknologigiganter kan endre forutsetningene for globale investeringer i kunstig intelligens.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Politisk press og varslede reguleringer kan øke den opplevde risikoen knyttet til teknologisektoren og skape kortsiktige svingninger i verdsettelsen."
+     },
+     {
+      "area": "Handel",
+      "effect": "Strengere eksportkontroll og politisk overvåking av teknologiinvesteringer kan tvinge fram fragmentering av forsyningskjedene for avanserte brikker."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Høyere regulatorisk selskapsrisiko kan gjøre det vanskeligere og dyrere for oppstartsbedrifter å hente finansiering til maskinlæringsprosjekter."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/boers-og-finans/i/Xo843W/kongress-topp-alice-huang-ba-om-nvidia-jobb?utm_medium=rss",
+      "paywall": true
+     },
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUpoYXpqYVBJZnNHbmRqbzVDNFRPOXJWWElIZlh0UVFkbGg1V2hTbUY4WFBNUEhZLTk5bnQ2amhhSDR1dl9VZnlhQXVOZl8tV0FldlR5amRWTEtIU0lVZVBDdlZWU2F1eF9WOTAtWU1MWThwWmN3VlB2aWZxTlh4WTdJam95bkR4eWY5Zy1wUmhVM25CUUxZbmdldGhadXJ4cnJuYTRFNlR2N05GRzNmUWotdUZZazU5c1gyc1FDb3hwMFA0ZVI4?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Strid om norsk krafteksport og lav vannstand",
+    "summary": "Mens de norske vannmagasinene tappes videre, kritiserer Fremskrittspartiet den pågående krafteksporten og mener den burde vært midlertidig bremset for å sikre landets egne forsyninger.",
+    "why_it_matters": "Diskusjonen om krafteksport berører direkte norske strømkunder og industriens rammevilkår gjennom energikostnader.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Forbrukere",
+      "effect": "Lav fyllingsgrad i magasinene kan presse opp strømprisene for både husholdninger og bedrifter i de kommende vintermånedene."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Kraftkrevende industri risikerer å møte økte produksjonskostnader som svekker deres internasjonale konkurranseevne."
+     },
+     {
+      "area": "Regulering",
+      "effect": "Intensert politisk debatt kan føre til krav om nye politiske restriksjoner på krafteksporten for å skjerme det nasjonale markedet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/energi-og-klima/i/z0g8lK/uenige-om-krafteksport-saerdeles-uklokt?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "EUs nye subsidiekrav truer elbilsalget",
+    "summary": "En fersk studie viser at rundt 70 prosent av elbilene som selges i EU, ikke vil kvalifisere for de nye «Made in Europe»-subsidiene på grunn av strenge krav til lokalt innhold.",
+    "why_it_matters": "Dette kan endre konkurranseforholdene for bilprodusenter og påvirke takten i den europeiske det grønne skiftet.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Konkurranse",
+      "effect": "Lokale europeiske produsenter kan oppleve en konkurransefordel mot importerte elbiler som ikke oppfyller de strenge opprinnelseskravene."
+     },
+     {
+      "area": "Handel",
+      "effect": "Strenge subsidiekrav kan utløse handelskonflikter og føre til at utenlandske bilprodusenter flytter produksjon inn i EU for å unngå straffetoll."
+     },
+     {
+      "area": "Forbrukere",
+      "effect": "Reduserte subsidier på populære modeller kan bremse overgangen til elektriske kjøretøy for vanlige europeiske forbrukere."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLTQ2S0FHbG42S3YyTHN3NU1xcnJ5VnhfSW9tQkViajlzaEwxU0FheDNlQ29CeEt3cU1EbGlWSTdJNzliQ3A4VTZDWEx4cjJVTGd0OXVETGV0SzZ4ZTAyNDRjeHBETFlhUmhTcl9reVJNcVZyZ0VoVE5ScTI4d250ZGpodGY?oc=5",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "Russisk drone traff nær tysk ambassade i Kyiv",
+    "summary": "En russisk drone krasjet onsdag nær den tyske ambassaden i Kyiv og påførte bygningen skader. Tysklands regjering har som følge av dette innkalt den russiske ambassadøren på teppet og lovet å opprettholde støtten til Ukraina.",
+    "why_it_matters": "Hendelsen understreker den vedvarende sikkerhetstruselen mot diplomatiske baser og trapper opp den diplomatiske spenningen mellom Berlin og Moskva.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Sikkerhet og politikk",
+      "effect": "Angrepet bidrar til å sementere Tysklands politiske linje om økt militær og økonomisk støtte til Ukraina."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/ukraine-germany-summons-russian-ambassador-over-attack-near-kyiv-embassy/live-80126045?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     },
+     {
+      "name": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZFRweHUycHRIQ0VBX2Npc1lUOTJtLWltS1ZJVmdJU045dGE4LUVjTmZ1cEFfdFR1dl9KVW52WlFhaUNLQUJmUTVpMmFSa0dyM3RNRlltQjVGWHdGS1FfbDhGZmYxZWFSbEo2R1hqTzVjTDFsUUxrYzdvcUJYZElnQ3JR?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Nobelkomiteens leder kastet i dager før utdelingen",
+    "summary": "I en overraskende manøver har lederen for Den norske Nobelkomite blitt skiftet ut like før årets Nobels fredsprisutdeling finner sted.",
+    "why_it_matters": "Slike interne maktkamp- eller lederbytter i en så anerkjent internasjonal institusjon vekker stor oppmerksomhet og reiser spørsmål om komiteens uavhengighet.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Samfunn og omdømme",
+      "effect": "Saken kaster en skygge over årets prisutdeling og kan svekke tilliten til den tradisjonsrike prosessen rundt fredsprisen."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWWJCWVNhTF81dzFXRWJ2bFJwbWpKVGI3ei13NmZ4UTBRN1BuNmtodm5aNXdzVDFBaXFQQS03STF3d20tTlB2dUxERTJvaUJFQ043N1I3OHFIXzZVM3czZGZVX0ZlQ3BiWXZKLWRBSjl3R0p0N08tR2hrU1dHV05CQWtwUTI?oc=5",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-02-20",
   "hour": 20,
   "date": "2026-12-02",
@@ -927,193 +1154,6 @@
      {
       "name": "NRK",
       "url": "https://www.nrk.no/rogaland/fugleinfluensa_-masseavlivning-av-honene-til-salte-kyllingoppdrett-kan-skape-eggmangel-1.18090495",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-11-29-08",
-  "hour": 8,
-  "date": "2026-11-29",
-  "generated": "29.11.2026 17:10",
-  "overview": "Uken preges av diskusjoner rundt AI-boblens potensielle konsekvenser i finansmarkedene og geopolitiske spenninger i Midtøsten som påvirker energimarkedene. Samtidig viser tall fra USA at forbrukerne opprettholder handelen tross stramme budsjetter.",
-  "stories": [
-   {
-    "title": "Advarer mot alvorlige konsekvenser hvis AI-boblen sprekker",
-    "summary": "Analytikere og eksperter frykter at en eventuell korreksjon i kunstig intelligens-sektoren kan få ringvirkninger for bredere finansmarkeder. Sektoren har drevet store deler av børsoppgangen de siste årene.",
-    "why_it_matters": "Dette er avgjørende for norske investorer og globalfinansen på grunn av teknologiaksjenes enorme vekt i indeksene.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Vedvarende uro rundt verdsettelsen av teknologiselskaper kan presse investorer mot sikrere plasseringer og redusere risikoappetitten."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Selskaper som baserer sin vekst på høye forventninger til kunstig intelligens, kan oppleve kapitalinnstramming dersom finansieringskostnadene stiger."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/mMBB6g/hvis-ai-boblen-sprekker-vil-det-faa-alvorlige-konsekvenser?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "OPEC+ holder produksjonskvotene flate i første kvartal",
-    "summary": "Oljekartellet OPEC+ opprettholder dagens produksjonsnivåer til tross for geopolitisk uro og kapasitetskonflikter. Beslutningen bidrar til å stabilisere råoljeprisene på kort sikt.",
-    "why_it_matters": "Dette påvirker direkte de norske olje- og gassinntektene samt kronekursen.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Energi og råvarer",
-      "effect": "Uendrede produksjonskvoter kan holde energiprisene stabile, noe som demper inflasjonspresset knyttet til drivstoffkostnader for forbrukere."
-     },
-     {
-      "area": "Kronekurs",
-      "effect": "Stabile oljepriser gir en forutsigbar kontantstrøm for norsk økonomi, noe som kan styrke kronekursen mot internasjonale valutaer."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdEdtT0xObEZ3Qk8zRmU1RmlESHZtdE9xQXI5SXRJaFBVcUtlQ3FqdFJaejVfSnRia0tleHdyZ3ZVdDktY19fZVV4R1ZnYnBWdjBWMUloUmFQMWJ1Z3FkTkszbGVtcnBzWHJZNGw4RGZKSGgwNW5NeGdsUVd2TkNSNWVmLUZoM0dObmN6SnZlMkNiNVdxUnNBOV96T29zUEpJM1lLSVNicjlCU1A5TGNMN0NwOA?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Sparebanktopp frykter at regjeringen vil vingeklippe lokale banker",
-    "summary": "Sparebanken Norges sjef advarer om at kommende politiske grep kan ramme sparebankenes posisjon hardt. Han kaller utviklingen et potensielt nådestøtet for den tradisjonelle bankstrukturen.",
-    "why_it_matters": "Dette berører rammevilkårene for finansnæringen og kredittilgangen i norske regioner.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Offentlige finanser",
-      "effect": "Endrede rammevilkår for regionale banker kan påvirke deres utbyttekapasitet, noe som indirekte berører lokale samfunnsmidler og lag."
-     },
-     {
-      "area": "Konkurranse",
-      "effect": "Strammere reguleringer kan svekke sparebankenes konkurransekraft mot de store gigantenes markedsandeler i personmarkedet."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/5309VK/frykter-for-sparebankenes-fremtid-naadestoetet?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Demokratene vil tette skattehull for amerikanske teknologimilliardærer",
-    "summary": "Amerikanske politikere retter søkelyset mot skatteordninger som har kommet teknologieliten til gode. Forslaget kan føre til økt skattetrykk på formuer knyttet til store aksjeposter.",
-    "why_it_matters": "Dette kan endre kapitalstrømmer og skattemodeller som også inspirerer europeisk politikk.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Regulering",
-      "effect": "Strengere skatteregler for milliardærer kan tvinge frem nedsalg av aksjer for å dekke skattekrav, noe som kan påvirke likviditeten i markedet."
-     },
-     {
-      "area": "Offentlige finanser",
-      "effect": "Økt beskatning av formuer kan bidra til å tette budsjetthull i USA, men kan samtidig øke risikoen for at kapital flyttes ut av landet."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFhtSGROLUlZSG1BZFdBYVdfajBocHc1cV9tR0xSOEk5bVU5ZlNpQnlRdjdoMHVLOGJpdXNDMnJaNllkNjFab3F3TlpuV0xsTnRvTHBXX3NQRmJLRVd2d2RsSHBTaWRwWmdWZ2J3RGROd0FKcUk1LWI1S0ttYV93Sk5HWVg?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "USAs største bankkollaps siden 2024 et faktum da United Fidelity Bank blir beslaglagt",
-    "summary": "Amerikanske myndigheter har tatt kontroll over United Fidelity Bank i det som fremstår som landets største bankkollaps på flere år. Hendelsen skaper uro rundt mindre finansinstitusjoners robusthet.",
-    "why_it_matters": "Det setter søkelyset på konsekvensene av høye renter for regionale banker med svakere balanser.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Renter",
-      "effect": "Stramme finansieringsvilkår og høye kapitalkostnader kan fortsette å presse sårbare institusjoner som har store bindinger i illikvide eiendeler."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Frykten for at flere regionale banker skal oppleve problemer, kan skape kortsiktig volatilitet i banksektoren internasjonalt."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFNMakFiaWlRTE51Q1Juc2RsNE1wOGhhckg0dlkwcTdZc0NHREpiZU92LXRGWkNram90Yi13SEhDVjVHVS1tMXdzMWcxdmFnLUFFOVFLb0JNOEhfYkNlaWh2SGVMWDBMZ1VpRGdERmtDcjF6ZVRmZktYU3B1RkRKeDJGTDRPWjlJM1pneGtkLTJKUW1Ic1N5c0JNTHB4NUhYVDhmddIBqgFBVV95cUxPZEVSbVlaemZRMFlWNVliVV9fZXBDLUVhMEdLbGhoZFNQaFN1Wldsd3prQ01ZRmhzdXAwZm9ONWJ4QnoxRGJIcFFjS1NRaUp0QkFjZGI2VThORk9pUzUxekg2UGJ6MFlqMUJxaFc1bGZLSERxakM2RU9ZNXBlQWVNTXAzb1JWQ0FyVUdBclFHUXJFcEJfbEhSWEl4RkRNaWdqQ1dpeFByRXAtZw?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Britiske husbyggere i storstilt tilbakekjøp av egne aksjer",
-    "summary": "Flere toneangivende britiske boligbyggere velger å bruke store summer på å kjøpe tilbake egne aksjer for å støtte opp om kursen i et krevende marked.",
-    "why_it_matters": "Viser hvordan selskaper i eiendoms- og byggesektoren håndterer lav etterspørsel og høye renter.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Aksjetilbakekjøp kan gi en kunstig støtte til verdsettelsen, men reflekterer samtidig mangel på mer lønnsomme investeringsmuligheter i nybygg."
-     },
-     {
-      "area": "Bolig",
-      "effect": "Lav nybyggingstakt kan opprettholde ubalanser i boligmarkedet på sikt, noe som holder prisene oppe når rentene faller igjen."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWR3cG5nSGIzdGM3RkRNNDNlVzR5WE9rYVMxQjJ4anU4S2k3c1VGWTVLWEcxdFp5X08wRTlXbU5aSkVuenF6aGJuaUlRVWZJZF9fWGJTTjAzR2xBd09tNy1DcFZVNy04b3I4ZG9DXzdoUUI2V1U0cEV2a0puR19qc05pZTE?oc=5",
-      "paywall": true
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "USAs forbrukere brukte milliarder på Black Friday",
-    "summary": "Handelsstatistikker viser at amerikanere brukte enorme summer under årets Black Friday, til tross for bekymringer rundt generell kjøpekraft og inflasjon.",
-    "why_it_matters": "Gir en tidlig indikasjon på styrken i det private forbruket før den viktige julehandelen.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Forbrukertrender",
-      "effect": "Høye omsetningstall viser at forbrukerne fortsatt prioriterer handel når varene prises med rabatter."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmQ4UmVJampWWTVTbVRZUXdmOWV3NTJjUmtEandlYjJHMmxUNjVHekdQTzNtR3ktdUZ1WHNtQWV6a1I5ZkkyT0didzczVlhhZHcydnc0V0xjdnRBRzVPMk1RQ0E1bzkyYUItSENJVl8wWlRkYXNWajlsbE1LRmJuTlQtRjhSZTNUemxBSHg0M3FuaDlqdV9ENzQ5Yw?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Pakistan sender tropper til Saudi-Arabia for å styrke forsvaret",
-    "summary": "Pakistan har besluttet å sende militære styrker til Saudi-Arabia for å bidra til landets forsvar etter nylige angrep fra houthi-militsen.",
-    "why_it_matters": "Markerer en opptrapping av de regionale sikkerhetsalliansene i Midtøsten.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Endrede maktbalanser og styrkede forsvarsavtaler kan påvirke stabiliteten i regionen der en stor del av verdens olje utvinnes."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5",
       "paywall": false
      }
     ]
