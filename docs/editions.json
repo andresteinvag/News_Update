@@ -1,5 +1,289 @@
 [
  {
+  "id": "2026-12-05-08",
+  "hour": 8,
+  "date": "2026-12-05",
+  "generated": "05.12.2026 17:16",
+  "overview": "Uken preges av betydelig uro i finansmarkedene, der teknologiaksjer og kryptovaluta faller kraftig etter regulatorisk usikkerhet og svakere risikovilje. Samtidig skaper fastlåste forhandlinger om statsbudsjettet og vedvarende høye strømpriser hodebry for norsk næringsliv og politisk ledelse.",
+  "stories": [
+   {
+    "title": "Bredt fall for AI-aksjer etter regulatorisk granskning av Nvidia",
+    "summary": "Teknologitunge indekser på Wall Street falt markant mot slutten av uken etter at Nvidia varslet om svakheter i sin interne regnskapskontroll og ble møtt med tøffere granskning av sine brikkeleveranser. Flere høyt verdsatte selskaper innen kunstig intelligens ble dratt med i dragsuget, noe som slettet ukens samlede børsoppgang.",
+    "why_it_matters": "Nvidia er en hjørnestein i den globale AI-bølgen, og svakheter i selskapets rapportering eller forsyningskjeder kan ramme verdsettelsen i hele det globale aksjemarkedet.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Fallende tillit til regnskapskontroll og politisk granskning av Nvidia kan utløse en bredere multippelsammentrekning for høyt prisede teknologiaksjer."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Økt regulatorisk oppmerksomhet og granskning av brikkeeksport kan forsinke AI-investeringer og skape usikkerhet for selskaper som bygger datasentre."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODdSRUpPYzQ1SGF1T01UVU8xaUVkYXFka1RfSUdnelBpYWFnVEhxOEo2c3dNRjdkaUlvY1AyclM2Wms3dE5jQlZJaTQzTzgwQndJQS1JME9YQzdTVk5iQUpBQXdmdmRJZWFfSEhPM0hWeVJZYkFpeGtHZkhMWnlmczBJeUR0YTFVeWpVMV9nN2tPUFBRY2g0?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzFyc0liczVBSUpZdzhTZTNvTTQwdlQwaC1XN0dVdmxJVnd3enk0MGFSODNFT2dwcHhHdkJqLUVia3pIdlBmVk5PajFNUGs0R3BTMjBLUEZ3YnplTzlTcTFzdXllcUlSbHFyM0pocW1CRWJPS2M3d21aUzI3elRCVUJaeTI?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVkgzdTl5eWVrQ1dqTC1hRFBIcHQ0LXBRbHRBSS1NX3hmdE9KLUlZVWJ3ZGk5T1g3YWt6eEEzY01ZbVc4RHRmMUMxNVRsM0NFSkJYMlpHSWFrdVJvNWJjLU9sVWlCNjVUOFZuRlZ6WkpHRE40Q3lLTzd0MnBIdXFZcHVDTVhDNFFJaXFyLWh6WWZMVWJEbW9vSU5yZ2NQZGpnZi1QVl9UMA?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Kryptokrakk utløser milliardtap og handelsrush",
+    "summary": "Bitcoin stupte over 13 prosent ned mot 41 000 dollar, noe som har påført institusjonelle investorer og Wall Street et tap på titalls milliarder dollar. Det kraftige kursfallet har samtidig utløst ekstraordinær handelsaktivitet på både internasjonale og norske kryptobørser ettersom posisjoner tvangslikvideres.",
+    "why_it_matters": "Det markante prisfallet setter institusjonelle aktørers risikostyring på prøve og reduserer likviditeten i det bredere spekulative finansmarkedet.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Store tap på derivatposisjoner og gearede kryptoinvesteringer kan tvinge tradisjonelle finansinstitusjoner til å redusere risiko og hente inn likviditet."
+     },
+     {
+      "area": "Forbrukere",
+      "effect": "Betydelige formuestap blant private kryptoinvestorer kan redusere husholdningenes disponible inntekt og dempe forbruket i de berørte markedene."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41Y2VkSEpJNkhpZ0JOdl9FXzY3QXFaVnpmSmpFM1NUQXVSblo4LWtjWFlWWjdQMnVLLUx0RnZsNHd2V1RXZUVkUUFhSUdWeTNaclktRTdqUE02emJKZlBlVURDdnZXZjNrYVdFR1hxamIyTV9ESFE?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcXVoRVVsZkVVdktUTHlsSXZyOHRqckFwNUcxZWdEUjBKaksweEsxcGFLVGw4QjhKQTVPTFJ5dHJCLVMzM2JVVEk3Y0xNZFBxSkR3ajVIaDJsdy1ZZFhOQXlBTUNwWjJlSnRtZjlRVG8tanJ2V0p5YU9XSW9jdmZ1T3JFRVN5eWRybFZhclYtTmVNQzZ0Ml92NUkxSW1SeFFUMWpmX2ZyZEtlb2tYNkJtS0NLTQ?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Dagens Næringsliv",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTlE2Slg2Ukl5UEFpRFFMY1YyNjdjeHJpa3Rkd2ZRbm1QTWVEdkQ4aVRnWXZSWGsxM2U1dXAwZUxnLUE4cGVFam83RFNRTHRmQjdSd2RGdWt3OWhwbDF1UjNobkZIOTN0QkJxcERzYmZILVBDU1BiVmtFV2d0NDBPWmZuR2VtaE1tZ2NBVDFWTW9KaHJnSDI2aEJWeXNKTTF0M2VlcW5rLUk?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Budsjettkrise truer statens drift mens iskantsonen forhandles",
+    "summary": "Stortinget forhandler på overtid for å lande neste års statsbudsjett, og dragkampen står blant annet om en mulig innstramming av iskantsonen. Uten enighet innen nyttår risikerer staten midlertidig full stans i offentlige utbetalinger og skatteinnkreving, samtidig som oljenæringen i nord advarer kraftig mot endrede rammebetingelser.",
+    "why_it_matters": "En politisk budsjettkrise kan skape usikkerhet om offentlige utgifter og rammebetingelsene for Norges viktigste eksportnæring.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Offentlige finanser",
+      "effect": "Dersom Stortinget ikke blir enige om et statsbudsjett før nyttår, risikerer staten midlertidig stans i utbetalinger og skatteinnkreving med store administrative kostnader."
+     },
+     {
+      "area": "Energi og råvarer",
+      "effect": "En eventuell sørlig flytting av iskantsonen kan begrense framtidige letearealer i Barentshavet og svekke investeringsviljen for petroleumsnæringen i Nord-Norge."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/norsk-oekonomi/i/WmOeaa/dette-skjer-uten-et-statsbudsjett?utm_medium=rss",
+      "paywall": true
+     },
+     {
+      "name": "NRK",
+      "url": "https://www.nrk.no/tromsogfinnmark/budsjettkrisen_-_-lei-av-at-det-alltid-er-vi-i-nord-som-er-forhandlingskortet-1.18093549",
+      "paywall": false
+     },
+     {
+      "name": "Aftenposten",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTDBXY0JXMjhuR3prTTJfdHBGTHBMV0NtUWJlN180cG5OYk9Yazh1aEVjbHQ3aW9sUXd1VWFJOXIxTlZQbWNONnViMTc1RUpKOTVzR3pwTzZBZm8xMVU3aGRUTlBVVlJGUXpkc1hFaDEwd0F0bUhhNVAzbTFmNHlEWHVTcWNMMlVqcUthVHg3eGNrekFrby0teU1lSzZQWU9ocVNmNmhad3hyak1rbVRfNkRROE4tbDZzXzF6dTFRblF3ZGVZOFdyWXRuUWRvOEhUSWZjWkNQZzItWllSRDU4?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Strømprishopp rammer norske bedrifter: Krav om tiltak vokser",
+    "summary": "Uforutsigbare og høye strømpriser skaper store vanskeligheter for norsk næringsliv, og Ap-topper tar til orde for bedre fastprisavtaler for å skjerme bedriftene. Det er særlig små og mellomstore virksomheter uten mulighet til å sikre langsiktig kraft som opplever situasjonen som kritisk.",
+    "why_it_matters": "Vedvarende høye strømkostnader svekker konkurranseevnen og lønnsomheten i fastlandsøkonomien og kan presse opp konsumprisene.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Høye og svingende strømpriser svekker lønnsomheten og likviditeten til små og mellomstore industribedrifter som mangler fastprisavtaler."
+     },
+     {
+      "area": "Inflasjon",
+      "effect": "Økte energikostnader for produsenter og tjenesteytere kan veltes over i høyere sluttbrukerpriser og dermed forsinke Norges Banks inflasjonsmål."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/energi-og-klima/i/536OAm/stroemsjokket-situasjonen-er-utrolig-utfordrende?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Saudi-Arabia kutter oljepriser til Asia",
+    "summary": "Det statlige oljeselskapet Saudi Aramco har besluttet å kutte alle sine offisielle salgspriser på råolje til asiatiske kjøpere for levering i januar 2027. Prisreduksjonen tolkes som et tegn på svekket etterspørselsvekst i store importland som Kina og skjerpet konkurranse mellom råoljeprodusenter.",
+    "why_it_matters": "Prisbeslutninger fra Saudi-Arabia setter retningen for det globale oljemarkedet og har direkte innvirkning på Norges eksportinntekter.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Saudi-Arabias priskutt reflekterer svakere asiatisk etterspørsel og kan legge et nedadgående press på de globale råoljeprisene på kort sikt."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "Et fall i oljeprisen vil redusere den norske statens petroleumsinntekter og dermed begrense innskuddene til Statens pensjonsfond utland."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDllbWU4ZGRSaDVOSk9MVDJLWVJVVHp4TG5mZkFVZDU3a04weGpWbVd2X2FjZmNRRUxNVnN3bXpzZWpuNTVOYWhRWnpVekdzRjVqaU5hMzZWUGxWM1Z0MDM4WGhzVnVBRG1RWUtUM3RGQWVFZGpoenJSdEpZY05GWEd5Y1RzQ3hNVkkzWXliUXFzS2dZZGF3LUJ6R1JkYmlURTQyTVNPX2Utcjl3?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "KI omskaper arbeidsmarkedet uten dramatisk arbeidsledighet",
+    "summary": "Nye arbeidsmarkedsdata viser at kunstig intelligens så langt ikke har utløst en bølge av masseoppsigelser, men teknologien endrer allerede hvordan ansettelser gjøres og hvilke oppgaver arbeidstakere utfører. Samtidig pekes det på at også høyt utdannede kunnskapsarbeidere som økonomer nå merker økt automatisering.",
+    "why_it_matters": "Strukturelle endringer i arbeidsmarkedet påvirker produktivitetsvekst, lønnsdannelse og fremtidig etterspørsel etter kompetanse i både Norge og globalt.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Arbeidsmarked",
+      "effect": "Selv uten umiddelbar massearbeidsledighet krever implementeringen av KI rask omstilling og etterutdanning, spesielt innen administrative og analytiske yrker."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Bedrifter som lykkes med å integrere KI-verktøy i arbeidsflyten kan oppnå betydelige effektivitetsgevinster som over tid styrker marginene."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC International",
+      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+      "paywall": false
+     },
+     {
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMDN5YUxpWFBDMW81OXBqZlBYMTNOTzliTHNpRWpWX2p5X1ZsdV9fbjlOR19KWUxSOEhLbUIyVE5KWHlUaHFaT1g3djhRQVI3SjQzR3hwZEZIMFFZWjJiNlR3Nlk4LW1fQkE2VzBIQzFJMkRFYS13N2JlWmZBMlVvTXgwX0g?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Kinesiske elbilprodusenter trapper opp priskrigen i Europa",
+    "summary": "Toppsjefen i kinesiske Geely varsler at den aggressive priskrigen på elbiler nå for alvor når britiske og europeiske markeder. Siden Storbritannia og deler av Europa ikke har innført like høye straffetoller som USA, ser kinesiske aktører regionen som en attraktiv arena for å kapre markedsandeler.",
+    "why_it_matters": "Intensivert priskonkurranse kan presse europeisk bilindustri samtidig som det påvirker forbrukerpriser og tempoet i overgangen til nullutslippsbiler.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Konkurranse",
+      "effect": "Aggressiv prising fra subsidierte kinesiske produsenter kan presse marginene til etablerte europeiske bilprodusenter som allerede sliter med høye overgangskostnader."
+     },
+     {
+      "area": "Forbrukere",
+      "effect": "Lavere elbilpriser i det europeiske markedet gir økt kjøpekraft for husholdningene og kan bidra til å akselerere det grønne skiftet i transportsektoren."
+     }
+    ],
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+      "paywall": false
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "F-16 jagerfly styrtet ved Hormuzstredet – pilot reddet av dronebåt",
+    "summary": "Et amerikansk F-16-fly styrtet over Hormuzstredet i nærheten av Iran, men piloten ble velberget reddet opp av en autonom dronebåt. Hendelsen inntreffer i en periode med skjerpet militær beredskap i Persiabukten og uttalelser fra iranske myndigheter om landets evne til å ramme amerikanske baser i regionen.",
+    "why_it_matters": "Hormuzstredet er verdens viktigste flaskehals for oljetransport, og enhver militær hendelse her skaper frykt for eskalering og forstyrrelser i forsyningslinjene.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Hendelsen understreker den skjøre sikkerhetssituasjonen i Hormuzstredet, der militære uhell raskt kan eskalere spenningsnivået mellom USA og Iran."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnJwQTluWDN3NW53dmFIM1A5X2VzRU5hbU9oSjJEaXhVbUNSbm1QM05SSl9Nd210eWc5V19rRVdiY3Y2Rl9JbF9MVW9STWh2QzFHQUhKRDVYaDRONGZBM0F3TGlyMHV4aFYyZ0tEWXZjdlMwdk8yVU42Q3ZzaTY2bk40Nm1VUGtMdzgwZ2NlSUxIb2oxZ1E?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0l2bW1fWHpHN2VETnNPZjcwb19nVV9TNXpRVEhOalRCZjdwNmlPMWJxN0RHYjFfZ2I1VTFOLWhXdWJPZ01LbFhUWkpFOWtKZ3BJNUtDbmV4VHBqemNJR2lKLVZLZUpRWTFfTnc4aTc2ZG5YOFdzR3pwWG5sTHEwWk1qOWNhNjlXOUN2aUNWNXBSU18zU3c?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Militante angrep gruveanlegg i Pakistan og tok utenlandske gisler",
+    "summary": "Væpnede separatister har angrepet Reko Diq-kobber- og gullprosjektet i Balutsjistan i Pakistan, der minst fem personer ble drept. Flere utenlandske gruvearbeidere, inkludert australiere og sørafrikanere, er tatt som gisler av angriperne.",
+    "why_it_matters": "Sikkerhetssituasjonen i mineralrike utviklingsregioner er avgjørende for globale forsyningskjeder av kobber og andre råvarer nødvendige for elektrifisering.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Angrepet mot internasjonale gruveprosjekter kan skremme utenlandske investorer fra utviklingsland og svekke forsyningssikkerheten for kritiske industrimineraler."
+     }
+    ],
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "MI6-sjef advarer mot KI-våpen og russiske sabotasjeaksjoner",
+    "summary": "Lederen for Storbritannias etterretningstjeneste MI6 advarte under en sikkerhetskonferanse i Doha om at verden står overfor en farlig opptrapping av cybersabotasje og attentatforsøk knyttet til Russland. Hun tok til orde for etablering av internasjonale nødlinjer for kunstig intelligens for å forhindre utilsiktet militær eskalering.",
+    "why_it_matters": "Internasjonale advarsler om cyberkrigføring og autonom teknologi påvirker nasjonal beredskap, kritisk infrastruktur og vestlig forsvarsallokering.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Advarslene kan føre til skjerpede statlige krav til cybersikkerhet og økte forsvarsbevilgninger blant vestlige allierte over de kommende årene."
+     }
+    ],
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     },
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-03-20",
   "hour": 20,
   "date": "2026-12-03",
@@ -923,213 +1207,6 @@
      {
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks?traffic_source=rss",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-12-01-20",
-  "hour": 20,
-  "date": "2026-12-01",
-  "generated": "01.12.2026 09:56",
-  "overview": "Dagens finansmarkeder preges av oppgang på Oslo Børs og sterk vekst i asiatisk teknologi og eksport, samtidig som amerikanske renter stiger og sentralbankforventninger holdes i sjakk. Internasjonalt forsøker kreditorer å redde kriserammede selskaper, mens geopolitiske møter og handelsbånd knyttes tettere i Asia.",
-  "stories": [
-   {
-    "title": "Oppgang på Oslo Børs – Orkla legger fram nye vekstmål",
-    "summary": "Oslo Børs opplever god stemning med oppgang i flere tungvektere, der blant annet Orkla stiger etter å ha lagt frem sine strategiske mål og ambisjoner for de kommende årene. Analytikere fremhever også spennende muligheter i utvalgte selskaper.",
-    "why_it_matters": "Orklas fremtidsplaner gir viktige signaler for norsk konsum- og industrisektor, og påvirker direkte investorenes sentiment på Oslo Børs.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Fornyet optimisme rundt Orklas fremtidsutsikter kan løfte verdsettelsen av tradisjonelle norske konsernselskaper og tiltrekke seg økt kapital fra institusjonelle investorer."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Klarere strategiske mål fra landets største merkevareselskap kan tvinge konkurrenter til å stramme inn sine egne kostnadsrammer og spisse sine markedsandeler fremover."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/2vdpj4/oppgang-paa-oslo-boers-orkla-stiger?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "Finansavisen",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95YlVyT2VPUThKeFdUc2dPaG1zRmlONlE2ZWcybm9TN3IzUzk5NElEYjRteTJXcFYxejhMcDVMUzVfTF8xT3dyT3hIT3RXbVRkUlZSdTBRYTlxU3N1R3ByU1pDV3FjZkFWV0JPTlRwTkN3VUpuTXBmODZWamRZZUU?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Sør-Koreas eksport dobler seg drevet av eksplosiv etterspørsel etter halvledere",
-    "summary": "Sør-Koreas eksporttall for november viste en dobling sammenlignet med året før, i hovedsak drevet av en formidabel økning i forsendelser av mikrochips og annen avansert teknologi.",
-    "why_it_matters": "Dette gir et svært positivt bilde på den globale etterspørselen etter teknologi og halvledere, noe som smitter over på teknologisektoren internasjonalt.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Handel",
-      "effect": "Den voldsomme veksten i halvlederforsendelser bekrefter at den globale etterspørselen etter avansert teknologi forblir robust til tross for makroøkonomisk motvind."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Sterke tall fra sentrale teknologieksportører kan styrke investorenes tillit til globale halvlederprodusenter og løfte forventningene til sektorens fremtidige kontantstrømmer."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Amerikanske statsobligasjonsrenter stiger i takt med renteforventninger",
-    "summary": "Renten på amerikanske statsobligasjonslån klatrer oppover i kjølvannet av økt optimisme i Wall Street samt markedsaktørnes forventninger om at Federal Reserve kan komme til å foreta nye rentegrep.",
-    "why_it_matters": "Høyere amerikanske renter setter standarden for global finansiering og kan legge press på internasjonale kapitalstrømmer og valutakurser.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Renter",
-      "effect": "Stigende amerikanske statsobligasjonsrenter drar opp kapitalkostnadene globalt, noe som kan gjøre det dyrere for selskaper og stater å refinansiere sin gjeld."
-     },
-     {
-      "area": "Kronekurs",
-      "effect": "Høyere avkastning i amerikanske dollar kan styrke USAs valuta ytterligere og gjøre det mer krevende for en liten råvarevaluta som norske kroner å hevde seg."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Kina forlenger visumfri politikk for å stimulere turisme og handel",
-    "summary": "Kina velger å forlenge sin visumfrie innreisepolitikk frem til slutten av 2028 for en rekke land, i et forsøk på å tiltrekke seg flere utenlandske besøkende og styrke det økonomiske samkvemmet.",
-    "why_it_matters": "Tiltaket kan bidra til å styrke internasjonal handel, bedre relasjonene til vestlige økonomier og øke den økonomiske aktiviteten i Kina.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Forlengelsen av visumfriheten kan bidra til å dempe spenninger mellom Kina og viktige handelspartnere ved å opprettholde åpne kanaler for næringsliv og turisme."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Lavere barrierer for forretningsreiser kan gjøre det enklere for globale selskaper å opprettholde fysisk tilstedeværelse og gjennomføre transaksjoner i det kinesiske markedet."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmYzcVU3cVZDQU5rV3dpWE9LaDY4SXpMX0FTdWMwTS0tcG5hdEZDNlV1VGhkUENiM2JUSl9KZnpCU3FVYjljSkR2X0JvWERnR3A4NXRJSi12RWdweFd1MUlIUDAyeU94RVZyV1VWNEtHblZUSk1tbFFNN1pJM1FLb0tPQXFNVmpkSzZwZGJ6R3VvYkpoSFNieVlB?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/china-extends-visa-free-policy-for-49-countries-including-germany/a-80103191?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Thames Water-kreditorer tilbyr regjeringen gullaksje i massiv redningsplan",
-    "summary": "Kreditorne bak det kriserammede britiske vannselskapet Thames Water har lagt fram et siste redningstilbud der de sletter en stor del av gjelden og tilbyr staten en spesiell eierandel for å unngå konkurs.",
-    "why_it_matters": "Saken viser sårbarheten i store infrastrukturinvesteringer og kan kreve statlig inngripen som påvirker offentlige finanser i Storbritannia.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Offentlige finanser",
-      "effect": "En potensiell statlig innblanding eller overtakelse av kritisk infrastruktur kan øke statens gjeldsbyrde og kreve omprioriteringer i det britiske statsbudsjettet."
-     },
-     {
-      "area": "Regulering",
-      "effect": "Krisa kan tvinge frem strengere statlige krav og kontrollmekanismer for private aktører som forvalter samfunnskritisk infrastruktur og offentlige tjenester."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcjFCbmg2ajZCZDlSRFN6QnQwNmlGRWQ4aVNLLS1UaU53ek5abllseVIxQTgxR3RPT25QdjhLVDM0djZkREhhLXVYbFBmYWRRNExxUmdaNU9pYWY4UzlpUlVWeTNONnNUY1hFMnJxOHJCc3hVSG9LMzl2OTFMbXlDSVlvZE0?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Kopparpriser stiger etter månedlig nedgang, mens råvaremarkedet henter seg inn",
-    "summary": "Prisen på kopper er på vei opp igjen etter å ha registrert sin kraftigste månedlige nedgang på femten år, drevet av fornyet aktivitet i industrisektoren og globale markeder.",
-    "why_it_matters": "Kopper regnes som en temperaturmåler for global økonomisk aktivitet, og svingninger i prisene påvirker industri og råvareprodusenter sterkt.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Energi og råvarer",
-      "effect": "Prisrebounden i industrimetaller kan girt økte inntekter til globale gruveselskaper, men samtidig øke kostnadspresset for produsenter av elektronikk og grønn teknologi."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Svingningene krever at industribedrifter sikrer seg bedre mot råvareprisrisiko for å unngå uventede marginfall i sine kommende produksjonssykluser."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHBxWWlBbF9CQWRDektjVW1CQ3RQQ21OczNwanZaekUzNDZKRVBDSFgxdjBQY1pJZWJoUURXQnJlTlE5aEFNVV82MHE2bUlNbVdKdktINEtTdUdFeEptTzEtWGk4cGhwajRJR3E0eUZxbXI0WVltMG5FN3I3dnczYXlUMTFBOGU2b1Rnd0pKQjF1d1MxSWZVVVVBWGZoY0NMOFpFbHVJZ3FyRV9aS01SbWV4WQ?oc=5",
-      "paywall": true
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "Nord-Koreas leder Kim Jong Un på historisk statsbesøk i Kina",
-    "summary": "Kim Jong Un har ankommet Beijing med tog for å delta i samtaler med Kinas president Xi Jinping, i det som markerer hans første statsbesøk til nabolandet på mange år.",
-    "why_it_matters": "Møtet er av stor geopolitisk betydning og kan påvirke maktbalansen og alliansene i Øst-Asia i en spent internasjonal situasjon.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk og sikkerhet",
-      "effect": "Tettere politisk og diplomatisk koordinering mellom Beijing og Pyongyang kan endre maktbalansen i Øst-Asia og øke spenningen i forholdet til vestlige land."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VaVJwV3BpRHRGT2gzS0hqX2Q5NHVvVVM0eFpVOWhlbkdTcEdLZVo5VlVEWlM5TXRRTXNQbWl4N21ZZlNmOWJoVk1KZlNYOXpDVXRMY25KU25iSVNxWXlFRFBpcG5rRFliRFNMZU5nVmM?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFk4aXR3bVFaNkVMdF9MZVlWUk9UZkRZcVJBSnI4MGEwVVo1T2xkMzNLVlUtaUVud2FqVkg1U2txNnVUbG5ESUJUWFlsNnFNYkZQY3VkQ3NFM2xiQnNLQmhMTmRHbjJpaUpjNUhzazZIejR0RktlSFI1Y2RpbGY5MmVENFVFTkRWdi1XdkxwRDVRd3o3a1JF?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Stortinget ber regjeringen skjerpe innsatsen for barns sikkerhet",
-    "summary": "Stortinget presser på for at regjeringen skal øke tempoet i tiltak som verner barn mot digitale trusler og skadelig innhold, i en sak som vekker bredt politisk engasjement.",
-    "why_it_matters": "Saken berører lovgivning og sikkerhet på nett som kan få direkte konsekvenser for familier og tech-regulering i Norge.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Samfunn og politikk",
-      "effect": "Økt politisk press kan tvinge frem raskere lovendringer og strengere nasjonale krav knyttet til barns digitale sikkerhet og personvern."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Aftenposten",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSk5zQVdQV0ROa0VFWk5lZGVodXJVVkRtZmwxanZzbzRzMWJnVmNPMmtLZmRQTEh1V3g0ZmFmM3djWFZkVzhzYnAwV1BLRExzU2R4VExZLVVCMjJfdHZySkhfZTFYcER0WWJyM0VWZUdKbXdUOWViODcyVkljZFhaNGdCcG42VmE4cTRJOEM3aHgzQXF4VWNSX2NiakJGX1h2cDVIQW1ZMmpYc3hkTGZNUHNOQzhjNWJ1SkdFaEJucw?oc=5",
       "paywall": false
      }
     ]
