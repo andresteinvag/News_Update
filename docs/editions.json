@@ -1,5 +1,309 @@
 [
  {
+  "id": "2026-12-09-08",
+  "hour": 8,
+  "date": "2026-12-09",
+  "generated": "09.12.2026 23:18",
+  "overview": "Den amerikanske sentralbankens ferske renteheving og signaler om ytterligere innstramminger skaper bølger i finansmarkedene og setter søkelyset på sentralbankers uavhengighet. Samtidig preges det økonomiske bildet av vedvarende press i bolig- og arbeidsmarkedene, samt økende handelspolitiske spenninger mellom Europa og Kina.",
+  "stories": [
+   {
+    "title": "Den amerikanske sentralbanken hever renten og trosser Trump",
+    "summary": "Federal Reserve har hevet styringsrenten med 25 basispunkter og signaliserer ytterligere to rentehevinger i 2027 for å bekjempe gjenstridig inflasjon. Beslutningen skjer til tross for kraftig offentlig press fra president Donald Trump, som krevde umiddelbare rentekutt. Sentralbanksjefen understreker komiteens uavhengighet i arbeidet med å sikre prisstabilitet.",
+    "why_it_matters": "Amerikanske renter setter retningen for globale kapitalmarkeder og begrenser handlingsrommet for andre lands pengepolitikk, inkludert Norges Bank.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Renter",
+      "effect": "Høyere styringsrente i USA kan forsinke rentekutt globalt og tvinge andre sentralbanker, inkludert Norges Bank, til å holde rentene oppe lenger."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Økende finansieringskostnader og høyere avkastningskrav kan legge press på aksjeprisingen, spesielt for vekst- og teknologiselskaper med fremtidig inntjening."
+     },
+     {
+      "area": "Geopolitikk",
+      "effect": "Den åpne konflikten mellom Det hvite hus og sentralbanken kan skape betydelig politisk usikkerhet rundt Federal Reserves fremtidige uavhengighet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOem1mT0dlejFJQVFLM1BscFRQXzhPdm9aQ1d4eGU5Rng3RUhOUEVpS3JhRVBpOWprWVFqSGllWlVzNXUxR0VuWTJGMTBZcG50M1FDaHd1RnZkcXN1TExHVG1BWkRYdVJoY2NhOVFTbW80Q01BSk9EMXNHdVhzRWJzazNsd0JrMDIycVphQlc5NzNkTnhGbE9RU2dWQmNXdXE5SF9yRDhWQko?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     },
+     {
+      "name": "CNBC International",
+      "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+      "paywall": false
+     },
+     {
+      "name": "E24",
+      "url": "https://e24.no/boers-og-finans/i/8P6a6W/usas-sentralbank-hever-renten?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Bruktboligsalget i USA faller til sitt laveste nivå siden 2010",
+    "summary": "Omsetningen av eksisterende boliger i USA stupte i november til det svakeste nivået på seksten år. Vedvarende høye boliglånsrenter holder kjøpere borte fra markedet og skaper sterk innlåsingseffekt blant boligeiere. Utviklingen understreker hvor hardt innstrammende pengepolitikk rammer den amerikanske eiendomssektoren.",
+    "why_it_matters": "Et kraftig fall i det amerikanske boligmarkedet kan bremse privat forbruk og svekke den økonomiske veksten i verdens største økonomi.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Bolig",
+      "effect": "Vedvarende høye boliglånsrenter låser eksisterende boligeiere fast i rimeligere lån og svekker tilbudet samt kjøpekraften for nye kjøpere."
+     },
+     {
+      "area": "Forbrukere",
+      "effect": "Lavere transaksjonsvolum i boligmarkedet kan redusere samlet forbruk knyttet til oppussing, møbler og relaterte husholdningstjenester fremover."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Svakere bygge- og eiendomsaktivitet kan føre til fallende inntekter for eiendomsmeglere, boligbyggere og leverandører av byggevarer."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPODhHdktwYUtMaUVnTUtETG00U2ctVExOX0lqaVlXa0dUbjd5ejV5TkN4SFdTLW9DSzNNdGN1cVZ6X0RMcENVWVVLblFtcEdLQUM1aDRIZnM0dUs1Si1XSUNTenpfVWZ1dWZ2cWgyOGpfWU9oZU1XTXd2dXYzby04M3RRYlE?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaEhRbnpWMC1FaVl0QjNkSV80bnpVelpFQ1FxXzM3QS1pMk5SSTN1VDVwWHpiSXRfNDRCTXhKakhPV1NVSUNvSXFZQkdvSEMxMWlYQkRlZ0RWQktyLXB0XzZvVUJkTE53SVR3NWVaODhVMUc4RWNxTnRRZlVKQ1BqOENDeXREdGJITUc2ZUVwckkzYXRVMGZpNW81cUxqMWV1WFUzLXRFeF9ieDVsTXc?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Spenning i finansmarkedene før avgjørende inflasjonstall fra USA",
+    "summary": "Investorer avventer torsdagens konsumprisindeks (KPI) fra USA, der det er ventet en månedlig nedgang i overskriftstallet på 0,1 prosent. Rapporten følges med argusøyne etter at sentralbanken nylig hevet renten og advarte om vedvarende prispress. Tallene vil være avgjørende for markedets forventninger til pengepolitikken gjennom neste år.",
+    "why_it_matters": "Amerikansk prisvekst legger føringer for det globale rentenivået, valutabevegelser og kapitalflyten inn mot råvare- og aksjemarkeder.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Inflasjon",
+      "effect": "Dersom tallene bekrefter fallende prisvekst, kan det gi markedet håp om at rentepresset gradvis avtar utover i 2027."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Eventuelle overraskelser på oppsiden kan utløse markante børsfall fordi investorene må prise inn ytterligere innstramminger fra sentralbanken."
+     },
+     {
+      "area": "Kronekurs",
+      "effect": "Fortsatt høy amerikansk inflasjon kan styrke dollaren ytterligere og dermed bidra til vedvarende svekkelse av den norske kronen."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC International",
+      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "EU forbereder strenge handelstiltak og importbrems mot Kina",
+    "summary": "EU-kommisjonen har lagt frem en ny pakke med økonomiske beskyttelsestiltak som skal motvirke subsidiert import, primært rettet mot kinesiske varer. Tiltakene omtales som en beredskapsmekanisme for å forsvare europeisk industri mot markedsforvridende konkurranse. Brussel fastholder at tiltakene handler om strategisk diversifisering fremfor ren proteksjonisme.",
+    "why_it_matters": "Skjerpede handelskonflikter mellom EU og Kina kan ramme åpne eksportøkonomier og forstyrre globale forsyningskjeder.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Handel",
+      "effect": "Strengere europeiske handelsbarrierer kan eskalere handelskonflikter og føre til gjengjeldelsestiltak mot europeiske eksportvarer fra kinesiske myndigheter."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Europeisk industri kan få økt beskyttelse mot subsidiert konkurranse, men risikerer samtidig høyere innsatskostnader på importerte komponenter."
+     },
+     {
+      "area": "Forbrukere",
+      "effect": "Dyrere importvarer kan opprettholde prispresset på forbrukerelektronikk og grønn teknologi som solceller og elbiler i Europa."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUnVoc21hdnhKZDBCdWNQMGNqOUlOSzRSNkNPZjFqemFoUmxqbjhEYVlFNzFNdlRlRU40RnBackpkOFg4b056THRyWUd6U2dYYWgya19WNFc0YmxzNTZoYUd2ZERJVEVoZ1p3MW83MmJYY2JZZUVmeXNtS3hNcXZyT05Ha1lJbGlrUVlRQjk1cXhvVFBjdkZQWGNpMA?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/eu-announces-economic-protection-measures/a-80183068?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Norske bedrifter mangler arbeidskraft og må avvise oppdrag",
+    "summary": "Flere norske virksomheter melder om akutt mangel på kvalifisert personell, noe som tvinger enkelte aktører til å takke nei til nye leveranser. Flaskehalser i arbeidsmarkedet skaper kapasitetsproblemer på tvers av sektorer. Utviklingen illustrerer en todelt norsk økonomi med høyt aktivitetsnivå til tross for det høye rentenivået.",
+    "why_it_matters": "Manglende arbeidskraft begrenser vekstevnen i norsk fastlandsøkonomi og bidrar til å opprettholde det innenlandske kostnadspresset.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Arbeidsmarked",
+      "effect": "Kampen om kvalifiserte medarbeidere kan drive lønnsveksten oppover og gjøre det krevende for SMB-sektoren å bemanne oppdrag."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Norske virksomheter risikerer tapt omsetning og redusert lønnsomhet når mangel på kompetanse tvinger dem til å takke nei til nye prosjekter."
+     },
+     {
+      "area": "Renter",
+      "effect": "Tiltakende lønns- og prispress fra et stramt arbeidsmarked kan gjøre det vanskeligere for Norges Bank å sette ned styringsrenten."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNG9RRW9rU1RaZVRtcWRfZzVDSlBRdzhuSHAxOUNDOS1lOVUzNWRNMEhnMG0tSTkzN0JjU1ZhMWdoRzl4NHVjaGN3VmZ3ZmZxcDJzQi0zb0VRd0txZWxDTjQ4Vk9kdWJ3dzZaTF9BQkVVRkxHc1NJTndLRnNuRUUxV3p4Y0FOR3NEdVB6TmZvV0ZOcDJiTE5VZEVpN1VXX2hxeEJJNmpFU2VfbnUyTXRmdWRSeDZYX1k?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Spotify kutter 400 ansatte i møte med endret strømmemarked",
+    "summary": "Strømmegiganten Spotify varsler nedbemanning av omtrent 5 prosent av arbeidsstyrken, noe som tilsvarer rundt 400 ansatte, samt nedleggelse av et kontor i Nederland. Ledelsen begrunner grepene med behov for effektivisering og strategiske tilpasninger ettersom kunstig intelligens transformerer musikkindustrien. Oppsigelsene føyer seg inn i en bredere kostnadsdisiplin i teknologisektoren.",
+    "why_it_matters": "Teknologiselskapenes omstilling mot lønnsomhet og automatisering setter standarder for fremtidig sysselsetting og forretningsmodeller globalt.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Selskapet forsøker å bedre driftsmarginene og tilpasse organisasjonen til nye teknologiske endringer og automatisering innen musikkstrømming."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Kostnadskuttene kan tas godt imot av investorer som prioriterer lønnsomhet og fri kontantstrøm foran ren abonnementsvekst."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVmNtcVd6bEpNLUczNU1XaW5SVW4wWnJsQzVmM3lVN0o2MmZaWEZ1TFRUeml2RExLQ2pCMUlCSzhSSmxOODlSSjdEczZZNmZDTHFzOHFPOTgweEN4TlVSTEdES2hUUWQyUDBQUnJrSGpVRndvT3hrWUVkVmdmSTlXOUFqSmhaWjQxdE94N1B2VjdleGlGaEpCN1lXNzJoUXZXV1E?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYmkzRldxTm9wSmZMRG44UXE2ck1EZjFpMFRmUmhiWUNldFZwVERQU29zRXNwY1hiNEhKdlNHY0FfdktUNkN0aDZfUml5bHFKZy1NbG1YNF92LUlDU2JmWEV5cWt4QzM2MGhkVjFiMW93NnN4U3VHbkxpUVdOMmFXYmtSbmJSTGVBTTVRZE5jdTZPaVUxekRZdWwySU9HbnlRc0ZXNDZB?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMWVmUmZSNEtYb0h4bHZnU243Q0stbXR3a3Z4eC1pWUNrSGhKbktTanI5dmhSRXFJbUhmYVNPVFFCWjE1WjN4TTliQXhpR3RYR3pQWHc0UXF5UXJtdEdzWWpCdGRyWXV2dHY1VFJUY3VzZGxoNXFIUHVPTGtsRkFzRGdhT241Sm14QWNneFYzc09iV0dYSmc?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Nscale dropper oppkjøp på 1,65 milliarder dollar for å sikre finansene",
+    "summary": "Datasenterselskapet Nscale har kansellert en planlagt oppkjøpsavtale verdt 1,65 milliarder dollar. Beslutningen tas for å styrke selskapets balanse og sikre finansiell handlefrihet i et marked preget av økte kapitalkostnader. Dette markerer en pause i den aggressive oppkjøpsbølgen knyttet til infrastruktur for kunstig intelligens.",
+    "why_it_matters": "Hendelsen signaliserer at høyere renter tvinger vekstselskaper til å vise større forsiktighet med gjeld og kapitalallokering.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Kanselleringen viser at selskaper innen digital infrastruktur nå prioriterer soliditet og kontantstrøm fremfor gjeldsfinansiert vekst."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Markedet kan se mer skeptisk på aggressive vekststrategier innen datasentre etter hvert som kapitalkostnadene har steget betydelig."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSURiNjlGeDZxdGdhcUEyOER3a1IxUUpaMEh6b0VicFlwWG1ycUFOTUZ2ekgxNzZjVlNHS0Jydnhtazk3X3M5SG11OEczcVIzcGRxMkRTUTNXUXBhSWlPaDB2cGVqWTNNRjJ1V1B5MmhZT2xuY19VR1d2TXZ0b1dhQ01oVWk?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQnJnaTVyVzNmNGc2M2RBQjdQWlhBYVFlblVrVTRvTEdrWGR4LXhIM1M1VldhbjIzQmpDekhwZ0d1VWZEQ0NsbDRTbjlBNkdsd0hGejlMY2VDMHZZSVlQMkZiZ1pTQTZBbHJzeWdPaTFKYjdVMHpXUjdscGY2RTVia1VCdFpDR0dRY3JMUkVlSGw?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Dagens Næringsliv",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeHpuRW1DUlotb01HNDVUU1hTNklWR203Qmk2N2gxWE1JOFpGYUhRcWtyZmt6VS1YaU5manlSbTlRYV90UkM0WE5XV3ZQWEp0QjZUT09ZZHQ3TVVFZkYyZmhDRlpjYnRqS0YzOU9zSm5oMUdiTlFVN1NNSGZaZ3FRVFBDYk96TklfRDd4YTlwNklBclhCN0JwcTZR?oc=5",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "Navi Pillay mottar Nobels fredspris i Oslo",
+    "summary": "Den sørafrikanske juristen og tidligere FN-toppen Navi Pillay mottar Nobels fredspris i Oslo rådhus for sitt langvarige arbeid for folkerett og menneskerettigheter. Seremonien gjennomføres uten dronning Sonja, som har meldt forfall på grunn av sykdom. Tildelingen skjer i en kontekst med sterk debatt om ansvarsrett og krigsforbrytelser i Midtøsten.",
+    "why_it_matters": "Prisen retter global oppmerksomhet mot internasjonale domstoler i en tid der det internasjonale rettssystemet utfordres av stormakter.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Markeringen understreker betydningen av internasjonale rettsinstitusjoner, samtidig som den skaper debatt om rettslige oppgjør i pågående konflikter."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     },
+     {
+      "name": "Aftenposten",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWEV1Xzh2LVY4U2R2dmlSaHRFeE9pNkwzdTZiTVRsVng3bWN6YWU5ODVhOE56YnBKVnROS2RUOXQ3NG9pdXRlX2NQQms4enZHM1JQNUtOajNfTDRrZXNrbFNPMUJVTXhuLVkwV055WXJwWlF3WWRmc2N2dTQ3VUpGSGFOc2d1aWdLcEZOZU5QU1p6RkRjMVhzNkxQdHdKWm9wQ1lYZy1GMTBhOG83Y0Z2azNkUHRRLUlLUnRuSzkzZw?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "NRK",
+      "url": "https://www.nrk.no/nyheter/dronning-sonja-sykemeldt-_-deltar-ikke-pa-nobelseremonien-1.18095357",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Canada lanserer ny strategi for å redusere avhengigheten av USA",
+    "summary": "Canadiske myndigheter har lagt frem en omfattende utenrikspolitisk plan kalt «North Star», som representerer den største kursendringen på to tiår. Strategien tar sikte på å spre landets diplomatiske og økonomiske forbindelser bredere mot Europa og Asia. Målet er å bygge opp motstandskraft mot politiske og handelspolitiske svingninger i USA.",
+    "why_it_matters": "Omleggingen reflekterer at tradisjonelt nære allierte i økende grad forbereder seg på et mer proteksjonistisk og uforutsigbart USA.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Handel",
+      "effect": "Canadas omlegging kan gi økte bilaterale handelsmuligheter for europeiske land som søker stabile råvare- og energipartnerskap."
+     }
+    ],
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "EU-domstolen avviser Meta-søksmål om europeiske personvernregler",
+    "summary": "EU-domstolen har forkastet et søksmål anlagt av Meta, og opprettholder dermed unionens strenge begrensninger på hvordan teknologiselskaper kan benytte brukerdata. Avgjørelsen blir hyllet av personvernforkjempere som en viktig seier mot uregulert sporing. Kjennelsen forventes å legge ytterligere press på forretningsmodellene til store digitale plattformer i Europa.",
+    "why_it_matters": "Rettsavgjørelsen stadfester EUs ledende rolle innen digital regulering og tvinger globale teknologiselskaper til å tilpasse sine modeller til europeiske standarder.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Regulering",
+      "effect": "Beslutningen tvinger globale teknologifirmaer til å respektere europeiske personvernstandarder dersom de ønsker markedsadgang i EU og EØS."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Aftenposten",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR3hPRjA3ekgxRVBQdHMyd212d2luVkhJNDVjQlVDdVc1ZDNKSXlETGJkd0pfc0pfRkkyd1Ywc2pCT0tha25SV3U0UGRHZlJoTThIZnMybU1MbEpLc255dVVoRHNWMnlSWWxhdnJ2MHpzZjdQeHN0Sjh4Nnk5a0w2dXdpMndnVWs5emhBN1NvVmU0MVp6aDM2VXBzdWtnVzV1VGx1SUNtNmxqWnBjTHM0MlNwRXFmZw?oc=5",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-08-08",
   "hour": 8,
   "date": "2026-12-08",
@@ -1143,227 +1447,6 @@
      {
       "name": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-12-03-20",
-  "hour": 20,
-  "date": "2026-12-03",
-  "generated": "03.12.2026 21:09",
-  "overview": "Dagens markeder preges av kraftige svingninger i kryptovaluta og tech-aksjer etter at nye KI-gjennombrudd har utløst sikkerhetsfrykt. Samtidig skaper politisk uro rundt USAs teknologisektor og geopolitiske spenninger strammere rammer for investorer.",
-  "stories": [
-   {
-    "title": "Bitcoin stuper til toårsbunn etter NSA-advarsel om KI og kryptografi",
-    "summary": "Bitcoin og andre kryptovalutaer opplevde et kraftig fall etter at amerikanske etater og teknologigiganter advarte om at kunstig intelligens utgjør en økende trussel mot eksisterende krypteringsstandarder. Frykten for at fremtidige KI-modeller kan knekke blokkjedenes sikkerhet sendte sjokkbølger gjennom markedene og førte til at investorer flyktet til sikrere havner som gull.",
-    "why_it_matters": "Illustrerer hvordan rask teknologisk utvikling innen kunstig intelligens plutselig kan undergrave verdien av alternative finansaktiva og endre tilliten til digital sikkerhet.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Kryptorelaterte aksjer og børser kan oppleve vedvarende volatilitet ettersom institusjonelle investorer omvurderer risikoen ved digitale eiendeler."
-     },
-     {
-      "area": "Energi og råvarer",
-      "effect": "Flukten fra digitale eiendeler kan øke etterspørselen etter fysiske verdistores som gull og andre tradisjonelle edelmetaller i urolige markedsfaser."
-     },
-     {
-      "area": "Regulering",
-      "effect": "Finansmyndigheter kan se seg nødt til å innføre strengere krav og raskere regelverksendringer for å møte fremtidige sårbarheter i digital infrastruktur."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kR1ltWUZZcW5tOTFMRGxmcE5sbmNNUExOeVZwTmlmVE9JUkJuelpZWlBoRUUwSlRTX2FZa194d2xqcTgtcTlTcHk0Umc4amtEMmNVREFSN1hJMHJNdV9vSWhRVVpkbWp6Q1lmQ2ViRVVYbzRkVzk4dVVR0gF_QVVfeXFMTXNkRUk4TUtGRkVQNFNMTEtrVTlKVkp6R3lMRVJiQVR6ODBOeWtlbkNzc0hEY0VhNmtJcXFqZHBJYzFrM3VyYnhwVHI3c050V3VyN29qUGUtcUJZa1REaUltZkU1czkzNUwweE5VbHlKc2t0Y1RrZHpfdkd1NkIwVQ?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1E2d0o3WTJ5ek11Y0E1ZHFoY0NZY2oxWEVFNFJWTkpORXkwSnVnTzNoZmRSTHA3YUhKY0xCQmpYeHEyVHI1MW1jTVFHVm4xS0FGVWVfd0ZRaWk3NkxuazRKcXgwY2tDUnQxQXdVT05qckc3S1d5TUotaVgzNmk0emNrc2JOMm51VzZzV3lvbUVoUFpJc3BjdTR1NDlmdFozUjJEQS1nc2tScGRkVDQxVEhISk4zREpnSm95dg?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Nvidia-sjefen grillet i Kongressen om leveringskjedene og Kina-eksport",
-    "summary": "Nvidias toppsjef Jensen Huang måtte tåle tøffe spørsmål i en høring i det amerikanske Senatet angående rykter om at selskapets avanserte KI-brikker har blitt smuglet til Kina via omveier. Under høringen ble det reist spørsmål ved både selskapets interne kontroll og den geopolitiske risikoen knyttet til teknologigigantenes globale distribusjon.",
-    "why_it_matters": "Viser hvordan politiske myndigheter i økende grad vil regulere og overvåke halvledereksport for å beskytte nasjonal sikkerhet mot strategiske rivaler.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Strammere politisk kontroll kan tvinge teknologiselskaper til å omstrukturere sine forsyningskjeder og akseptere økte kostnader for etterlevelse."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Økt politisk risiko og gransking kan legge press på verdsettelsen til selskaper med høy eksponering mot avansert halvlederproduksjon."
-     },
-     {
-      "area": "Geopolitikk",
-      "effect": "Skjerpede eksportrestriksjoner kan aksosselere teknologisk frakobling mellom USA og Kina i årene som kommer."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/ezK6kl/se-direkte-nvidia-sjefen-skal-grilles?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Boligmarkedet i Norge: Oppturen avtar for tidligere vinnere",
-    "summary": "Nye tall for det norske boligmarkedet viser at veksttakt og prisstigning er i ferd med å kjøle seg ned i store deler av landet, selv om enkelte byer fortsatt opprettholder god aktivitet. Høyt rentenivå over tid virker dempende på husholdningenes kjøpekraft og bremser den bredere oppgangen.",
-    "why_it_matters": "Påvirker direkte formuesutviklingen til norske husholdninger og legger føringer for den fremtidige aktiviteten i byggebransjen.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Bolig",
-      "effect": "Høyere finansieringskostnader kan fortsette å dempe kjøpekraften til førstegangskjøpere og holde den generelle boligetterspørselen tilbake."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Redsel for fallende eller flate boligpriser kan få husholdninger til å øke sparingen og holde igjen på det discretionary forbruket."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Lavere boligomsetning kan forlenge nedturen for byggebransjen og relaterte leverandører av byggevarer og tjenester."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/norsk-oekonomi/i/PvRO8X/dette-er-vinnerne-og-taperne-i-boligmarkedet?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Norge utvider forsvarssamarbeidet med Storbritannia i alvorlig sikkerhetssituasjon",
-    "summary": "Regjeringen har besluttet å styrke det bilaterale forsvarssamarbeidet med Storbritannia med bakgrunn i den krevende sikkerhetspolitiske situasjonen i Europa. Avtalen skal sikre tettere koordinering av beredskap og militære ressurser for å møte økende trusler i nordområdene.",
-    "why_it_matters": "Understreker hvordan økt geopolitisk usikkerhet tvinger frem høyere offentlige investeringer i forsvar og regional sikkerhetsarkitektur.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Offentlige finanser",
-      "effect": "Styrket forsvarssamarbeid krever økte budsjettbevilgninger over statsbudsjettet til militær infrastruktur og operativt materiell."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Norske leverandører til forsvarsindustrien kan få betydelige vekstmuligheter gjennom felles anskaffelser og teknologisamarbeid."
-     },
-     {
-      "area": "Geopolitikk",
-      "effect": "Tettere bånd til nære allierte i nærområdet kan bidra til å avskrekke sikkerhetstrusler og sikre stabilitet i strategiske havområder."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Aftenposten",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMzJZRnJieG9uZDhsbjlRSVVaS3lnVFFzemZBWWFrT2VISUFUZDBWR0NLaFNtcDhUQmRfdDN4VXduVWcyZVVlQ3pOTHdqNmo3T04yTHBhdGRFWWt3ZU9taWEzMFc3WHI5TlJDYlI5SDU5aEVlMjRfMXBIdklueWQ0a0lKZWJ2b3VxTEVRWl9pbFdiLUZwM0luZ0xDU0NwZjI2Tl8wQnFGcEFVaWF4M1czY1FOWmFiZHozWGc?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Stavanger rammet av omfattende vannkrise med strenge kokevarsler",
-    "summary": "Titalls tusen innbyggere i Stavanger-regionen har blitt pålagt å koke drikkevannet etter en alvorlig situasjon i vannforsyningen. Krisen har ført til hamstring av flaskevann og akutte tiltak for å sikre kritisk infrastruktur som sykehjem og helseinstitusjoner.",
-    "why_it_matters": "Viser sårbarheten i den kommunale infrastrukturen og de økonomiske kostnadene knyttet til uforutsette avbrudd i grunnleggende samfunnstjenester.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Offentlige finanser",
-      "effect": "Kommunen må belage seg på ekstraordinære utgifter til utbedring av ledningsnett og kortsiktige krisetiltak for innbyggerne."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Økte levekostnader i form av utgifter til flaskevann og begrenset tilgang til normalt rent vann belaster husholdningenes hverdag."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Lokale matserveringssteder og næringsvirksomheter kan oppleve redusert omsetning og merkbare ekstrakostnader for å opprettholde hygienekravene."
-     }
-    ],
-    "sources": [
-     {
-      "name": "NRK",
-      "url": "https://www.nrk.no/rogaland/kokevarselet-i-stavanger_-_-dette-har-vaert-en-vekker-1.18092655",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "WEF advarer om at millioner av arbeidsplasser vil bli påvirket av KI frem mot 2032",
-    "summary": "En ny rapport fra Verdens økonomiske forum anslår at utbredelsen av kunstig intelligens vil skape over 200 millioner nye jobber, samtidig som over 120 millioner jobber vil bli erstattet innen 2032. Omstillingen krever en massiv satsing på omskolering av arbeidsstyrken globalt.",
-    "why_it_matters": "Varsler et fremtidig arbeidsmarked i dyp endring der tradisjonelle yrkesgrupper må tilpasse seg nye digitale krav for å unngå utstøting.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Arbeidsmarked",
-      "effect": "Arbeidsgivere vil oppleve økt etterspørsel etter spesialisert kompetanse innen KI og dataanalyse, noe som kan gi vedvarende lønnspress for nøkkelpersonell."
-     },
-     {
-      "area": "Offentlige finanser",
-      "effect": "Statlige myndigheter må investere tyngre i utdanning og omskoleringsprogrammer for å forhindre strukturell ledighet i sårbare sektorer."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Selskaper som raskt klarer å integrere KI i sin drift kan oppleve betydelig produktivitetsvekst og styrket konkurransekraft."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "Russiske angrep rammer sivile og kjøpesenter i Ukraina",
-    "summary": "Flere sivile ble drept i nye russiske rakettangrep som traff et kjøpesenter og andre mål på tvers av Ukraina, noe som har utløst kraftige diplomatiske reaksjoner fra europeiske ledere.",
-    "why_it_matters": "Forsterker den humanitære krisen i landet og opprettholder det høye sikkerhetspolitiske spenningsnivået i Europa.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Sikkerhet og politikk",
-      "effect": "De vedvarende angrepene øker presset på vestlige land om å levere mer luftvern og humanitær støtte til Ukraina."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFE0YzdIaHFjek4xU2NPc3pKNG0xNmRCRzZEUm1LU1hwaEJFMGg2VjlyQTFfMGlVVndkLWFGT3JHZEJzaFdwSEhQR0FVb05IaFJ3aUxOa08yZmNtNlI0cnBKUnpQaXFsNVVSbXNwTlkwR2RPQU1Kcm9TdUtHM3BxTlFXZlV2dVYxak5OOXhJdFFuU3gwd3JldmljSQ?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Norge bryter 125-årig tradisjon og skifter ut lederen for Nobelkomiteen",
-    "summary": "I et uventet grep har regjeringspartiet valgt å ikke gjennomvelge lederen av Den norske Nobelkomité for en ny periode, noe som markerer et brudd med en langvarig tradisjon.",
-    "why_it_matters": "Skaper oppmerksomhet internasjonalt rundt den norske fredsprisens uavhengighet og politiske prosesser i Oslo.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Samfunn og politikk",
-      "effect": "Endringen reiser debatt om komiteens sammensetning og forholdet mellom politiske signaler og prisens uavhengighet."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/norway-drops-nobel-peace-prize-chair-in-unprecedented-move?traffic_source=rss",
       "paywall": false
      }
     ]
