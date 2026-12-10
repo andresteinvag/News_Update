@@ -1,5 +1,235 @@
 [
  {
+  "id": "2026-12-10-20",
+  "hour": 20,
+  "date": "2026-12-10",
+  "generated": "10.12.2026 09:14",
+  "overview": "Norsk inflasjon tiltar igjen til 3,3 prosent og demper håpet om raske rentekutt fra Norges Bank. Samtidig preges markedene av uro rundt Aker-systemets satsinger og nye geopolitiske handelsbarrierer mot kinesiske biler i USA.",
+  "stories": [
+   {
+    "title": "Norsk inflasjon økte til 3,3 prosent i november",
+    "summary": "Nye tall fra Statistisk sentralbyrå viser at konsumprisindeksen steg med 3,3 prosent det siste året frem til november. Prisveksten tiltar dermed igjen, noe som fører til at sjeføkonomer nå utelukker et snarlig rentekutt fra Norges Bank.",
+    "why_it_matters": "En vedvarende høy inflasjon betyr at styringsrenten i Norge trolig holdes oppe lenger enn husholdninger og låntakere har håpet på.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Renter",
+      "effect": "Høyere inflasjonstall reduserer sannsynligheten for snarlige rentekutt fra Norges Bank og kan forlenge perioden med stram pengepolitikk."
+     },
+     {
+      "area": "Forbrukere",
+      "effect": "Vedvarende høye lånekostnader kombinert med økte levekostnader kan legge ytterligere press på husholdningenes disponible inntekt fremover."
+     },
+     {
+      "area": "Bolig",
+      "effect": "Fraværet av rentekutt kan bremse kjøpekraften i boligmarkedet og begrense prisveksten på eiendom i de kommende kvartalene."
+     }
+    ],
+    "sources": [
+     {
+      "name": "NRK",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTlZfRlVoSF8wbTVBMGZlRTh3YjI4Nnh5RWhDZFBDNGZfYWtaM0lzQXJ5Zzc0QzJlbkVLS2Zwam1wa3dYeVRhdmt1QXQ2cFF3Qk5ZN09mLVZNaFg1WXFSUmhZcEtxbUlaOUJXOElLMFZtTGZMcEk1OGxDam1lRk9jSGs3eFhETF9KSXc?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "E24",
+      "url": "https://e24.no/norsk-oekonomi/i/8P645d/prisene-har-oekt-3-3-prosent-det-siste-aaret?utm_medium=rss",
+      "paywall": true
+     },
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rNkdtT3pYeGwyWWRtWHNPWC1FQW9SamhnT3k2QnFkQ2NONW1tNGR3N1ZZcmxoeGRmNGlvbXVuSUlTeVpfQmE0T3NrUmVsb09tSHRoaGNRTnlMLTdyZHlqazFMbVk2aUg5b3BTU0swU3p5VmtmOXBGUlloUmdkdFE?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Aker faller på børs etter stans i Nscale-prosjekt",
+    "summary": "Aker-aksjen falt på Oslo Børs etter at det kom meldinger om pengeknipe og stans i datasenterselskapet Nscales prosjekt. Problemene legger press på Kjell Inge Røkkes industrikonsern og skaper usikkerhet rundt realiseringen av forventede verdier.",
+    "why_it_matters": "Aker er et av Norges største industrikonsern, og tilbakeslag i vekstsatsingene deres påvirker investortilliten på Oslo Børs.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Usikkerhet rundt finansiering og fremdrift i datainfrastruktur kan føre til kursfall for Aker og tilknyttede selskaper på børsen."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Kapitalmangel i vekstprosjekter kan tvinge industrielle eiere til kostbare redningsaksjoner eller uønskede nedsalg av eiendeler."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/boers-og-finans/i/9BO7bq/oslo-boers-aapner-ned?utm_medium=rss",
+      "paywall": true
+     },
+     {
+      "name": "E24",
+      "url": "https://e24.no/boers-og-finans/i/GPaEa6/det-rakner-for-roekke?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Representantenes hus i USA vil forby kinesiske biler",
+    "summary": "Representantenes hus i USA har stemt for et lovforslag som tar sikte på å forby kinesiske biler fra det amerikanske markedet. Skjebnen til lovforslaget er imidlertid fortsatt usikker i Senatet.",
+    "why_it_matters": "Et slikt forbud markerer en kraftig opptrapping i handels- og teknologikonflikten mellom USA og Kina, med store konsekvenser for globale forsyningskjeder.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Handel",
+      "effect": "Nye handelshindre kan fragmentere det globale bilmarkedet ytterligere og fremprovosere gjengjeldelsestiltak fra kinesiske myndigheter overfor vestlige selskaper."
+     },
+     {
+      "area": "Konkurranse",
+      "effect": "Utestengelse av rimelige kinesiske elbiler kan begrense forbrukernes valgmuligheter og bremse overgangen til elektrisk mobilitet i USA."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Konkurransetilsynet stanser samarbeid mellom Telia og Lyse midlertidig",
+    "summary": "Konkurransetilsynet vurderer å gripe inn mot og har midlertidig stanset det planlagte nettverkssamarbeidet mellom Telia Norge og Lyse. Tilsynet frykter at avtalen kan svekke konkurransesituasjonen i det norske telekommarkedet.",
+    "why_it_matters": "Telekominfrastruktur er kritisk for digitaliseringen av norsk økonomi, og inngrepet kan påvirke investeringsviljen i mobilnettet.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Regulering",
+      "effect": "Tilsynets inngripen viser strengere håndheving av konkurranseregler ved infrastruktursamarbeid og kan stanse planlagte stordriftsfordeler for aktørene."
+     },
+     {
+      "area": "Konkurranse",
+      "effect": "Stansen kan bidra til å opprettholde konkurransepresset på pris og nettdekning til fordel for norske mobil- og bredbåndskunder."
+     }
+    ],
+    "sources": [
+     {
+      "name": "VG",
+      "url": "https://www.vg.no/nyheter/i/Ebp1E2/konkurransetilsynet-stanser-midlertidig-telia-og-lyses-samarbeid?utm_medium=rss",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Yara saksøkt i USA for påstått kartellsamarbeid",
+    "summary": "Den norske gjødselgiganten Yara har blitt saksøkt i USA etter anklager om ulovlig prissamarbeid og kartellvirksomhet. Søksmålet rammer selskapet i et av dets viktigste internasjonale markeder.",
+    "why_it_matters": "Kartellsøksmål i USA kan medføre omfattende erstatningskrav og påvirke norske industriselskapers globale omdømme.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Langvarige rettsprosesser og potensielle bøter kan tynge selskapets finansielle resultater og skape usikkerhet blant aksjonærene."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Søksmålsrisikoen kan legge et kortsiktig press på Yaras aksjekurs inntil det foreligger mer klarhet rundt erstatningskravene."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMi1vZTlydS13R0xaM1ZZM0psN0I5WUk1RExIOEtiNS1mNnNFc1pIbzVEcnA2a0doUnpZN1ZsSl9rSkZWcE5Pa2hsbTVia2IwSHk0YXF2MUE5SXl1QWRWOXR4TVFFVTZtbUpWZlVNSV9iVU11NURENzkwNUVDNXVVbVRtVkJ5VFE2cUVpVHBuajFVRGJjNHRadEQzZ0RxSTVVYmt5ZUJCUQ?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Morgan Stanley advarer om undervurdert risiko i Hormuzstredet",
+    "summary": "Til tross for flate råoljepriser advarer investeringsbanken Morgan Stanley om at markedet undervurderer den geopolitiske faren for forstyrrelser i Hormuzstredet. En eskalering i regionen kan raskt true den globale oljeforsyningen.",
+    "why_it_matters": "Oljeprisen er helt avgjørende for norske petroleumsinntekter, handelsbalansen og statens inntekter via Oljefondet.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Eskalerte spenninger i Hormuzstredet kan utløse et brått oljeprishopp og øke transportkostnadene for global sjøfrakt betraktelig."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "Et eventuelt oljeprisbyks vil øke Norges eksportinntekter og gi større tilførsel av petroleumsinntekter til Statens pensjonsfond utland."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYk9YYXpxMkNLU0FNWVFqN3ppbDA1cEhVOFhId0tZUWkwQXdxUXdRSURtQlRRUDFXT19rdmVXdUZNdDVmWERmRDJLbkNjV1YzZDRrSU1GVXVESjFFLVRYUGhJZld3RlFyUWNCUERWYy1heDc1WUFkbE1zekotQkNzVTJkMUVxRktwQ2FoS1pLcEg3dnpjMlhpQVZWX2JEQzJrT21weXEwVElnNV83bHh6U2R2R1JVVHYzSVhncVczamE?oc=5",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "Colombias president utsatt for droneangrep",
+    "summary": "Colombias president Abelardo De La Espriella melder at han var målet for et dødelig droneangrep i byen Pasto, der én person ble drept og en annen skadet. Myndighetene omtaler hendelsen som et terrorangrep.",
+    "why_it_matters": "Angrepet skaper dyp politisk uro og øker sikkerhetsrisikoen i Colombia og den latinamerikanske regionen.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Attentatforsøket kan forverre den skjøre sikkerhetssituasjonen i Colombia og utløse hardere tiltak fra myndighetene mot væpnede grupper."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWkMxNXpKaEdQVy1HVS0tV0VCWTVyUHJ3ODNjTFNiUTliOXpOT1lGSjhVUHNqZ2tBaUFsU2V1TF9Zc2RESTJJMklwenFfbXVyVXc5Z0tMQ0Nla3NGRlZlQUFTQjdibzJKS2tkRkVSbUtodWM5T3k0UGZTMHJNNC1DeC1WN1RfZWwtMzB2Z3lfZUl1WURrMENoQmloMlF2WXdwSGFmLXVRN0NUNnJSdDRmSnc3OVhjRVdhRzdr?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Bunnings og Woolworths rammet i bølge av dataangrep i Australia",
+    "summary": "Minst 15 australske virksomheter, inkludert kjedene Bunnings og Woolworths, har opplevd alvorlige datainnbrudd og systemnedetid. Australske myndigheter advarer nå om en ny æra med målrettede cyberangrep.",
+    "why_it_matters": "Cyberangrepene rammer samfunnskritisk infrastruktur og personvern i stor skala, noe som tvinger næringslivet til å prioritere cybersikkerhet.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Regulering",
+      "effect": "Omfattende datainnbrudd kan føre til strengere statlige pålegg om IT-sikkerhet og betydelige erstatningssøksmål fra berørte kunder."
+     }
+    ],
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Væpnet angrep mot skole i Nigeria: Én lærer drept og 25 elever bortført",
+    "summary": "Væpnede gjerningspersoner stormet en skole i Nigeria, drepte en lærer og bortførte 25 elever. Angrepet føyer seg inn i en urovekkende rekke massebortføringer av skolebarn i landet.",
+    "why_it_matters": "Hendelsen forsterker den humanitære krisen og den dype utryggheten knyttet til sivilbefolkningens sikkerhet i regionen.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Gjentatte angrep mot utdanningsinstitusjoner svekker tilliten til statens evne til å opprettholde grunnleggende lov og orden."
+     }
+    ],
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-09-08",
   "hour": 8,
   "date": "2026-12-09",
@@ -1163,290 +1393,6 @@
      {
       "name": "Deutsche Welle",
       "url": "https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-12-05-08",
-  "hour": 8,
-  "date": "2026-12-05",
-  "generated": "05.12.2026 17:16",
-  "overview": "Uken preges av betydelig uro i finansmarkedene, der teknologiaksjer og kryptovaluta faller kraftig etter regulatorisk usikkerhet og svakere risikovilje. Samtidig skaper fastlåste forhandlinger om statsbudsjettet og vedvarende høye strømpriser hodebry for norsk næringsliv og politisk ledelse.",
-  "stories": [
-   {
-    "title": "Bredt fall for AI-aksjer etter regulatorisk granskning av Nvidia",
-    "summary": "Teknologitunge indekser på Wall Street falt markant mot slutten av uken etter at Nvidia varslet om svakheter i sin interne regnskapskontroll og ble møtt med tøffere granskning av sine brikkeleveranser. Flere høyt verdsatte selskaper innen kunstig intelligens ble dratt med i dragsuget, noe som slettet ukens samlede børsoppgang.",
-    "why_it_matters": "Nvidia er en hjørnestein i den globale AI-bølgen, og svakheter i selskapets rapportering eller forsyningskjeder kan ramme verdsettelsen i hele det globale aksjemarkedet.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Fallende tillit til regnskapskontroll og politisk granskning av Nvidia kan utløse en bredere multippelsammentrekning for høyt prisede teknologiaksjer."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Økt regulatorisk oppmerksomhet og granskning av brikkeeksport kan forsinke AI-investeringer og skape usikkerhet for selskaper som bygger datasentre."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODdSRUpPYzQ1SGF1T01UVU8xaUVkYXFka1RfSUdnelBpYWFnVEhxOEo2c3dNRjdkaUlvY1AyclM2Wms3dE5jQlZJaTQzTzgwQndJQS1JME9YQzdTVk5iQUpBQXdmdmRJZWFfSEhPM0hWeVJZYkFpeGtHZkhMWnlmczBJeUR0YTFVeWpVMV9nN2tPUFBRY2g0?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzFyc0liczVBSUpZdzhTZTNvTTQwdlQwaC1XN0dVdmxJVnd3enk0MGFSODNFT2dwcHhHdkJqLUVia3pIdlBmVk5PajFNUGs0R3BTMjBLUEZ3YnplTzlTcTFzdXllcUlSbHFyM0pocW1CRWJPS2M3d21aUzI3elRCVUJaeTI?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "Finansavisen",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVkgzdTl5eWVrQ1dqTC1hRFBIcHQ0LXBRbHRBSS1NX3hmdE9KLUlZVWJ3ZGk5T1g3YWt6eEEzY01ZbVc4RHRmMUMxNVRsM0NFSkJYMlpHSWFrdVJvNWJjLU9sVWlCNjVUOFZuRlZ6WkpHRE40Q3lLTzd0MnBIdXFZcHVDTVhDNFFJaXFyLWh6WWZMVWJEbW9vSU5yZ2NQZGpnZi1QVl9UMA?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Kryptokrakk utløser milliardtap og handelsrush",
-    "summary": "Bitcoin stupte over 13 prosent ned mot 41 000 dollar, noe som har påført institusjonelle investorer og Wall Street et tap på titalls milliarder dollar. Det kraftige kursfallet har samtidig utløst ekstraordinær handelsaktivitet på både internasjonale og norske kryptobørser ettersom posisjoner tvangslikvideres.",
-    "why_it_matters": "Det markante prisfallet setter institusjonelle aktørers risikostyring på prøve og reduserer likviditeten i det bredere spekulative finansmarkedet.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Store tap på derivatposisjoner og gearede kryptoinvesteringer kan tvinge tradisjonelle finansinstitusjoner til å redusere risiko og hente inn likviditet."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Betydelige formuestap blant private kryptoinvestorer kan redusere husholdningenes disponible inntekt og dempe forbruket i de berørte markedene."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41Y2VkSEpJNkhpZ0JOdl9FXzY3QXFaVnpmSmpFM1NUQXVSblo4LWtjWFlWWjdQMnVLLUx0RnZsNHd2V1RXZUVkUUFhSUdWeTNaclktRTdqUE02emJKZlBlVURDdnZXZjNrYVdFR1hxamIyTV9ESFE?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcXVoRVVsZkVVdktUTHlsSXZyOHRqckFwNUcxZWdEUjBKaksweEsxcGFLVGw4QjhKQTVPTFJ5dHJCLVMzM2JVVEk3Y0xNZFBxSkR3ajVIaDJsdy1ZZFhOQXlBTUNwWjJlSnRtZjlRVG8tanJ2V0p5YU9XSW9jdmZ1T3JFRVN5eWRybFZhclYtTmVNQzZ0Ml92NUkxSW1SeFFUMWpmX2ZyZEtlb2tYNkJtS0NLTQ?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "Dagens Næringsliv",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTlE2Slg2Ukl5UEFpRFFMY1YyNjdjeHJpa3Rkd2ZRbm1QTWVEdkQ4aVRnWXZSWGsxM2U1dXAwZUxnLUE4cGVFam83RFNRTHRmQjdSd2RGdWt3OWhwbDF1UjNobkZIOTN0QkJxcERzYmZILVBDU1BiVmtFV2d0NDBPWmZuR2VtaE1tZ2NBVDFWTW9KaHJnSDI2aEJWeXNKTTF0M2VlcW5rLUk?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Budsjettkrise truer statens drift mens iskantsonen forhandles",
-    "summary": "Stortinget forhandler på overtid for å lande neste års statsbudsjett, og dragkampen står blant annet om en mulig innstramming av iskantsonen. Uten enighet innen nyttår risikerer staten midlertidig full stans i offentlige utbetalinger og skatteinnkreving, samtidig som oljenæringen i nord advarer kraftig mot endrede rammebetingelser.",
-    "why_it_matters": "En politisk budsjettkrise kan skape usikkerhet om offentlige utgifter og rammebetingelsene for Norges viktigste eksportnæring.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Offentlige finanser",
-      "effect": "Dersom Stortinget ikke blir enige om et statsbudsjett før nyttår, risikerer staten midlertidig stans i utbetalinger og skatteinnkreving med store administrative kostnader."
-     },
-     {
-      "area": "Energi og råvarer",
-      "effect": "En eventuell sørlig flytting av iskantsonen kan begrense framtidige letearealer i Barentshavet og svekke investeringsviljen for petroleumsnæringen i Nord-Norge."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/norsk-oekonomi/i/WmOeaa/dette-skjer-uten-et-statsbudsjett?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "NRK",
-      "url": "https://www.nrk.no/tromsogfinnmark/budsjettkrisen_-_-lei-av-at-det-alltid-er-vi-i-nord-som-er-forhandlingskortet-1.18093549",
-      "paywall": false
-     },
-     {
-      "name": "Aftenposten",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTDBXY0JXMjhuR3prTTJfdHBGTHBMV0NtUWJlN180cG5OYk9Yazh1aEVjbHQ3aW9sUXd1VWFJOXIxTlZQbWNONnViMTc1RUpKOTVzR3pwTzZBZm8xMVU3aGRUTlBVVlJGUXpkc1hFaDEwd0F0bUhhNVAzbTFmNHlEWHVTcWNMMlVqcUthVHg3eGNrekFrby0teU1lSzZQWU9ocVNmNmhad3hyak1rbVRfNkRROE4tbDZzXzF6dTFRblF3ZGVZOFdyWXRuUWRvOEhUSWZjWkNQZzItWllSRDU4?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Strømprishopp rammer norske bedrifter: Krav om tiltak vokser",
-    "summary": "Uforutsigbare og høye strømpriser skaper store vanskeligheter for norsk næringsliv, og Ap-topper tar til orde for bedre fastprisavtaler for å skjerme bedriftene. Det er særlig små og mellomstore virksomheter uten mulighet til å sikre langsiktig kraft som opplever situasjonen som kritisk.",
-    "why_it_matters": "Vedvarende høye strømkostnader svekker konkurranseevnen og lønnsomheten i fastlandsøkonomien og kan presse opp konsumprisene.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Høye og svingende strømpriser svekker lønnsomheten og likviditeten til små og mellomstore industribedrifter som mangler fastprisavtaler."
-     },
-     {
-      "area": "Inflasjon",
-      "effect": "Økte energikostnader for produsenter og tjenesteytere kan veltes over i høyere sluttbrukerpriser og dermed forsinke Norges Banks inflasjonsmål."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/energi-og-klima/i/536OAm/stroemsjokket-situasjonen-er-utrolig-utfordrende?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Saudi-Arabia kutter oljepriser til Asia",
-    "summary": "Det statlige oljeselskapet Saudi Aramco har besluttet å kutte alle sine offisielle salgspriser på råolje til asiatiske kjøpere for levering i januar 2027. Prisreduksjonen tolkes som et tegn på svekket etterspørselsvekst i store importland som Kina og skjerpet konkurranse mellom råoljeprodusenter.",
-    "why_it_matters": "Prisbeslutninger fra Saudi-Arabia setter retningen for det globale oljemarkedet og har direkte innvirkning på Norges eksportinntekter.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Energi og råvarer",
-      "effect": "Saudi-Arabias priskutt reflekterer svakere asiatisk etterspørsel og kan legge et nedadgående press på de globale råoljeprisene på kort sikt."
-     },
-     {
-      "area": "Offentlige finanser",
-      "effect": "Et fall i oljeprisen vil redusere den norske statens petroleumsinntekter og dermed begrense innskuddene til Statens pensjonsfond utland."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDllbWU4ZGRSaDVOSk9MVDJLWVJVVHp4TG5mZkFVZDU3a04weGpWbVd2X2FjZmNRRUxNVnN3bXpzZWpuNTVOYWhRWnpVekdzRjVqaU5hMzZWUGxWM1Z0MDM4WGhzVnVBRG1RWUtUM3RGQWVFZGpoenJSdEpZY05GWEd5Y1RzQ3hNVkkzWXliUXFzS2dZZGF3LUJ6R1JkYmlURTQyTVNPX2Utcjl3?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "KI omskaper arbeidsmarkedet uten dramatisk arbeidsledighet",
-    "summary": "Nye arbeidsmarkedsdata viser at kunstig intelligens så langt ikke har utløst en bølge av masseoppsigelser, men teknologien endrer allerede hvordan ansettelser gjøres og hvilke oppgaver arbeidstakere utfører. Samtidig pekes det på at også høyt utdannede kunnskapsarbeidere som økonomer nå merker økt automatisering.",
-    "why_it_matters": "Strukturelle endringer i arbeidsmarkedet påvirker produktivitetsvekst, lønnsdannelse og fremtidig etterspørsel etter kompetanse i både Norge og globalt.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Arbeidsmarked",
-      "effect": "Selv uten umiddelbar massearbeidsledighet krever implementeringen av KI rask omstilling og etterutdanning, spesielt innen administrative og analytiske yrker."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Bedrifter som lykkes med å integrere KI-verktøy i arbeidsflyten kan oppnå betydelige effektivitetsgevinster som over tid styrker marginene."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-      "paywall": false
-     },
-     {
-      "name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMDN5YUxpWFBDMW81OXBqZlBYMTNOTzliTHNpRWpWX2p5X1ZsdV9fbjlOR19KWUxSOEhLbUIyVE5KWHlUaHFaT1g3djhRQVI3SjQzR3hwZEZIMFFZWjJiNlR3Nlk4LW1fQkE2VzBIQzFJMkRFYS13N2JlWmZBMlVvTXgwX0g?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Kinesiske elbilprodusenter trapper opp priskrigen i Europa",
-    "summary": "Toppsjefen i kinesiske Geely varsler at den aggressive priskrigen på elbiler nå for alvor når britiske og europeiske markeder. Siden Storbritannia og deler av Europa ikke har innført like høye straffetoller som USA, ser kinesiske aktører regionen som en attraktiv arena for å kapre markedsandeler.",
-    "why_it_matters": "Intensivert priskonkurranse kan presse europeisk bilindustri samtidig som det påvirker forbrukerpriser og tempoet i overgangen til nullutslippsbiler.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Konkurranse",
-      "effect": "Aggressiv prising fra subsidierte kinesiske produsenter kan presse marginene til etablerte europeiske bilprodusenter som allerede sliter med høye overgangskostnader."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Lavere elbilpriser i det europeiske markedet gir økt kjøpekraft for husholdningene og kan bidra til å akselerere det grønne skiftet i transportsektoren."
-     }
-    ],
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
-      "paywall": false
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "F-16 jagerfly styrtet ved Hormuzstredet – pilot reddet av dronebåt",
-    "summary": "Et amerikansk F-16-fly styrtet over Hormuzstredet i nærheten av Iran, men piloten ble velberget reddet opp av en autonom dronebåt. Hendelsen inntreffer i en periode med skjerpet militær beredskap i Persiabukten og uttalelser fra iranske myndigheter om landets evne til å ramme amerikanske baser i regionen.",
-    "why_it_matters": "Hormuzstredet er verdens viktigste flaskehals for oljetransport, og enhver militær hendelse her skaper frykt for eskalering og forstyrrelser i forsyningslinjene.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Hendelsen understreker den skjøre sikkerhetssituasjonen i Hormuzstredet, der militære uhell raskt kan eskalere spenningsnivået mellom USA og Iran."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnJwQTluWDN3NW53dmFIM1A5X2VzRU5hbU9oSjJEaXhVbUNSbm1QM05SSl9Nd210eWc5V19rRVdiY3Y2Rl9JbF9MVW9STWh2QzFHQUhKRDVYaDRONGZBM0F3TGlyMHV4aFYyZ0tEWXZjdlMwdk8yVU42Q3ZzaTY2bk40Nm1VUGtMdzgwZ2NlSUxIb2oxZ1E?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0l2bW1fWHpHN2VETnNPZjcwb19nVV9TNXpRVEhOalRCZjdwNmlPMWJxN0RHYjFfZ2I1VTFOLWhXdWJPZ01LbFhUWkpFOWtKZ3BJNUtDbmV4VHBqemNJR2lKLVZLZUpRWTFfTnc4aTc2ZG5YOFdzR3pwWG5sTHEwWk1qOWNhNjlXOUN2aUNWNXBSU18zU3c?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Militante angrep gruveanlegg i Pakistan og tok utenlandske gisler",
-    "summary": "Væpnede separatister har angrepet Reko Diq-kobber- og gullprosjektet i Balutsjistan i Pakistan, der minst fem personer ble drept. Flere utenlandske gruvearbeidere, inkludert australiere og sørafrikanere, er tatt som gisler av angriperne.",
-    "why_it_matters": "Sikkerhetssituasjonen i mineralrike utviklingsregioner er avgjørende for globale forsyningskjeder av kobber og andre råvarer nødvendige for elektrifisering.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Angrepet mot internasjonale gruveprosjekter kan skremme utenlandske investorer fra utviklingsland og svekke forsyningssikkerheten for kritiske industrimineraler."
-     }
-    ],
-    "sources": [
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "paywall": false
-     },
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "MI6-sjef advarer mot KI-våpen og russiske sabotasjeaksjoner",
-    "summary": "Lederen for Storbritannias etterretningstjeneste MI6 advarte under en sikkerhetskonferanse i Doha om at verden står overfor en farlig opptrapping av cybersabotasje og attentatforsøk knyttet til Russland. Hun tok til orde for etablering av internasjonale nødlinjer for kunstig intelligens for å forhindre utilsiktet militær eskalering.",
-    "why_it_matters": "Internasjonale advarsler om cyberkrigføring og autonom teknologi påvirker nasjonal beredskap, kritisk infrastruktur og vestlig forsvarsallokering.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Advarslene kan føre til skjerpede statlige krav til cybersikkerhet og økte forsvarsbevilgninger blant vestlige allierte over de kommende årene."
-     }
-    ],
-    "sources": [
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
-      "paywall": false
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     },
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
       "paywall": false
      }
     ]
