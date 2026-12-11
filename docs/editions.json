@@ -1,5 +1,283 @@
 [
  {
+  "id": "2026-12-11-08",
+  "hour": 8,
+  "date": "2026-12-11",
+  "generated": "11.12.2026 00:58",
+  "overview": "Amerikanske børser opplevde et kraftig fall etter at inflasjonen holdt seg gjenstridig høy på 3,7 prosent og usikkerhet rundt gjeldsfinansierte AI-datasentre tynget teknologisektoren. Samtidig preges nyhetsbildet av et dramatisk politisk lederskifte i Israel og en ødeleggende storbrann i Trondheim Spektrum.",
+  "stories": [
+   {
+    "title": "Børskrakk på Wall Street etter inflasjonsskuffelse og AI-uro",
+    "summary": "Amerikanske aksjemarkeder falt markant med et fall på 2,9 prosent for S&P 500 og et stup på rundt 1 500 poeng for Dow Jones-indeksen. Nedsalget ble utløst av at den amerikanske konsumprisindeksen holdt seg på 3,7 prosent på årsbasis, noe som dempet håpet om snarlige rentekutt. Samtidig bidro usikkerhet rundt gjeldsbyrden i AI-sektoren og selskapsspesifikke utfordringer for Nvidia til å forsterke frykten blant investorene.",
+    "why_it_matters": "Kraftige fall på Wall Street smitter raskt over på europeiske børser og kan redusere verdien av Oljefondets globale aksjeportefølje.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Høyere inflasjonstall kan presse aksjeverdsettelser ned ettersom markedet tvinges til å prise inn utsatte rentekutt for vekstselskaper."
+     },
+     {
+      "area": "Renter",
+      "effect": "Den vedvarende prisveksten i USA kan bidra til å holde lange markedsrenter høye over en lengre periode enn tidligere ventet."
+     },
+     {
+      "area": "Oljefondet",
+      "effect": "Betydelig verdifall i de største amerikanske teknologiselskapene vil kunne barbere bort store deler av fondets urealiserte avkastning på kort sikt."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYktIUm56NkhtckVsbk5fRUZqSHo1d1dXMjZ0dUxSdDMzNkJZNGdqU2xYRjV0dlRWMW5OVS1CcjVwT2E1Z0hyWkdyOHRTNVJQWUJkdGw4WTI5ZFhZbzQ1dDVqU19lazgwSjl6VmljbEFrN0tJUW0zeUtKdDB6aG5lelFoSFNvb0tZWUtQS2szOHZYZw?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "CNBC International",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "paywall": false
+     },
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZEk2S3AxZ25hd1EzQjdpVWFhWVoxdWI4dHM5Vnc5TEVJTzNZMEhSZXl0Vk9pRkpnV0ExZUlidTdra3h2SmlBY0p5WmN1WkRNbnBjZG9TYlpDaHdMbVhxTEJJeEZXTWNuMGZkajhFSHF1X1hPTGFCRDFKNHBnc0RNaFROWkxEY2QtNHl5TndYbmFoN0FTY1FXUllRMVFHN0JJLTNF?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "USAs budsjettunderskudd skyter i været som følge av gjeldsrenter",
+    "summary": "Det amerikanske budsjettunderskuddet økte kraftig i november og er nå opp 28 prosent sammenlignet med samme periode i fjor. Det føderale underskuddet nådde 587 milliarder dollar på bare to måneder inn i det nye budsjettåret. Hovedårsaken til den raske forverringen er de eksploderende renteutgiftene staten må betale for å betjene sin enorme gjeld.",
+    "why_it_matters": "En akselererende gjeldsbyrde i verdens største økonomi legger et strukturelt oppadgående press på globale renter og lånekostnader.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Renter",
+      "effect": "Et massivt refinansieringsbehov kan tvinge det amerikanske finansdepartementet til å utstede flere statsobligasjoner, noe som kan presse de lange markedsrentene opp."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "Kraftig voksende rentekostnader kan begrense den amerikanske statens handlingsrom for fremtidige finanspolitiske stimulanser og investeringer."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC International",
+      "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+      "paywall": false
+     },
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Gjeldssjokk og byggestans rammer utbyggere av AI-datasentre",
+    "summary": "Teknologiselskapet Nscale vurderer salg av nøkkelanlegg og har stanset utbygging av datasentre grunnet kapitalbehov, noe som har utløst bekymring for flere aktører i sektoren. Kredittekspert Pål Ringholm advarer om at den massive gjeldsbelastningen knyttet til kunstig intelligens kan skape store tap dersom inntjeningen svikter. Samtidig forsøker aktører som Blackstone-støttede Rowan å hente 1,25 milliarder dollar i obligasjonsmarkedet for å finansiere datasentre.",
+    "why_it_matters": "Dersom tilgangen på risikovillig kapital og gjeld tørker inn, kan farten i den globale utrullingen av AI-infrastruktur bremse kraftig opp.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Høyere finansieringskostnader og strammere kredittpraksis kan tvinge datasenteraktører til å utsette eller kansellere planlagte milliardutbygginger."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Usikkerhet rundt lønnsomheten i massive datasenterinvesteringer kan utløse fallende verdsettelse for selskaper eksponert mot AI-verdikjeden."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ3pQZjExRk9ZRXV4RkNMMkp0ME1zYU1DWU9ZM1kzTFpZOFQxSXpiNFI0X3RyZGdEUnVubHdqM2JiTGFXMEJ4S3VnS0FrdzV2YW9kLWFBRFBYdnVaQllFSnNUTGtKUGs5emZYVVZiQWZlQmFSdEl0RU8wdnpOMWZwY0tXR0RCUkVEdE1jUFFaODM?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTTVTc0hET3plekZuaFBSLXFac2JUWWtmWlJ1M2RNSnFkUEtMNzI4Z1R3Q2hQV1RBdGp6N19GaXZOcV8zR2FOcEc3NzJ5U2dSek5uNWFfS0I4Y1BwOXhCYkFreFpGaXVuMGZFR25GNUtDZlBqMHFXaWlfbWRLX29xZkNQLTR2cm1QamRaTUExNUM5TF9rNXVvSXNFWWlKUEN2SEhMQmlSU3daZ2pr?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNlRCdkxaN19JMFlBSjU0bFFOajBRUU9RNlhlMVNLd2dDZ0lUSWNQOE05Rkg4VUhGVUdNcHVhckNyUGM4bkZSTVNiYURuNXNyMmpuMDVmZzJWVm5SUXdsMDZnZ0swakVJd0c0YWt2UnlXc05WVG80aFFmbWZEaEI5Y3U5Vjk?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Nvidia strammer inn brikkekontrollen etter ekstern gransking",
+    "summary": "Halvledergiganten Nvidia omorganiserer sin internasjonale virksomhet i kjølvannet av skandaler knyttet til uautorisert omsetning av selskapets avanserte mikrobrikker. Selskapet opplyser at det heretter vil beholde strengere eierskap og kontroll over hvor brikkene faktisk tas i bruk. Grepet kommer etter at selskapets siste kvartalsrapport synliggjorde nye regulatoriske risikoer.",
+    "why_it_matters": "Strengere teknologisk kontroll og handelsbarrierer påvirker leveransekjeder og inntektsgrunnlag for verdens mest verdifulle teknologiselskap.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Handel",
+      "effect": "Økt etterlevelseskontroll og restriksjoner kan redusere salget av avanserte prosessorer til internasjonale kjøpere i uregulerte markeder."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Innskrenket tilgang på Nvidias ledende maskinvare kan forsinke utviklingen av beregningstunge AI-modeller hos uavhengige teknologimiljøer."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2YyY0pkZDBnX1gxLUYycmpPdzFGZEw4TGM4aVBDRExNWTRNNTNkeHNmeEh3aUljQS1mWUpidG1DREtqVWVPQ3l1YldHWVFqNURORE9VaFhiZFg1STFhZmx0dlVUUlVELXdsaUpSQmxmUXlRclBSWGM3cG9fWGxfRWhqd2phTHlNNDhsbkwtVWl1OExyMndWVHl6TVI3c3N0aHVHVnRn?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUVfS2p5a2gxS3BfNjFlUFlNVVY0RUdfVEZqR1dFT1lSWS1YNDdPMXNNazJ6MkpHeHdwd0VLYlV1T2NVQzluLTRWUlQzdGQtcGl2OWJuQzlsMU5pLU1SWV9UOHh5WlFFdDg3XzlGNGlCek5zM3JjYnVQVGoybFhWVGRWTXIxcVJjQnVrUDdpMU5pbmJIaHhGbmJ3RDM5dEN2a3dWYmRjVXlFRUR1R2lYQ1NNa00?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Tilbudssjokk tvinger sentralbanker til langvarig innstramming",
+    "summary": "Økende strukturelle forstyrrelser og geopolitiske tilbudssjokk presser internasjonale sentralbanker til å vurdere ytterligere rentehevinger eller forlenge innstrammingsfasen. Erfaringene fra de siste inflasjonstallene viser at prispresset biter seg fast på ubehagelig høye nivåer. Pengepolitiske beslutningstakere må dermed prioritere inflasjonsbekjempelse fremfor økonomisk vekst.",
+    "why_it_matters": "Dersom de store globale sentralbankene må holde styringsrentene oppe, reduseres Norges Banks handlingsrom til å gjennomføre rentekutt her hjemme.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Renter",
+      "effect": "Forventninger om vedvarende tilbudssjokk kan føre til at sentralbankene holder styringsrentene restriktive langt inn i neste år."
+     },
+     {
+      "area": "Kronekurs",
+      "effect": "Vedvarende høye internasjonale styringsrenter kan svekke den norske kronen dersom rentedifferansen mot utlandet forblir ufordelaktig."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWk5YS2dxWFNQRFJ2NWxmaDA4dVVReUhnV3ctNVNKUUMzZ3ROUVRPa3hKYW9qZnR0YmtFTDNabXJwRWxtYngtSXU2d3lYVmtBZXhVN1c5dGRDeW9ndV9MT2tuS2VzZmJ4czMtSThST1VOMU1HaVd1Ty01NGJreHFnVWdHaGI1dG55VnBGNTl6eWxpQ3Q3QzZWVG5qQTVfa3JBRGx6bmh4SWhheWRHNkcyNFBrUEVWaHhC?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Bobilforhandleren Kroken Haugaland konkurs etter 31 år",
+    "summary": "Den etablerte bobilforhandleren Kroken Haugaland har meldt oppbud etter mer enn tre tiår i drift. Ledelsen peker på at kraftig prisvekst, renteøkninger og generelt svekket kjøpekraft har gjort det vesentlig dyrere for husholdningene å investere i fritidskjøretøy. Selskapets fall føyer seg inn i en bølge av oppbud innen kapitalintensive forbrukersegmenter.",
+    "why_it_matters": "Saken viser hvordan vedvarende høye renter og strammere privatøkonomi rammer norsk handelsnæring som selger dyre varige forbruksgoder.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Forbrukere",
+      "effect": "Høyere lånerenter og levekostnader tvinger norske husholdninger til å kutte drastisk i innkjøp av dyre luksus- og fritidsprodukter."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Sviktende etterspørsel etter kapitalvarer kan tvinge forhandlere til å gjennomføre tapsbringende lagersalg og øke risikoen for nye konkurser."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/naeringsliv/i/z0gpPq/bobilkonkurs-etter-31-aar-dyrere-for-folk?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Jon Gunnar Pedersen dømmer Stoltenbergs skatteplan nord og ned",
+    "summary": "Finansrådgiver Jon Gunnar Pedersen retter skarp kritikk mot forslagene fra det regjeringsoppnevnte skatteutvalget og omtaler de foreslåtte skattemodellene som en ren utopi. Debatten berører balansen mellom omfordeling og insentiver for innenlandsk verdiskaping og kapitaldannelse. Innvendingene illustrerer den dype uenigheten i norsk næringsliv om innretningen på det fremtidige skattesystemet.",
+    "why_it_matters": "Retningen på den norske skattepolitikken påvirker rammebetingelsene for investeringer, gründerskap og lokalt eierskap i Norge.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Uforutsigbarhet om fremtidige skattesatser og modeller for formuesskatt kan føre til at norske bedriftseiere holder tilbake langsiktige investeringer."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "Politisk splittelse om skattesystemet kan forsinke nødvendige strukturreformer som skal sikre statens skatteinntekter på lang sikt."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTFhRN0hidnlDV2Fkd1VUWjBadm9DcFZpU0Npd3RiMU1tTUhIOGg1YmVoTWpDejhoLVJHeVVkVDFUTXRNa1FmM09FTk94dlNONzRRdFFpWEpKVjZyZGk4TDFUT3RCd1BTNzV0TGh6OEVPMkJRTDFVOWJScjRydTNmbFpqcFA2RXZMSkczV3o5dFdHZHppMzhvNDR4Y0ViWVBoU3VuVV95c0hYbHRYUVc3dG4yS2E5TU0?oc=5",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "Gadi Eisenkot overtar som Israels statsminister etter Netanyahu-fall",
+    "summary": "Benjamin Netanyahu har mistet makten i Israel etter at en samlingskoalisjon sikret flertall i Knesset for å kaste landets lengstsittende leder. Tidligere forsvarssjef Gadi Eisenkot er nå tatt i ed som statsminister for en bred mindretallsregjering og har lovet en ny kurs for landet.",
+    "why_it_matters": "Regjeringsskiftet markerer et historisk veiskille i israelsk politikk og kan få vidtrekkende følger for krigføringen og sikkerhetssituasjonen i Midtøsten.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Et regimeskifte i Jerusalem kan åpne for endringer i forhandlingsposisjoner og påvirke stabiliteten i hele regionen fremover."
+     }
+    ],
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     },
+     {
+      "name": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FMVXdUeVpteFBZYlFSc3hnbUlfU2JVdXVoc3VQZEM0cFA2eE55Sjl1dWozXzJQd0RuaGZyengyR0R6b3kybzUtQTIteEQ3LXd2UTEwX1FWSVJJMjhZb3NYTXp6VmVBM255c2k5RWx0ZTNOckxWMXE1VzNFVUNkeGh5VHlBWlZlOElXSkFiUFRqTlBVSkF4cER2TWFyaXpOYkVETW1Qcm10aGhRdFE?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Omfattende storbrann i Trondheim Spektrum",
+    "summary": "En kraftig brann herjet flerbruksanlegget Trondheim Spektrum torsdag kveld, og brannvesenet anslår at rundt 40 prosent av bygget er totalskadet. Ingen personer kom alvorlig til skade under evakueringen, men skadeomfanget på arenaen er massivt.",
+    "why_it_matters": "Trondheim Spektrum er en av Norges største innendørsarenaer, og ødeleggelsene rammer lokalt idrettsliv og store planlagte kulturarrangementer.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Bortfallet av hallkapasitet kan påføre lokale idrettsklubber og arrangementsselskaper store tap og kreve omfattende gjenoppbyggingsarbeid."
+     }
+    ],
+    "sources": [
+     {
+      "name": "NRK",
+      "url": "https://www.nrk.no/trondelag/melding-om-brann-i-trondheim-spektrum-1.18095768",
+      "paywall": false
+     },
+     {
+      "name": "Aftenposten",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUVdNcG5SNlVkUlRuT21obDZaaGhnMVluR3FxSnl1d1N4OXVjTnQ3UDROeWxoWTBrWDNWdWhsa1YycmZ3MDdfSDMwQXZjSU5BLVAxRW5SY0FPS3VXRHRqYmlhbUZCRDVLb1NqdkFTMVVsaWEzMy1DLXpwMnVnQVZLblBn?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Canada oppretter sin første utenlandske etterretningstjeneste",
+    "summary": "Canadiske myndigheter har besluttet å etablere landets aller første sivile etterretningstjeneste dedikert til oppdrag i utlandet. Formålet er å sikre større strategisk autonomi og uavhengig situasjonsforståelse etter flere tiår med sterk avhengighet av allierte partnere.",
+    "why_it_matters": "Tiltaket understreker hvordan endrede internasjonale allianser tvinger vestlige nasjoner til å styrke egen nasjonal sikkerhetskapasitet.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Etableringen kan styrke Canadas evne til selvstendig overvåking og posisjonering i globale sikkerhetskriser uten full tillit til tradisjonelle partnere."
+     }
+    ],
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-10-20",
   "hour": 20,
   "date": "2026-12-10",
@@ -1111,288 +1389,6 @@
      {
       "name": "CNN",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNHhBbVFWdjkyaC15X2R0dzBPYXdEb1hSX0Z0NnpnekpGdkkwUEgxbGd6NkQ3bENxZ25OenNiRGNHM0Rvclk5UGtDeFhCUXRKeDhUY1pGaHRTbG44QmxyR3AwakNVRnFaY280OHVMcEh6VnRsOWUzY3pmSk53cjdyTklpNzU4N3M?oc=5",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-12-06-08",
-  "hour": 8,
-  "date": "2026-12-06",
-  "generated": "06.12.2026 17:18",
-  "overview": "Spenningen stiger i norsk politikk idet budsjettforhandlingene går inn i en avgjørende fase preget av dyp uenighet om petroleums- og klimapolitikken. Internasjonalt preges nyhetsbildet av fornyet geopolitisk uro i Midtøsten og vedvarende sårbarheter i globale forsyningslinjer og teknologiselskaper.",
-  "stories": [
-   {
-    "title": "Kritisk innspurt i de norske budsjettforhandlingene",
-    "summary": "Regjeringspartiene og SV forhandler på overtid før Stortingets budsjettavstemning for å sikre flertall for statsbudsjettet. Samtidig advarer Fellesforbundet Arbeiderpartiet sterkt mot å gi etter for krav om endringer i iskantsonen og norsk oljepolitikk.",
-    "why_it_matters": "Statsbudsjettets innretning og eventuelle kompromisser om oljeleting har direkte betydning for Norges langsiktige petroleumsinntekter og det finanspolitiske rammeverket.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Offentlige finanser",
-      "effect": "Et kostbart budsjettforlik med økte offentlige utgifter kan føre til høyere oljepengebruk og dermed vanskeliggjøre Norges Banks arbeid med å få inflasjonen ned."
-     },
-     {
-      "area": "Energi og råvarer",
-      "effect": "Dersom forhandlingene ender med innstramminger i letereglene rundt iskantsonen, kan det svekke oljeselskapenes investeringsvilje på norsk sokkel på lengre sikt."
-     },
-     {
-      "area": "Renter",
-      "effect": "En mer ekspansiv finanspolitikk enn antatt kan bidra til at styringsrenten holdes oppe lenger for å motvirke innenlandsk prispress."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/norsk-oekonomi/i/2vdwBR/opplysninger-til-vg-budsjettpartnerne-moetes-klokken-09?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "Dagens Næringsliv",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTHBud3BYT3U5ZV9HSXhsNS1ucHF4NHEwbVdyYktJYXRaVkR4ZmRELVVmMFhfZE1rQmZUeF9DZWFzRHVYVV9zUDNvOE0xSDJOWnhCV21QbmViYkdxVUFlYnAxVzRIUXBFYklfOV8xYTZodHB1S0hVY0xGOXozXzhndWZJZ0ZLN2h4LVhrb0tuTmdWWkZ2RjJkV1RjSTRGX0VCUW9mV18zaVFXSmcwUzFBaW84UFVuUWgtYVRiTVJ5N1RLSHBuWF83TVc3eVlqU3Q3Qm1udUNJSTE0VVB4?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "E24",
-      "url": "https://e24.no/norsk-oekonomi/i/pMAxpV/budsjettkaoset-spilles-russisk-rulett-med-vaar-viktigste-naering?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Droneangrep mot skyskraper i Riyadh øker spenningen i Midtøsten",
-    "summary": "En skyskraper i Saudi-Arabias hovedstad Riyadh er truffet av et droneangrep, ifølge øyenvitner og internasjonale nyhetsbyråer. Hendelsen føyer seg inn i en eskalerende sikkerhetssituasjon i regionen der konflikten rundt Iran og regionale allierte tilspisser seg.",
-    "why_it_matters": "Direkte angrep mot saudiarabisk infrastruktur øker den geopolitiske risikopremien i oljemarkedet umiddelbart og kan få store ringvirkninger for den globale energitilgangen.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Energi og råvarer",
-      "effect": "Økt frykt for sabotasje og forstyrrelser i oljeproduksjonen kan presse råoljeprisene markant opp og gi økt volatilitet i derivatmarkedene."
-     },
-     {
-      "area": "Kronekurs",
-      "effect": "Høyere globale oljepriser kan på kort sikt styrke den norske kronen via forbedrede handelsbetingelser for norsk petroleumssektor."
-     },
-     {
-      "area": "Inflasjon",
-      "effect": "Dersom oljeprisoppgangen vedvarer, kan økte drivstoff- og transportkostnader forsinke den globale desinflasjonsprosessen og ramme importerte varer."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Dagens Næringsliv",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeUs0eTNpbDJfR0ZzS0lqcUw1Y3VuclA1dTJPeHdlWkFIbEdETXJxNDI2MFdIdWtMOVNSOV9yS0s4cjNuUUNkWnFrWHVyMHZibEdONjU3VTg4YVZEekJtRVpiNUNGVmEzeFhpaGJJZmN6SjN6eElqb2Rhclg5TF9VRXAwbWtDbk85Z2FwU0lqbHZJNzE4LWZpOUJmLW5rZGtncmR5bkZMNTdGaER4S2RUeWNGdFI4eTc4Q2ZxMDBKSDEtUQ?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "VG",
-      "url": "https://www.vg.no/nyheter/i/KLyK6o/skyskraper-i-saudi-arabias-hovedstad-truffet-av-drone-opplyser-oeyenvitner-til-reuters?utm_medium=rss",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Etterforskning og regnskapsuro skaper usikkerhet rundt Nvidia",
-    "summary": "Det amerikanske justisdepartementet opplyser at det foreløpig ikke finnes bevis for lovbrudd begått av Nvidia eller toppsjef Jensen Huang. Samtidig rettes oppmerksomheten mot interne undersøkelser og potensielle regnskapsmessige komplikasjoner knyttet til toppsjefens disposisjoner.",
-    "why_it_matters": "Nvidia er en hjørnestein i den globale AI-bølgen og representerer en betydelig del av markedsverdien i toneangivende globale aksjeindekser, inkludert Oljefondets portefølje.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Vedvarende usikkerhet rundt selskapsstyring hos Nvidia kan skape kursuro i teknologisektoren og trekke med seg brede aksjeindekser nedover."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Eventuelle administrative eller juridiske problemer i selskapets toppledelse kan forsinke strategiske partnerskap og utrullingen av neste generasjons prosessorer."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN212Y0lYRlJ0bzNWMV9uWkkzRkNxVWc3ME9xU0tZVnlmcjk5Qm1VSGNjMW5FRXVDd3FYT0h0dzh4TDVhbnRjNFdZRUNKYl82b3cwcmdKTXBKZmFJeGJiNmctQmZPSnR2bldpWjhHTENsVnVXSS1hVVdrRWhiX3MwaXJDZnVhUkRmRjFiaXdWVGpOTXdzRjUwOVFacDFQa2JFcVNFSE0zaVkxTXR0eTJ3bQ?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXdpMU1SdkVPS3pBOUNCVkpqajRiWEZrQnlaUDgwaGdXNDRwcDVERjJwN1ZsVTlxQTRYMU84ME9xdnVkNlYzaTZsdEM1bmxqXzZSWVNKenVCT2lJWnBFU1I5VUx6ZWJRcWF2YUl0MWRudnJ3Y0pJcXpNbzg5eUNNV0FtOXdsaDltQUZoc2s5Zk5GVTV1dkZjd3lQRkpHTnZfSmNsdHFPdw?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Kinesiske Moore Threads leverer storskala AI-klynge",
-    "summary": "Det kinesiske brikkeselskapet Moore Threads har levert 20 000 grafikkprosessorer til en ny klynge for kunstig intelligens. Leveransen illustrerer Kinas raske fremskritt mot teknologisk selvberging til tross for strenge amerikanske eksportrestriksjoner på avansert maskinvare.",
-    "why_it_matters": "En vellykket kinesisk brikkeproduksjon kan undergrave effekten av vestlige handelshindre og endre maktbalansen i den globale teknologikonkurransen.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Konkurranse",
-      "effect": "Fremveksten av levedyktige kinesiske alternativer kan på sikt redusere dominansen til amerikanske halvlederselskaper i det asiatiske markedet."
-     },
-     {
-      "area": "Handel",
-      "effect": "Amerikanske myndigheter kan svare med ytterligere innstramminger i eksportkontrollen, noe som kan øke de geopolitiske friksjonene i teknologisektoren."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR05aNWtjNGYxSFRCX2JCTm1GaGlGNTNsenFtSFNvLW1yVE5sQVpCUDFHX1JhSUFUME9vMFczYmxkamxmUVE3ZzlPWDR1NV9fZGl5dlA2QUZ0bjlkZnFLLVJTMzd2YkJ5QzhyaHY2aDBNOGd5UF9EX1lYc3lzbDZVWG1XQ0hnSUFHN0ptOTI4MTB4NFJsT3NFaVpVODRDWUpfRU9YMGJsX2I3N0JN?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Avkjøling i det amerikanske arbeidsmarkedet og AI-omstilling",
-    "summary": "Nye data viser at ansettelsestakten i USA har bremset opp markant, samtidig som kunstig intelligens fundamentalt endrer rekrutteringsmønstre og oppgaveløsning. Selv om teknologien foreløpig ikke har utløst masseoppsigelser, fører den til færre nyansettelser i tradisjonelle kontorfunksjoner.",
-    "why_it_matters": "Utviklingen i amerikansk sysselsetting er den viktigste faktoren for Federal Reserves rentebane, som igjen styrer globale kapitalstrømmer og lånekostnader.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Renter",
-      "effect": "En svakere sysselsettingsvekst i USA kan tvinge den amerikanske sentralbanken til å fremskynde rentekutt for å unngå en dypere økonomisk nedtur."
-     },
-     {
-      "area": "Arbeidsmarked",
-      "effect": "Økt automatisering via AI kan redusere etterspørselen etter nyutdannede innen administrasjon og IT, og skape et mer polarisert arbeidsmarked."
-     }
-    ],
-    "sources": [
-     {
-      "name": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QdS02a01Uamk4bGs0dUxPSGxlQUNCd2Y0a0JrVVlwQU5ZWDk1dWJWN1ZZZ1J5NEl1NlVsV082dHdYN25VdlJIazNCNUNYT2hPTnJDclBjRzRDYnozZUpkemVsYjQ0Nnhxcl92a1d3MVNockEzbmc4?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "CNBC International",
-      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Sør-Afrikas transportselskap Transnet lammet av dataangrep",
-    "summary": "Det statlige sør-afrikanske logistikkselskapet Transnet har erklært force majeure etter et alvorlig dataangrep mot sine IT-systemer. Angrepet har rammet havneoperasjoner og jernbanenettverk over hele landet, noe som stanser store godsvolumer.",
-    "why_it_matters": "Transnet kontrollerer kritiske eksportårer for råvarer som kull, jernmalm og edelmetaller, og driftsstans her forplanter seg raskt inn i internasjonale forsyningskjeder.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Energi og råvarer",
-      "effect": "Logistikkproblemene i sørafrikanske havner kan føre til forsinkede råvareleveranser og presse opp spotprisene på metaller og mineraler globalt."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Globale industriselskaper med avhengighet av afrikanske mineraler kan oppleve komponentmangel og midlertidig høyere frakt- og omlastingskostnader."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObV96Q2NMOG9hODkwcFpFc0hZZlJzYVFmRDV4WUxER1IzMlQ0STFMc0ZnczZIQ0NrZTY3MXRFamd1UUJBc3RUYWdXMmY0VU9IOXdOOGVFSUwyZTV6OG81TVRLbHBKTlRxRmZweEdncTJxOFNINUZuN2hWenZMUE5LMDRoR0Z4ZnFEQ1V6elEtOXdQT1VxWjBka2JuOTFZVk1aNkdZbk9UTHRoamJBa2NtNENSMWZoZw?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjdMNE52bHVmVFB3cUV2N3UxUmVtQmtRZkZhbDhLN3JSbnkzeThqdkhrQkNKcFdqdGk3a3ZSSU5ZLXhRZVhidXR1Q216YnFmek5jX0JscmpVYndQVExaYkw5anJ2STRvSlIwNUFRTHp2M1h3VDZuZ1NrSUxrT3BLNk5jWHUzcHNCUUQ4dk5OR2EzSS1MVGJ2b3FWZHpsTW4zd2xLZGUtODg1QnlNUEZUd2Z0R05LdVBsSFRUeHdMS28?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Hexagon Purus varsler kriseplan med kraftig utvanning",
-    "summary": "Det grønne teknologiselskapet Hexagon Purus varsler en omfattende finansiell redningsplan for å sikre videre drift i et krevende marked for hydrogen- og nullutslippsløsninger. Løsningen innebærer at eksisterende aksjonærer risikerer massiv utvanning gjennom nye kapitalinnskudd og gjeldsgrep.",
-    "why_it_matters": "Saken illustrerer de vedvarende kapitalutfordringene for ulønnsomme vekstselskaper i det grønne skiftet på Oslo Børs i et klima med høye renter.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Aksjekursen i selskapet kan oppleve et kraftig fall idet markedet priser inn den varslede utvanningen og det økte antallet aksjer."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Vanskeligere tilgang på risikokapital kan tvinge andre grønne vekstselskaper på Oslo Børs til å kutte investeringsplaner og gjennomføre kostnadsbesparelser."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Finansavisen",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObVpXbHlBd1N5OUpMQTVVd0x0N1k4TjF2NkJRM1JCVHpHSjZxckllamZjclRIVWt6TjVpYnFac2ZTMktlWndxV2U0a1QybXhPRXI5bUhaNThPMng3UC1mM0VaN0ZnVXpyREFzTl9BN2dRTnFPVW1FV0t1Q3BmV2RwUV9SU0lDYTdfZ1hyVXB4VUtaa3A3MmhEOEZ0Q01JOVBZbTZUVTZxdmFKTzNCSkVWaVEwSjY5UUtMbjVvVnMzLVNaWWM?oc=5",
-      "paywall": true
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "Hamas' militære leder drept i israelsk angrep på Gaza",
-    "summary": "Israelske styrker har drept lederen for Hamas' militære fløy samt tre andre personer i et målrettet luftangrep på Gazastripen. Drapet bekreftes av både israelske militære kilder og nyhetsbyråer på bakken.",
-    "why_it_matters": "Likvideringen av den øverste militære ledelsen kan få stor betydning for videre våpenhvileforhandlinger og sikkerhetsdynamikken i hele Midtøsten.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Angrepet kan utløse hevnaksjoner fra militante grupper og komplisere internasjonale diplomatiske forsøk på å få i stand en varig våpenhvile."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU09hcl9Ga3JMVDQ0RmFnMU9kdzJNNlBXdnJWWmhsMHdvUzRmVEVHZTh4UVF5VHE2bVNXZXVXSjNqcV9iNnAxSHpSUi1sU25BbHhzdmxFYUtOcmhkTU4xRkwwaS1kYTVZeV9EdVJYaE5lenJud1pHaTdaODRlQWVWOWFtZm55Qy1ROUplTS14SDdtdXBVR1QtOFZjLXlRWXZac1Fua01zdw?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNUlFSjVjS1N2bjMtZ1JORXFsRk9JS3RnRjVXLXdRbDB4M2lITHh1THJLQmcwNUVlblBOM0hvMDh4b0s2N0g2ZUUzWXhZNkdRWkRfNmtPenVlbk53MFhzUkZXY09wQzhHLXl6SThRRnc2T2d3VV9VaXNYX2hwTEFpSGFLbjVsa3VER2d3NlhCSWRkRWdHeThUb2JiREh0cUNZQ1ZUZ1ln?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Over 80 personer drept i koordinerte angrep i det sentrale Nigeria",
-    "summary": "Væpnede grupper har drept minst 80 mennesker i en rekke samtidige angrep mot lokalsamfunn i delstaten Plateau i det sentrale Nigeria. Området har over flere år vært herjet av voldelige konflikter knyttet til landrettigheter og ressurser.",
-    "why_it_matters": "Den eskalerende voldsbølgen forsterker den humanitære krisen og understreker de alvorlige sikkerhetsutfordringene myndighetene i Afrikas mest folkerike land står overfor.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Samfunn",
-      "effect": "Massedrapene kan føre til store nye flyktningstrømmer internt i regionen og skape akutt matmangel som følge av ødelagte jordbruksområder."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     },
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWpIT09Pcno2OWdzMmJ6Q2Y1bEJsZmVDYUF1QXNpdzNoc0VSRnRsSjQzc091UFdic0FoampabjhOS19lclNkVGZGZC1oQ2RWZ1d0bGZmS25NNnh2bjRRTlZJOFliZnBiNVU1MzJKVTRjeVZfUGFZR1pDNUVUbzcwbHVkWlFxdGdUXy1pVEFrTGlONDJvYmRpNHAtdy13QU5Fc25LVV9STmE?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Chuck Schumer varsler avgang fra USAs senat",
-    "summary": "Demokratenes leder i det amerikanske senatet, Chuck Schumer, har kunngjort at han ikke vil stille til gjenvalg ved periodens utløp. Beskjeden markerer slutten på en lang politisk epoke og setter i gang posisjonering om ledervervet i Det demokratiske partiet.",
-    "why_it_matters": "Generasjonsskiftet i ledelsen av det amerikanske senatet kan endre partiets maktbalanse og få direkte følger for fremtidig lovgivning i Washington.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Regulering",
-      "effect": "Schumers varslede avgang kan åpne for mer progressive stemmer i partiledelsen og endre prioriteringene innen skattepolitikk og næringsregulering på sikt."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf",
       "paywall": false
      }
     ]
