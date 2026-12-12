@@ -374,7 +374,8 @@ def market_section(e):
         else:
             change_text = "Endring ikke tilgjengelig"
         unit = f' {esc(m.get("unit"))}' if m.get("unit") else ""
-        quote_time = f'<span class="market-change">{esc(m.get("timestamp") or "Tidspunkt ukjent")}</span>'
+        status = m.get("status", "")
+        quote_time = f'<span class="market-change">{esc(m.get("timestamp") or "Tidspunkt ukjent")} · {esc(status)}</span>'
         rows.append(
             f'<div class="market-row"><span class="market-name">{esc(m.get("name"))}</span>'
             f'<span class="market-value">{value_text}{unit}<span class="market-change">{change_text}</span>{quote_time}</span></div>'
@@ -453,7 +454,9 @@ def fetch_market_snapshot(previous_editions, now):
             if price is None:
                 raise RuntimeError("Ingen gyldig kurs")
             item["value"] = float(price)
-            item["timestamp"] = datetime.fromtimestamp(timestamp, timezone.utc).astimezone(OSLO).strftime("%d.%m kl. %H:%M") if timestamp else None
+            quote_dt = datetime.fromtimestamp(timestamp, timezone.utc).astimezone(OSLO) if timestamp else None
+            item["timestamp"] = quote_dt.strftime("%d.%m kl. %H:%M") if quote_dt else None
+            item["status"] = "Stengt – siste handel" if quote_dt and (now - quote_dt).total_seconds() > 2700 else "Siste handel"
             if symbol in previous and previous[symbol]:
                 item["change_pct"] = (item["value"] / previous[symbol] - 1) * 100
         except Exception as err:
