@@ -3,6 +3,7 @@ import html, json, os, re, sys, time
 from calendar import timegm
 from datetime import datetime, timedelta, timezone
 from urllib.parse import quote
+from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
 from google import genai
@@ -309,6 +310,15 @@ main{max-width:42rem;margin:0 auto;padding:2rem 1.25rem 4rem}
 .date{font:600 1.1rem system-ui,sans-serif;margin-top:.5rem}
 h2{font:700 1.15rem/1.3 system-ui,sans-serif;margin:2rem 0 .25rem;color:var(--acc)}
 .lead{font-size:1.15rem;border-top:1px solid var(--rule);padding-top:1rem;margin:1.5rem 0 0}
+.markets{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:.8rem 0 1rem;margin:1.25rem 0}
+.markets h2{margin:.2rem 0 .6rem}
+.market-grid{display:grid;grid-template-columns:1fr 1fr;gap:.25rem 1rem}
+.market-row{display:flex;justify-content:space-between;gap:.5rem;padding:.3rem 0;border-bottom:1px solid var(--rule);font: .9rem/1.4 system-ui,sans-serif}
+.market-name{font-weight:600}
+.market-value{text-align:right;white-space:nowrap}
+.market-change{display:block;font-size:.82rem;color:var(--mute)}
+.market-meta{font:.75rem system-ui,sans-serif;color:var(--mute);margin-top:.6rem}
+@media(max-width:380px){.market-grid{grid-template-columns:1fr}}
 article{border-top:1px solid var(--rule);padding:1.25rem 0}
 h3{font:700 1.25rem/1.3 system-ui,sans-serif;margin:0 0 .4rem}
 p{margin:.4rem 0}
@@ -348,8 +358,34 @@ def story(s):
             f'{impact}<p class="src">{links}</p></article>')
 
 
+def market_section(e):
+    markets = e.get("markets", [])
+    if not markets:
+        return ""
+    rows = []
+    for m in markets:
+        value = m.get("value")
+        value_text = f'{value:,.2f}'.replace(",", " ") if isinstance(value, (int, float)) else "Ikke tilgjengelig"
+        change = m.get("change_pct")
+        if isinstance(change, (int, float)):
+            change_text = f'{change:+.2f}% siden forrige brief'
+        elif m.get("previous_missing"):
+            change_text = "Ingen tidligere måling"
+        else:
+            change_text = "Endring ikke tilgjengelig"
+        unit = f' {esc(m.get("unit"))}' if m.get("unit") else ""
+        rows.append(
+            f'<div class="market-row"><span class="market-name">{esc(m.get("name"))}</span>'
+            f'<span class="market-value">{value_text}{unit}<span class="market-change">{change_text}</span></span></div>'
+        )
+    stamp = esc(e.get("market_checked", ""))
+    return ('<section class="markets"><h2>Markedsoversikt</h2><div class="market-grid">'
+            + "".join(rows) + '</div><div class="market-meta">Siste tilgjengelige notering. Tidspunkt for innhenting: '
+            + stamp + '. Prosentendring sammenlignet med forrige publiserte brief. Kilde: Yahoo Finance.</div></section>')
+
+
 def body(e):
-    html_body = f'<p class="lead">{esc(e.get("overview"))}</p>'
+    html_body = f'<p class="lead">{esc(e.get("overview"))}</p>' + market_section(e)
     economic = e.get("stories", [])
     if economic:
         html_body += '<h2>Økonomi</h2>' + "".join(story(x) for x in economic)
@@ -370,6 +406,61 @@ def render(editions):
         f'<details><summary>{label(e)} kl. {e["hour"]:02d}:00</summary>{body(e)}</details>' for e in old
     )
     return f"""<!doctype html><html lang="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Økonomibrief</title><style>{CSS}</style></head><body><main><header><div class="time">{new["hour"]:02d}:00</div><div class="date">{label(new)}</div></header>{body(new)}{older}<footer>Generert automatisk av Gemini fra overskrifter og åpne kilder ({esc(new["generated"])}). Les originalsakene før du bruker innholdet i beslutninger.</footer></main></body></html>"""
+
+
+MARKET_ASSETS = [
+    ("Brent-olje", "BZ=F", "USD/fat"),
+    ("Oslo Børs (OSEBX)", "OSEBX.OL", "indekspoeng"),
+    ("S&P 500", "^GSPC", "indekspoeng"),
+    ("Nasdaq Composite", "^IXIC", "indekspoeng"),
+    ("Dow Jones", "^DJI", "indekspoeng"),
+    ("STOXX Europe 600", "^STOXX", "indekspoeng"),
+    ("Nikkei 225", "^N225", "indekspoeng"),
+    ("Hang Seng", "^HSI", "indekspoeng"),
+]
+
+
+def fetch_market_snapshot(previous_editions, now):
+    previous = {}
+    for edition in previous_editions:
+        for item in edition.get("markets", []):
+            if item.get("symbol") and isinstance(item.get("value"), (int, float)):
+                previous.setdefault(item["symbol"], item["value"])
+        if previous:
+            break
+
+    results = []
+    for name, symbol, unit in MARKET_ASSETS:
+        item = {"name": name, "symbol": symbol, "unit": unit, "value": None,
+                "change_pct": None, "timestamp": None, "previous_missing": symbol not in previous}
+        try:
+            url = f"https://query1.finance.yahoo.com/v8/finance/chart/{quote(symbol, safe='')}?range=5d&interval=1d"
+            req = Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; Okonomibrief/1.0)"})
+            with urlopen(req, timeout=12) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+            chart = payload.get("chart", {})
+            if chart.get("error") or not chart.get("result"):
+                raise RuntimeError(str(chart.get("error") or "Mangler markedsdata"))
+            meta = chart["result"][0].get("meta", {})
+            price = meta.get("regularMarketPrice")
+            timestamp = meta.get("regularMarketTime")
+            if price is None:
+                closes = chart["result"][0].get("indicators", {}).get("quote", [{}])[0].get("close", [])
+                price = next((x for x in reversed(closes) if x is not None), None)
+                times = chart["result"][0].get("timestamp", [])
+                timestamp = next((x for x in reversed(times) if x is not None), timestamp)
+            if price is None:
+                raise RuntimeError("Ingen gyldig kurs")
+            item["value"] = float(price)
+            item["timestamp"] = datetime.fromtimestamp(timestamp, timezone.utc).astimezone(OSLO).strftime("%d.%m kl. %H:%M") if timestamp else None
+            if symbol in previous and previous[symbol]:
+                item["change_pct"] = (item["value"] / previous[symbol] - 1) * 100
+        except Exception as err:
+            print(f"Markedsdata {name} ({symbol}) feilet: {err}", file=sys.stderr)
+            item["error"] = str(err)
+            item["previous_missing"] = False
+        results.append(item)
+    return results
 
 
 def main():
@@ -455,7 +546,9 @@ def main():
         )
     ][:3]
 
-    ed = {"id": ed_id, "hour": hour, "date": f"{now:%Y-%m-%d}", "generated": now.strftime("%d.%m.%Y %H:%M"), **data}
+    markets = fetch_market_snapshot(editions, now)
+    ed = {"id": ed_id, "hour": hour, "date": f"{now:%Y-%m-%d}", "generated": now.strftime("%d.%m.%Y %H:%M"),
+          "market_checked": now.strftime("%d.%m.%Y %H:%M"), "markets": markets, **data}
     editions = sorted([e for e in editions if e["id"] != ed_id] + [ed], key=lambda e: e["id"], reverse=True)[:KEEP]
     os.makedirs("docs", exist_ok=True)
     json.dump(editions, open(EDITIONS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
