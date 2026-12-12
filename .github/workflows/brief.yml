@@ -1,9 +1,6 @@
 name: Økonomibrief
 
 on:
-  push:
-    paths:
-      - 'brief.py'
   schedule:
     # Fire faste UTC-tidspunkter dekker 08:00 og 20:00 norsk tid gjennom sommer- og vintertid.
     # Python velger riktig lokale utgave basert på hvilken cron som utløste kjøringen.
