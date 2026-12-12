@@ -388,9 +388,9 @@ def main():
         except (IndexError, ValueError, AttributeError):
             sys.exit(f"Ugyldig schedule-verdi: {schedule!r}")
 
-        if 8 <= scheduled_local_hour < 14:
+        if scheduled_local_hour in (8, 9):
             hour = 8
-        elif 20 <= scheduled_local_hour < 24:
+        elif scheduled_local_hour in (20, 21):
             hour = 20
         else:
             print(f"Cron tilsvarer {scheduled_local_hour:02d}:xx norsk tid; ingen utgave.")
