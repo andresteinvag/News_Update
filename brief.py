@@ -436,6 +436,43 @@ def fetch_market_snapshot(previous_editions, now):
         item = {"name": name, "symbol": symbol, "unit": unit, "value": None,
                 "change_pct": None, "timestamp": None, "previous_missing": symbol not in previous}
         try:
+            if symbol == "^OSEBX":
+                # Yahoo Finance returnerer ikke OSEBX pålitelig. Bruk Euronexts offisielle indeksoversikt.
+                euronext_url = "https://live.euronext.com/nb/markets/oslo/indices/list"
+                req = Request(euronext_url, headers={"User-Agent": "Mozilla/5.0 (compatible; Okonomibrief/1.0)"})
+                with urlopen(req, timeout=15) as response:
+                    page = response.read().decode("utf-8", errors="replace")
+                matching_rows = re.findall(r"<tr\\b[^>]*>(.*?)</tr>", page, flags=re.I | re.S)
+                found = None
+                for row in matching_rows:
+                    cells = [html.unescape(re.sub(r"<[^>]+>", " ", cell)).strip() for cell in
+                             re.findall(r"<t[dh]\\b[^>]*>(.*?)</t[dh]>", row, flags=re.I | re.S)]
+                    cells = [re.sub(r"\\s+", " ", cell) for cell in cells]
+                    if len(cells) >= 6 and cells[2] == "OSEBX" and "Benchmark" in cells[0]:
+                        found = cells
+                        break
+                if not found:
+                    raise RuntimeError("Fant ikke OSEBX i Euronexts indeksoversikt")
+                raw_price = re.sub(r"[^0-9,.-]", "", found[3]).replace(".", "").replace(",", ".")
+                item["value"] = float(raw_price)
+                raw_time = found[5]
+                quote_dt = None
+                for fmt in ("%d %b %Y", "%d %B %Y"):
+                    try:
+                        quote_dt = datetime.strptime(raw_time, fmt).replace(tzinfo=OSLO)
+                        break
+                    except ValueError:
+                        pass
+                if quote_dt:
+                    item["timestamp"] = quote_dt.strftime("%d.%m kl. %H:%M")
+                else:
+                    item["timestamp"] = raw_time
+                item["status"] = "Stengt – siste handel" if quote_dt and (now - quote_dt).total_seconds() > 2700 else "Siste handel"
+                if symbol in previous and previous[symbol]:
+                    item["change_pct"] = (item["value"] / previous[symbol] - 1) * 100
+                results.append(item)
+                continue
+
             url = f"https://query1.finance.yahoo.com/v8/finance/chart/{quote(symbol, safe='')}?range=5d&interval=1d"
             req = Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; Okonomibrief/1.0)"})
             with urlopen(req, timeout=12) as response:
