@@ -374,9 +374,10 @@ def market_section(e):
         else:
             change_text = "Endring ikke tilgjengelig"
         unit = f' {esc(m.get("unit"))}' if m.get("unit") else ""
+        quote_time = f'<span class="market-change">{esc(m.get("timestamp") or "Tidspunkt ukjent")}</span>'
         rows.append(
             f'<div class="market-row"><span class="market-name">{esc(m.get("name"))}</span>'
-            f'<span class="market-value">{value_text}{unit}<span class="market-change">{change_text}</span></span></div>'
+            f'<span class="market-value">{value_text}{unit}<span class="market-change">{change_text}</span>{quote_time}</span></div>'
         )
     stamp = esc(e.get("market_checked", ""))
     return ('<section class="markets"><h2>Markedsoversikt</h2><div class="market-grid">'
@@ -410,7 +411,7 @@ def render(editions):
 
 MARKET_ASSETS = [
     ("Brent-olje", "BZ=F", "USD/fat"),
-    ("Oslo Børs (OSEBX)", "OSEBX.OL", "indekspoeng"),
+    ("Oslo Børs (OSEBX)", "^OSEBX", "indekspoeng"),
     ("S&P 500", "^GSPC", "indekspoeng"),
     ("Nasdaq Composite", "^IXIC", "indekspoeng"),
     ("Dow Jones", "^DJI", "indekspoeng"),
