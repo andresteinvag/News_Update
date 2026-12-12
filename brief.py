@@ -442,12 +442,12 @@ def fetch_market_snapshot(previous_editions, now):
                 req = Request(euronext_url, headers={"User-Agent": "Mozilla/5.0 (compatible; Okonomibrief/1.0)"})
                 with urlopen(req, timeout=15) as response:
                     page = response.read().decode("utf-8", errors="replace")
-                matching_rows = re.findall(r"<tr\\b[^>]*>(.*?)</tr>", page, flags=re.I | re.S)
+                matching_rows = re.findall(r"<tr\b[^>]*>(.*?)</tr>", page, flags=re.I | re.S)
                 found = None
                 for row in matching_rows:
                     cells = [html.unescape(re.sub(r"<[^>]+>", " ", cell)).strip() for cell in
-                             re.findall(r"<t[dh]\\b[^>]*>(.*?)</t[dh]>", row, flags=re.I | re.S)]
-                    cells = [re.sub(r"\\s+", " ", cell) for cell in cells]
+                             re.findall(r"<t[dh]\b[^>]*>(.*?)</t[dh]>", row, flags=re.I | re.S)]
+                    cells = [re.sub(r"\s+", " ", cell) for cell in cells]
                     if len(cells) >= 6 and cells[2] == "OSEBX" and "Benchmark" in cells[0]:
                         found = cells
                         break
