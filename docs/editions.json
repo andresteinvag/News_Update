@@ -1,5 +1,318 @@
 [
  {
+  "id": "2026-12-13-20",
+  "hour": 20,
+  "date": "2026-12-13",
+  "generated": "13.12.2026 08:57",
+  "market_checked": "13.12.2026 08:57",
+  "markets": [
+   {
+    "name": "Brent-olje",
+    "symbol": "BZ=F",
+    "unit": "USD/fat",
+    "value": 83.04,
+    "change_pct": 0.0,
+    "timestamp": "11.12 kl. 22:59",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Oslo Børs (OSEBX)",
+    "symbol": "^OSEBX",
+    "unit": "indekspoeng",
+    "value": 2070.37,
+    "change_pct": 0.0,
+    "timestamp": "11.12 kl. 00:00",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "S&P 500",
+    "symbol": "^GSPC",
+    "unit": "indekspoeng",
+    "value": 7066.17,
+    "change_pct": 0.0,
+    "timestamp": "11.12 kl. 22:39",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "symbol": "^IXIC",
+    "unit": "indekspoeng",
+    "value": 23587.96,
+    "change_pct": 0.0,
+    "timestamp": "11.12 kl. 23:15",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Dow Jones",
+    "symbol": "^DJI",
+    "unit": "indekspoeng",
+    "value": 48993.88,
+    "change_pct": 0.0,
+    "timestamp": "11.12 kl. 22:40",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "STOXX Europe 600",
+    "symbol": "^STOXX",
+    "unit": "indekspoeng",
+    "value": 643.67,
+    "change_pct": 0.0,
+    "timestamp": "11.12 kl. 18:00",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Nikkei 225",
+    "symbol": "^N225",
+    "unit": "indekspoeng",
+    "value": 57564.61,
+    "change_pct": 0.0,
+    "timestamp": "11.12 kl. 07:45",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Hang Seng",
+    "symbol": "^HSI",
+    "unit": "indekspoeng",
+    "value": 22227.41,
+    "change_pct": 0.0,
+    "timestamp": "11.12 kl. 09:08",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   }
+  ],
+  "overview": "Globalt rettes oppmerksomheten mot en midlertidig avverget budsjettkrise i USA, skjerpet søkelys på omgåelse av sanksjoner via krypto og en markant oppkjøpsbølge i forsvarssektoren. Samtidig preges det økonomiske bildet av strukturelle omstillingsutfordringer i tysk industri og nye sparevaner blant unge norske forbrukere.",
+  "stories": [
+   {
+    "title": "Trump avverger ny nedstengning av det amerikanske statsapparatet",
+    "summary": "En midlertidig budsjettløsning i Washington har forhindret at føderale etater i USA må stenge ned på kort sikt. Avtalen gir pusterom for statsfinansene, men utsetter krevende forhandlinger om utgiftskutt og det føderale gjeldstaket. Politiske spenninger rundt budsjettprioriteringene forblir høye inn mot neste budsjettår.",
+    "why_it_matters": "Budsjettstabilitet i USA er avgjørende for likviditeten i globale rentemarkeder og tilliten til dollaren.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Offentlige finanser",
+      "effect": "En midlertidig avtale forhindrer akutte driftsstans i føderale etater, men skyver de krevende dragkampene om USAs enorme budsjettunderskudd videre inn i 2027."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Fraværet av en umiddelbar budsjettkrise fjerner kortsiktig usikkerhet i finansmarkedene, noe som trolig gir støtte til risikoviljen i amerikanske og globale aksjer."
+     },
+     {
+      "area": "Renter",
+      "effect": "Utsikter til fortsatt høyt føderalt lånebehov kan bidra til å holde de lange amerikanske statsrentene oppe, noe som også smitter over på globale lånekostnader."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQVBKeGNRVTdBOTRsN1AyTmV0U2lESU5TaVY1RFFTREdQYlB2NWtnWHp0U0VYVEM0c1pyM1h4QlkwU3JWb2hkVVpucWpsRmhkQjU2bXdYc0JRdjNOSXljSC10WkN5RDNGWHhDNEd1Xzh6MWdlWmUzaXUyMk1YVmhxcVVMUEVNaDhLeEhqeG9aMA?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Rekordhøyt oppkjøpsvolum i den globale forsvarsindustrien",
+    "summary": "Forsvarssektoren opplever et historisk rekordår for fusjoner og oppkjøp i takt med at vestlige land jekker opp forsvarsbudsjettene. Selskaper søker stordriftsfordeler for å møte enorm etterspørsel etter ammunisjon, missiler og avanserte sensorsystemer. Konsolideringen drives også frem av et ønske om å sikre kritiske forsyningskjeder og teknologi.",
+    "why_it_matters": "Kraftig vekst i forsvarsinvesteringer binder opp betydelige offentlige ressurser og skaper langvarige vekstimpulser for utvalgte industrimiljøer.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Økt konsolidering kan styrke leveringsevnen til de største aktørene, men kan samtidig redusere konkurransen i anbudsprosesser og drive opp enhetsprisene for innkjøpere."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Høy transaksjonsaktivitet og fulle ordrebøker bidrar trolig til at forsvarsaksjer opprettholder historisk høye verdsettelsesmultipler fremover."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "Europeiske land må trolig prioritere forsvarsinvesteringer på bekostning av andre velferdsformål for å finansiere langsiktige opprustningsforpliktelser."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeElIcWtSQ2hKeE1zSUxzUERsN1BBYnhrUVMzaUFETm5nS0N6a09kZmtsalZvUVNyazNEeHhQMnV4M2xLaEJiT2VhNEdweXk3Y3hRZUctRnpvVl9wUXpfZkZraTNrNE5EZlQxWXBQVEdQenAwemtfc3VmT043TnBWUnh4bEl0WE43ampoVA?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Kryptogigant i søkelyset for bistand til russisk sanksjonsomgåelse",
+    "summary": "En internasjonal gransking avdekker at en ledende kryptoplattform angivelig har lagt til rette for overføringer i milliardklassen som undergraver sanksjonene mot Russland. Digitale lommebøker og uregulerte børser har gjort det mulig å flytte kapital på tvers av landegrenser utenom tradisjonelle banknettverk. Saken forventes å utløse nye regulatoriske krav mot kryptobransjen internasjonalt.",
+    "why_it_matters": "Effektiv håndheving av sanksjoner er sentralt for vestlig sikkerhetspolitikk og for stabiliteten i det internasjonale betalingssystemet.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Regulering",
+      "effect": "Myndigheter i USA og Europa vil trolig innføre strengere rapporteringskrav og tilsyn med kryptobørser for å tette smutthull for ulovlige kapitalstrømmer."
+     },
+     {
+      "area": "Geopolitikk",
+      "effect": "Avsløringene kan føre til skjerpede sekundærsanksjoner mot internasjonale finansaktører og tredjeland som bistår russiske selskaper med finansiell infrastruktur."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Tradisjonelle banker kan bli enda mer tilbakeholdne med å tilby tjenester til kryptoselskaper på grunn av økt risiko for hvitvasking og bøter."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0x2cGRlTEJyNjdyMUtMMmVOSjNqUFBLUnRNNkoyTWstVzRsTlQ5aEswU1M4WXduUkppenZfaEZIOHYyNGg1NWxWMGVxd2RGNFVQOVozUWJtYVhIM2RfQUxWaTFNQ3VtN2tTM2tFc3BuNEg0SnZGWmlXVFRnTThGYkZzbmd2MHJMOFJxRENUQlNMbWU2M3dUaWFEYzdYeWt2N1JpdXdpSTdFZGRmNFJrVVpINzhNWmpLa01ZZXpuNEgzanc?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Yngre nordmenn velger bankkonto fremfor langsiktig pensjonssparing",
+    "summary": "Ferske spareoversikter indikerer at mange unge voksne plasserer oppsparte midler på bankkonto fremfor i aksjefond eller pensjonsprodukter. Høyere innskuddsrenter og usikkerhet rundt egen økonomi har gjort at kortsiktig likviditet prioriteres fremfor langsiktig avkastning. Finansielle rådgivere advarer om at dette kan gi betydelig svakere formuesvekst over et livsløp.",
+    "why_it_matters": "Husholdningenes spareadferd påvirker både fremtidig finansiell trygghet og tilgangen på risikokapital i det norske verdipapirmarkedet.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Forbrukere",
+      "effect": "Pengeplasseringer i bankinnskudd gir lav realavkastning over tid etter skatt og inflasjon, noe som kan gi svekket formuesoppbygging for unge voksne."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Lavere tilflyt av langsiktig sparekapital fra husholdningene til aksjefond kan begrense etterspørselen etter norske aksjer og verdipapirer på sikt."
+     },
+     {
+      "area": "Bolig",
+      "effect": "Mange unge prioriterer trolig å holde midler lett tilgjengelige for å spare opp nødvendig egenkapital til boligkjøp fremfor å binde penger i pensjon."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNG1IbTllWFFRZURGV0dGZlNzM2lzYXI0bm5KVDNDblB4YndHb283aWo1RmI1S1VEc1NVV0xtcnNUczIxcXgwYnlmV1g1TDg5dXVoQ1NRYXJwcURieUU4OHhqMG9fSWd1OHo3TVlMUTRoUExoNmRRTU5pVVFSQXd6ZEs4MHRNelNtZzRPbGp0by0yUmhDLTNnMG5YWU9ZSEtrdm50TWFZb0JhMGtwTmlGYUZjQQ?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Maktkonsentrasjonen rundt Xi Jinping preger Kinas økonomiske kurs",
+    "summary": "Kinas president Xi Jinping befester en historisk sterk kontroll over stat og næringsliv, der nasjonal sikkerhet og teknologisk selvforsyning settes foran markedsliberalisering. Den stramme politiske styringen skjer samtidig som landet sliter med svak innenlandsk etterspørsel og en langvarig krise i eiendomsmarkedet. Internasjonale investorer følger nøye med på om Beijing vil prioritere ytterligere statlig stimulans eller ideologisk kontroll.",
+    "why_it_matters": "Kinas økonomiske vekst og politiske prioriteringer påvirker globale råvarepriser, forsyningskjeder og norsk råvareeksport direkte.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Handel",
+      "effect": "Økt statlig støtte til kinesisk høyteknologi og grønn industri kan føre til nye proteksjonistiske mottiltak og tollsatser fra USA og EU."
+     },
+     {
+      "area": "Energi og råvarer",
+      "effect": "En svakere og mer statskontrollert kinesisk vekst kan dempe global etterspørsel etter olje og industrimetaller, noe som påvirker eksportpriser."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Utenlandske selskaper i Kina opplever økt politisk risiko og regulatorisk usikkerhet, noe som kan akselerere flytting av forsyningskjeder til naboland."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qeU1jaWJDZGZueXhrclhoWF85X0VRWERMT0g4WDAyX2h3bHloYmtwR2laLTVSQTBibU9fb1VXSTFkeXdvMU1tdEF6Qk1yM0E?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Tysk industristagnasjon skaper debatt om strukturell omstilling",
+    "summary": "Tysklands tradisjonelt sterke industrisektor sliter med høye energipriser, byråkrati og svak produktivitetsvekst sammenlignet med naboland. Økonomer tar til orde for at Tyskland må hente inspirasjon fra østeuropeiske land som Polen for å øke tilpasningsdyktigheten og tiltrekke nye investeringer. Diskusjonen om strukturelle reformer tilspisses i forkant av kommende valg i Europas største økonomi.",
+    "why_it_matters": "Tyskland er Norges største handelspartner for naturgass, og tysk industrihelse er en nøkkeldriver for europeisk etterspørsel.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Handel",
+      "effect": "Vedvarende tysk industristagnasjon kan svekke importetterspørselen i eurosonen og legge en demper på norsk fastlandseksport av industrivarer."
+     },
+     {
+      "area": "Energi og råvarer",
+      "effect": "Strukturelle endringer i tysk tungindustri kan på sikt redusere gassetterspørselen, men holder kortsiktig behov for fleksibel norsk energi høyt."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Norske leverandører til tysk bil- og maskinindustri kan oppleve tøffere marginpress og lavere ordreinngang i takt med tysk industritilbakegang."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "Merz demper forventningene til Trumps planlagte G20-toppmøte",
+    "summary": "Den tyske opposisjonslederen Friedrich Merz uttrykker dyp skepsis til dagsordenen og gjestelisten for G20-toppmøtet i Miami under Donald Trumps ledelse. Forholdet kompliseres ytterligere av Trumps gjentatte uttalelser til fordel for det tyske høyrepartiet AfD. Møtet tegner til å bli en vanskelig diplomatisk balansegang for europeiske statsledere.",
+    "why_it_matters": "Uenighet mellom Washington og Berlin kan svekke det vestlige diplomatiske samholdet og forsinke multilaterale avtaler om sikkerhet og handel.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Økt mistillit mellom europeiske ledere og Washington kan gjøre det vanskeligere å oppnå felles internasjonale kompromisser om sikkerhet og klima."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/friedrich-merz-has-low-expectations-for-trump-s-g20-summit-in-miami/a-80204695?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Europeisk bekymring for terrorgruppen HAYI med påståtte Iran-bånd",
+    "summary": "Sikkerhetstjenester i Europa kobler den militante gruppen Harakat Ashab al-Yamin al-Islamiya (HAYI) til en serie attentatplaner, brannstiftelser og knivangrep. Etterretningskilder peker på forbindelser mellom gruppen og iranske myndigheter, noe som tyder på en koordinert kampanje for å skape ustabilitet. Europeiske land skjerper nå overvåkingen av mistenkte nettverk.",
+    "why_it_matters": "Fremveksten av asymmetriske trusler på europeisk jord øker risikoen for sivile og kan utløse skjerpede diplomatiske straffetiltak mot Teheran.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Regulering",
+      "effect": "Skjerpet terrortrussel i europeiske byer kan føre til økt overvåking av kritisk infrastruktur og strengere kontrolltiltak ved grenser og offentlige knutepunkter."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Ammunisjonsulykke i Serbia minner om høy risiko ved sprengt produksjon",
+    "summary": "En dødelig ulykke ved en serbisk ammunisjonsfabrikk har satt søkelyset på den ekstreme belastningen i europeisk forsvarsindustri. Norske Chemring Nobel uttaler at hendelsen er en alvorlig påminnelse om farene ved å presse produksjonskapasiteten til det ytterste for å levere artilleriammunisjon. Produsenter vurderer nå ytterligere sikkerhetstiltak ved høyeksplosivanlegg.",
+    "why_it_matters": "Driftsavbrudd eller sikkerhetssvikt ved europeiske fabrikker kan forsinke leveranser av kritisk materiell til både nasjonale lagre og Ukraina.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Økt oppmerksomhet om sikkerhetsrutiner kan føre til strengere revisjoner og midlertidige flaskehalser ved produksjonsanlegg for eksplosiver i Europa."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Aftenposten",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaFdFeFpadG96WExneUhORnlEN0NPc0ZGSEdpUGxtTjhjZGtmNDdWeG1EdVYyaExVdkdMS3NDVjZOT0ZZMWdGOUJuWGxZN2xWTHpLYWtvYXBXWGRadnA5VVNNUTdNM1NTMHBIMnRyczNGM0h4dDZkTVNEazZ3QnZrRWgzMnRRWUt0bC1sZnZUM0lHd0JvaGZJ?oc=5",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-13-08",
   "hour": 8,
   "date": "2026-12-13",
@@ -1328,236 +1641,6 @@
      {
       "name": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-12-10-20",
-  "hour": 20,
-  "date": "2026-12-10",
-  "generated": "10.12.2026 09:14",
-  "overview": "Norsk inflasjon tiltar igjen til 3,3 prosent og demper håpet om raske rentekutt fra Norges Bank. Samtidig preges markedene av uro rundt Aker-systemets satsinger og nye geopolitiske handelsbarrierer mot kinesiske biler i USA.",
-  "stories": [
-   {
-    "title": "Norsk inflasjon økte til 3,3 prosent i november",
-    "summary": "Nye tall fra Statistisk sentralbyrå viser at konsumprisindeksen steg med 3,3 prosent det siste året frem til november. Prisveksten tiltar dermed igjen, noe som fører til at sjeføkonomer nå utelukker et snarlig rentekutt fra Norges Bank.",
-    "why_it_matters": "En vedvarende høy inflasjon betyr at styringsrenten i Norge trolig holdes oppe lenger enn husholdninger og låntakere har håpet på.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Renter",
-      "effect": "Høyere inflasjonstall reduserer sannsynligheten for snarlige rentekutt fra Norges Bank og kan forlenge perioden med stram pengepolitikk."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Vedvarende høye lånekostnader kombinert med økte levekostnader kan legge ytterligere press på husholdningenes disponible inntekt fremover."
-     },
-     {
-      "area": "Bolig",
-      "effect": "Fraværet av rentekutt kan bremse kjøpekraften i boligmarkedet og begrense prisveksten på eiendom i de kommende kvartalene."
-     }
-    ],
-    "sources": [
-     {
-      "name": "NRK",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTlZfRlVoSF8wbTVBMGZlRTh3YjI4Nnh5RWhDZFBDNGZfYWtaM0lzQXJ5Zzc0QzJlbkVLS2Zwam1wa3dYeVRhdmt1QXQ2cFF3Qk5ZN09mLVZNaFg1WXFSUmhZcEtxbUlaOUJXOElLMFZtTGZMcEk1OGxDam1lRk9jSGs3eFhETF9KSXc?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "E24",
-      "url": "https://e24.no/norsk-oekonomi/i/8P645d/prisene-har-oekt-3-3-prosent-det-siste-aaret?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "Finansavisen",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rNkdtT3pYeGwyWWRtWHNPWC1FQW9SamhnT3k2QnFkQ2NONW1tNGR3N1ZZcmxoeGRmNGlvbXVuSUlTeVpfQmE0T3NrUmVsb09tSHRoaGNRTnlMLTdyZHlqazFMbVk2aUg5b3BTU0swU3p5VmtmOXBGUlloUmdkdFE?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Aker faller på børs etter stans i Nscale-prosjekt",
-    "summary": "Aker-aksjen falt på Oslo Børs etter at det kom meldinger om pengeknipe og stans i datasenterselskapet Nscales prosjekt. Problemene legger press på Kjell Inge Røkkes industrikonsern og skaper usikkerhet rundt realiseringen av forventede verdier.",
-    "why_it_matters": "Aker er et av Norges største industrikonsern, og tilbakeslag i vekstsatsingene deres påvirker investortilliten på Oslo Børs.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Usikkerhet rundt finansiering og fremdrift i datainfrastruktur kan føre til kursfall for Aker og tilknyttede selskaper på børsen."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Kapitalmangel i vekstprosjekter kan tvinge industrielle eiere til kostbare redningsaksjoner eller uønskede nedsalg av eiendeler."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/9BO7bq/oslo-boers-aapner-ned?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/GPaEa6/det-rakner-for-roekke?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Representantenes hus i USA vil forby kinesiske biler",
-    "summary": "Representantenes hus i USA har stemt for et lovforslag som tar sikte på å forby kinesiske biler fra det amerikanske markedet. Skjebnen til lovforslaget er imidlertid fortsatt usikker i Senatet.",
-    "why_it_matters": "Et slikt forbud markerer en kraftig opptrapping i handels- og teknologikonflikten mellom USA og Kina, med store konsekvenser for globale forsyningskjeder.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Handel",
-      "effect": "Nye handelshindre kan fragmentere det globale bilmarkedet ytterligere og fremprovosere gjengjeldelsestiltak fra kinesiske myndigheter overfor vestlige selskaper."
-     },
-     {
-      "area": "Konkurranse",
-      "effect": "Utestengelse av rimelige kinesiske elbiler kan begrense forbrukernes valgmuligheter og bremse overgangen til elektrisk mobilitet i USA."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Konkurransetilsynet stanser samarbeid mellom Telia og Lyse midlertidig",
-    "summary": "Konkurransetilsynet vurderer å gripe inn mot og har midlertidig stanset det planlagte nettverkssamarbeidet mellom Telia Norge og Lyse. Tilsynet frykter at avtalen kan svekke konkurransesituasjonen i det norske telekommarkedet.",
-    "why_it_matters": "Telekominfrastruktur er kritisk for digitaliseringen av norsk økonomi, og inngrepet kan påvirke investeringsviljen i mobilnettet.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Regulering",
-      "effect": "Tilsynets inngripen viser strengere håndheving av konkurranseregler ved infrastruktursamarbeid og kan stanse planlagte stordriftsfordeler for aktørene."
-     },
-     {
-      "area": "Konkurranse",
-      "effect": "Stansen kan bidra til å opprettholde konkurransepresset på pris og nettdekning til fordel for norske mobil- og bredbåndskunder."
-     }
-    ],
-    "sources": [
-     {
-      "name": "VG",
-      "url": "https://www.vg.no/nyheter/i/Ebp1E2/konkurransetilsynet-stanser-midlertidig-telia-og-lyses-samarbeid?utm_medium=rss",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Yara saksøkt i USA for påstått kartellsamarbeid",
-    "summary": "Den norske gjødselgiganten Yara har blitt saksøkt i USA etter anklager om ulovlig prissamarbeid og kartellvirksomhet. Søksmålet rammer selskapet i et av dets viktigste internasjonale markeder.",
-    "why_it_matters": "Kartellsøksmål i USA kan medføre omfattende erstatningskrav og påvirke norske industriselskapers globale omdømme.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Langvarige rettsprosesser og potensielle bøter kan tynge selskapets finansielle resultater og skape usikkerhet blant aksjonærene."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Søksmålsrisikoen kan legge et kortsiktig press på Yaras aksjekurs inntil det foreligger mer klarhet rundt erstatningskravene."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Finansavisen",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMi1vZTlydS13R0xaM1ZZM0psN0I5WUk1RExIOEtiNS1mNnNFc1pIbzVEcnA2a0doUnpZN1ZsSl9rSkZWcE5Pa2hsbTVia2IwSHk0YXF2MUE5SXl1QWRWOXR4TVFFVTZtbUpWZlVNSV9iVU11NURENzkwNUVDNXVVbVRtVkJ5VFE2cUVpVHBuajFVRGJjNHRadEQzZ0RxSTVVYmt5ZUJCUQ?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Morgan Stanley advarer om undervurdert risiko i Hormuzstredet",
-    "summary": "Til tross for flate råoljepriser advarer investeringsbanken Morgan Stanley om at markedet undervurderer den geopolitiske faren for forstyrrelser i Hormuzstredet. En eskalering i regionen kan raskt true den globale oljeforsyningen.",
-    "why_it_matters": "Oljeprisen er helt avgjørende for norske petroleumsinntekter, handelsbalansen og statens inntekter via Oljefondet.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Energi og råvarer",
-      "effect": "Eskalerte spenninger i Hormuzstredet kan utløse et brått oljeprishopp og øke transportkostnadene for global sjøfrakt betraktelig."
-     },
-     {
-      "area": "Offentlige finanser",
-      "effect": "Et eventuelt oljeprisbyks vil øke Norges eksportinntekter og gi større tilførsel av petroleumsinntekter til Statens pensjonsfond utland."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Finansavisen",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYk9YYXpxMkNLU0FNWVFqN3ppbDA1cEhVOFhId0tZUWkwQXdxUXdRSURtQlRRUDFXT19rdmVXdUZNdDVmWERmRDJLbkNjV1YzZDRrSU1GVXVESjFFLVRYUGhJZld3RlFyUWNCUERWYy1heDc1WUFkbE1zekotQkNzVTJkMUVxRktwQ2FoS1pLcEg3dnpjMlhpQVZWX2JEQzJrT21weXEwVElnNV83bHh6U2R2R1JVVHYzSVhncVczamE?oc=5",
-      "paywall": true
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "Colombias president utsatt for droneangrep",
-    "summary": "Colombias president Abelardo De La Espriella melder at han var målet for et dødelig droneangrep i byen Pasto, der én person ble drept og en annen skadet. Myndighetene omtaler hendelsen som et terrorangrep.",
-    "why_it_matters": "Angrepet skaper dyp politisk uro og øker sikkerhetsrisikoen i Colombia og den latinamerikanske regionen.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Attentatforsøket kan forverre den skjøre sikkerhetssituasjonen i Colombia og utløse hardere tiltak fra myndighetene mot væpnede grupper."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWkMxNXpKaEdQVy1HVS0tV0VCWTVyUHJ3ODNjTFNiUTliOXpOT1lGSjhVUHNqZ2tBaUFsU2V1TF9Zc2RESTJJMklwenFfbXVyVXc5Z0tMQ0Nla3NGRlZlQUFTQjdibzJKS2tkRkVSbUtodWM5T3k0UGZTMHJNNC1DeC1WN1RfZWwtMzB2Z3lfZUl1WURrMENoQmloMlF2WXdwSGFmLXVRN0NUNnJSdDRmSnc3OVhjRVdhRzdr?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Bunnings og Woolworths rammet i bølge av dataangrep i Australia",
-    "summary": "Minst 15 australske virksomheter, inkludert kjedene Bunnings og Woolworths, har opplevd alvorlige datainnbrudd og systemnedetid. Australske myndigheter advarer nå om en ny æra med målrettede cyberangrep.",
-    "why_it_matters": "Cyberangrepene rammer samfunnskritisk infrastruktur og personvern i stor skala, noe som tvinger næringslivet til å prioritere cybersikkerhet.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Regulering",
-      "effect": "Omfattende datainnbrudd kan føre til strengere statlige pålegg om IT-sikkerhet og betydelige erstatningssøksmål fra berørte kunder."
-     }
-    ],
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Væpnet angrep mot skole i Nigeria: Én lærer drept og 25 elever bortført",
-    "summary": "Væpnede gjerningspersoner stormet en skole i Nigeria, drepte en lærer og bortførte 25 elever. Angrepet føyer seg inn i en urovekkende rekke massebortføringer av skolebarn i landet.",
-    "why_it_matters": "Hendelsen forsterker den humanitære krisen og den dype utryggheten knyttet til sivilbefolkningens sikkerhet i regionen.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Gjentatte angrep mot utdanningsinstitusjoner svekker tilliten til statens evne til å opprettholde grunnleggende lov og orden."
-     }
-    ],
-    "sources": [
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
       "paywall": false
      }
     ]
