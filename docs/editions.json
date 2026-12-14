@@ -1,5 +1,355 @@
 [
  {
+  "id": "2026-12-14-20",
+  "hour": 20,
+  "date": "2026-12-14",
+  "generated": "14.12.2026 09:34",
+  "market_checked": "14.12.2026 09:34",
+  "markets": [
+   {
+    "name": "Brent-olje",
+    "symbol": "BZ=F",
+    "unit": "USD/fat",
+    "value": 83.6,
+    "change_pct": 0.45662100456620447,
+    "timestamp": "14.12 kl. 09:26",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "Oslo Børs (OSEBX)",
+    "symbol": "^OSEBX",
+    "unit": "indekspoeng",
+    "value": 2090.55,
+    "change_pct": 0.9747050044195182,
+    "timestamp": "09:35 CET",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "S&P 500",
+    "symbol": "^GSPC",
+    "unit": "indekspoeng",
+    "value": 7066.17,
+    "change_pct": 0.0,
+    "timestamp": "11.12 kl. 22:39",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "symbol": "^IXIC",
+    "unit": "indekspoeng",
+    "value": 23587.96,
+    "change_pct": 0.0,
+    "timestamp": "11.12 kl. 23:15",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Dow Jones",
+    "symbol": "^DJI",
+    "unit": "indekspoeng",
+    "value": 48993.88,
+    "change_pct": 0.0,
+    "timestamp": "11.12 kl. 22:40",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "STOXX Europe 600",
+    "symbol": "^STOXX",
+    "unit": "indekspoeng",
+    "value": 644.46,
+    "change_pct": 0.1227336989451322,
+    "timestamp": "14.12 kl. 09:21",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "Nikkei 225",
+    "symbol": "^N225",
+    "unit": "indekspoeng",
+    "value": 58683.56,
+    "change_pct": 1.9438158271201544,
+    "timestamp": "14.12 kl. 07:45",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Hang Seng",
+    "symbol": "^HSI",
+    "unit": "indekspoeng",
+    "value": 22332.37,
+    "change_pct": 0.4722097626309152,
+    "timestamp": "14.12 kl. 09:08",
+    "previous_missing": false,
+    "status": "Siste handel"
+   }
+  ],
+  "overview": "Norsk økonomi preges av SSBs ferske prognoser som skyver forventede rentekutt ut i tid, samtidig som Oslo Børs og oljeprisen opplever et lite pusterom etter forrige ukes fall. Internasjonalt rettes oppmerksomheten mot sentralbankenes renteutsikter og et anspent G20-toppmøte under ledelse av Donald Trump i Florida.",
+  "stories": [
+   {
+    "title": "SSB venter svak vekst og utsetter rentekutt",
+    "summary": "Statistisk sentralbyrå anslår at rentetoppen i Norge er nådd, men venter ikke det første rentekuttet før høsten 2027. Utsiktene for norsk økonomi beskrives som svake fremover til tross for at prisveksten er på vei nedover. SSB understreker at styringsrenten må holdes oppe for å sikre varig lav inflasjon.",
+    "why_it_matters": "En utsatt rentekuttbane betyr at norske låntakere og næringslivet må belage seg på stramme finansielle vilkår i lang tid fremover.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Renter",
+      "effect": "Styringsrenten ventes å bli liggende på dagens nivå i lang tid, noe som hindrer en snarlig lettelse i lånekostnadene for norske boliglånskunder."
+     },
+     {
+      "area": "Bolig",
+      "effect": "Vedvarende høye renter kan dempe boligetterspørselen og legge en demper på prisveksten i det norske eiendomsmarkedet fremover."
+     },
+     {
+      "area": "Forbrukere",
+      "effect": "Høye renteutgifter vil fortsette å tære på husholdningenes disponible inntekter og dermed begrense det samlede private konsumet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "NRK",
+      "url": "https://www.nrk.no/nyheter/ssb_-ingen-rentekutt-for-neste-host-1.18096637",
+      "paywall": false
+     },
+     {
+      "name": "E24",
+      "url": "https://e24.no/norsk-oekonomi/i/1vBLBX/venter-rentekutt-i-2027?utm_medium=rss",
+      "paywall": true
+     },
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVTk4SWt5bHdnQmc4R01Bay1DMUxYUU1TR3R1d2U2aXB3WEl1MXJ2eEVsbjdjR1BoQm16U1EwVmdrSTE0NkJBR3lELUExbUYySm9jNDZsQ2dLVHFyYlhwZVVldlhnc25GZUljRnN1YTlnZjlzbS1TMmhJXzItblltS2ZR?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Oljeprisen henter seg inn etter frykt for nye Houthi-angrep",
+    "summary": "Råoljeprisene stiger fra sine laveste nivåer på fire måneder som følge av frykt for nye angrep fra Houthi-bevegelsen mot internasjonal skipsfart. Den geopolitiske uroen i Rødehavet overskygger midlertidig bekymringene for svekket global etterspørsel. Markedet følger situasjonen i Midtøsten tett med tanke på potensielle forsyningsforstyrrelser.",
+    "why_it_matters": "Oppgang i oljeprisen gir økte eksportinntekter for Norge og styrker inntjeningen i olje- og gassnæringen.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Frykt for avbrudd i forsyningskjedene i Rødehavet kan presse oljeprisen oppover og øke risikopremien på sjøtransport."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "En oppgang i oljeprisen øker statens petroleumsinntekter og gir større overføringer til Statens pensjonsfond utland."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Høyere drivstoff- og transportkostnader kan ramme globale logistikkselskaper og øke innsatsfaktorkostnadene for internasjonal varehandel."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Oppgang på Oslo Børs etter oljesmell",
+    "summary": "Oslo Børs åpner uken med oppgang og tar igjen deler av det tapte etter et markant fall forrige uke. Opphentingen drives av stabilitet i oljeprisen og fornyet optimisme blant investorene i energi- og industrisektoren. Markedsaktørene retter nå blikket mot kommende makrotall og internasjonale rentesignaler.",
+    "why_it_matters": "Hovedindeksen i Oslo er tungt vektet mot energi, og børsutviklingen speiler direkte endringer i den globale råvareetterspørselen.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Oppgangen i oljeprisen løfter energitunge selskaper på børsen og bidrar til å stabilisere risikoviljen blant investorene."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Børsnoterte industriselskaper opplever en midlertidig lettelse i markedsverdiene etter en turbulent uke preget av usikkerhet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/boers-og-finans/i/0v4jeB/oppgang-paa-oslo-boers?utm_medium=rss",
+      "paywall": true
+     },
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUUR2UEZMZ3ZrOWZYR3lFc2dEbmV5WGlFXy1WLXMzZmw1aWplbWFIVVVZYWVEVnBVdFBSR3l6SDNVN0RjNEcxZkFPQjBzMnN5akl0V1kwUUt1NlBwUjh1MGdEd2NfNC1GUjh3OEtINkNGbVY0bE9EWHpTeUF2VEYwcDRGS0l1NzYxeGM2S0FZSHY5QQ?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Sterk dollar støttes av amerikanske renteforventninger",
+    "summary": "Den amerikanske dollaren holder seg sterk i valutamarkedene basert på forventninger om vedvarende høy styringsrente fra Federal Reserve. Samtidig forbereder både Den europeiske sentralbanken (ECB) og Bank of England seg på rentebeslutninger, men markedet venter en mer forsiktig linje enn i USA. Den ulike pengepolitiske innretningen skaper spenninger i globale valutakurser.",
+    "why_it_matters": "En sterk dollar og sprikende renteforventninger påvirker internasjonale kapitalstrømmer og importprisene for land med svakere valuta.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Kronekurs",
+      "effect": "En sterk amerikansk dollar kan legge ytterligere press på den norske kronen og gjøre importerte varer dyrere for norske forbrukere."
+     },
+     {
+      "area": "Renter",
+      "effect": "Utsikter til vedvarende høye renter i USA begrenser handlingsrommet for europeiske sentralbanker til å kutte sine styringsrenter."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdllETWdUVzJCS0ZnTTQ1RUczNEQtQ0cwb2ZxUXNRbzJUdUVBZDFCNHNNRTcySW1CcG1ocjBYbmZCOE4yRk85MEVUNHVITFNQU2lENUFrRWZfeS1GMGhQcHR4LWxDUGJhNXZVUVAwTlhTNkJvaWxtSGNQb1FhRG9aU0tLQkI3bWxTcEdadktib0RkOUFNLW9lemJ1ZG00dVJOVlR2bEl4eUFpbUJLMk16cEEzbw?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdzNNdWI5ZlVZYTFHLVFkeXF2TUJETkxtWjkwdUdaTEZRX3ozbGZYUHk5aHQ0UlVWdFNEUDNIdnFxQ0VnNGJMaE52eGFRbEU0T2xiSE41d3lkRTJSQlZuZTJuV0h0bjBaN2dtekZuZ21xNVRtSF9CYXU3amF6V2xlTUo3ZzJZX1liVXFtYlpjSFVtMGNGZGplMEVnOWxEajQyYm1VWTF6V213d0RsTnc?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Trump samler verdensledere til G20-toppmøte i Florida",
+    "summary": "USAs president Donald Trump tar imot verdens ledere i Sør-Florida i forkant av et G20-toppmøte preget av store geopolitiske skillelinjer. Diskusjonene ventes å dreie seg om handelsbarrierer, krigen i Ukraina og fremtiden for internasjonale allianser. Flere statsledere har allerede innledet bilaterale møter på sidelinjen for å posisjonere seg.",
+    "why_it_matters": "Toppmøtets utfall kan få store konsekvenser for det globale handelssystemet, tollregimer og den internasjonale økonomiske stabiliteten.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Handel",
+      "effect": "Økt proteksjonisme eller nye tolltrusler fra USA kan ramme eksportorienterte nasjoner og svekke den globale økonomiske veksten."
+     },
+     {
+      "area": "Geopolitikk",
+      "effect": "Uenigheter om sikkerhetspolitikk og krigen i Ukraina kan forsterke den geopolitiske polariseringen mellom vestlige land og stormakter."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Rio Tinto venter økt produksjon av kobber og jernmalm",
+    "summary": "Gruvegiganten Rio Tinto opplyser at selskapet planlegger å øke produksjonen av både jernmalm og kobber i løpet av neste år. Satsingen reflekterer selskapets forventninger om solid etterspørsel fra grønn infrastruktur og tradisjonell industri. Markedet ser på produksjonsøkningen som en viktig indikator på aktivitetsnivået i den globale industrisektoren.",
+    "why_it_matters": "Kobber og jernmalm er kritiske råvarer for den globale energiomstillingen, og endringer i tilbudet påvirker innsatspriser over hele verden.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Høyere tilbud av kobber kan bidra til å dempe prispresset på nødvendige komponenter til elektrifisering og fornybar energi."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Gruveselskapenes investeringer kan skape økt oppdragsmengde for leverandørindustrien og understøtte global industriell aktivitet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLXpaWFVpU3I3a2toN1otNDZQWlpSdzdaalpYUUprRjVwOTFuYjRIWE9WRVJKLU5HWC1OSXlxV2l2cVpfcDgxM1RGM1FzSXRhb3dubUpKZS1WeDI5U2FMVldhRXA0V0NPWWtDNFA4bDJ4UXZmSEdNUHdNT2hadzU1MXV3ZGRmb2ZQTnphTUxlRGp1VDkzbGlkVnFzcy0?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Aksjemarkeder balanserer mellom AI-frykt og håp om julerally",
+    "summary": "Globale børser beveger seg i et snevert handelsintervall i starten av uken. Asiatiske markeder holdes tilbake av frykt for overvurderte teknologiselskaper innen kunstig intelligens, mens vestlige investorer klamrer seg til håpet om et tradisjonelt julerally. Samtidig skaper nylige driftsavbrudd i store teknologiselskaper ekstra usikkerhet i markedet.",
+    "why_it_matters": "Utviklingen i internasjonale teknologiselskaper påvirker avkastningen i globale fond og setter premissene for Oljefondets aksjeportefølje.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Svingninger i teknologisektoren kan gi økt kortsiktig volatilitet på de globale børsene og begrense oppgangen mot årsslutt."
+     },
+     {
+      "area": "Konkurranse",
+      "effect": "Økt skepsis til kortsiktig avkastning på AI-investeringer kan tvinge teknologiselskaper til å prioritere lønnsomhet fremfor massiv kapitalbruk."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdC1QdE51aXFCeE5zcnE4TktkcFFvUW9qa1Vub2ZQRVJDc0RHMmtFblByLTZ4R3F5TG84Rm15bDEwRDRGM29OR1hBNTh4Yjl4WFVVUDcxSDFzZnQwcncwcGUtSVh6a2cwY1piVXduN3VzVS1sSGlLYnowVVYzTnhzdjZaUlo?oc=5",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "Dødelig jordskjelv rammer Gansu-provinsen i Kina",
+    "summary": "Et jordskjelv med styrke 5,8 har rammet Gansu-provinsen nordvest i Kina, der bygninger rystet kraftig og flere personer har mistet livet. Redningsarbeidet vanskeliggjøres dramatisk av snøfall, blokkerte veier og temperaturer langt under frystepunktet. Lokale myndigheter kjemper mot klokken for å finne overlevende i ruinene.",
+    "why_it_matters": "Naturkatastrofen rammer en sårbar region hardt og setter det kinesiske kriseapparatet og infrastrukturen under et intenst press.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Samfunn",
+      "effect": "Ekstrem kulde og ødelagt infrastruktur vanskeliggjør redningsarbeidet for de innesperrede og øker faren for ytterligere tap av menneskeliv."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     },
+     {
+      "name": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYW5iOW9LMnIwYVIyemhfUW5ndkFkR1BWcFluT0RkRUVqNDY1WDh6M3p6NEZ5RWNSY3doT05ZTEVkb1JadHF6SDJLU21CamJkek1zdlA0ZzdBVlludUwtUWoxYndlQVB4LWJVWS1XNlVkVF9Way1XNVBodVFPWWJtMXZTOVpWOURUbkFDUDVTdkpZWmFSdWVDNnVYakdRN0tvTXhuNWxZblRHTTBNSlp0NEYyMmQxVHJz?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "BP forlater britisk sokkel i Nordsjøen etter 60 år",
+    "summary": "Energiselskapet BP har inngått en avtale verdt 3,6 milliarder dollar om å selge seg helt ut av britisk sektor i Nordsjøen etter seks tiår med drift. Transaksjonen markerer en historisk milepæl for den britiske petroleumssektoren. Salget har umiddelbart utløst en ny politisk debatt om Storbritannias langsiktige energistrategi og oljeindustriens fremtid.",
+    "why_it_matters": "Beslutningen illustrerer hvordan store internasjonale aktører omprioriterer sine kapitalressurser bort fra eldre og mer modne offshore-bassenger.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "BPs sorti kan svekke fremtidige investeringer på britisk sokkel og tvinge britiske myndigheter til å revurdere skattevilkårene for sektoren."
+     }
+    ],
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Teknisk driftsavbrudd rammet Metas plattformer globalt",
+    "summary": "Titusenvis av brukere over hele verden opplevde mandag omfattende problemer med å logge seg inn på Facebook, Instagram og WhatsApp. Feilene ble registrert i et stort antall land før Meta gradvis fikk stabilisert de underliggende systemene. Årsaken til problemene er foreløpig ikke fullt ut redegjort for av selskapet.",
+    "why_it_matters": "Hendelsen synliggjør hvor sårbare moderne kommunikasjonslinjer og forretningsprosesser er ved svikt i sentrale digitale plattformer.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Tekniske avbrudd i sentrale kommunikasjonskanaler kan forstyrre forretningsdrift og digital markedsføring for millioner av virksomheter globalt."
+     }
+    ],
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-14-08",
   "hour": 8,
   "date": "2026-12-14",
@@ -1420,289 +1770,6 @@
      {
       "name": "CNN",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcVREZFp3Q1NBZUV1Q1cwcjl0S3VqYzVNcHZvNjB4LXFWX0hPR1kyX01UdERmaXpEMDlHWUlJTjFpQnpLdVpTX1V1bXljd2RoSDNZYVVMWl9LMlZXVjBoeUEyWVZKeUdNd2txWE95ZTIzRDR6X3JScnR6RkdCanY4c3lRYlJ4R3NNc0E?oc=5",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-12-12-08",
-  "hour": 8,
-  "date": "2026-12-12",
-  "generated": "12.12.2026 01:24",
-  "overview": "Globale markeder preges av tiltakende politisk spenning rundt sentralbankenes uavhengighet og en omfattende bølge av cyberangrep mot offentlige og private institusjoner. Samtidig fortsetter teknologikappløpet med uforminsket styrke gjennom nye AI-lanseringer og milliardinvesteringer i eksklusive strømmerettigheter.",
-  "stories": [
-   {
-    "title": "Fed-styremedlem Christopher Waller avviser rentekrav fra påtroppende president Trump",
-    "summary": "Guvernør Christopher Waller i Federal Reserve bekreftet at han mottok en e-post med krav om rentekutt fra Donald Trump, men valgte å slette den umiddelbart. Hendelsen belyser det vedvarende politiske presset mot den amerikanske sentralbanken foran kommende rentemøter. Finansmarkedene følger nøye med på om institusjonens formelle uavhengighet forblir intakt.",
-    "why_it_matters": "Federal Reserves pengepolitiske uavhengighet er en hjørnestein for stabiliteten i internasjonale kapitalmarkeder og forventningene til globale renter.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Renter",
-      "effect": "Politiske forsøk på å styre rentebeslutningene kan skape usikkerhet i obligasjonsmarkedet og presse opp risikopremien på amerikanske statspapirer."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Tillit til at Federal Reserve handler ut fra makrotall snarere enn politisk press bidrar til å stabilisere verdsettelsen av globale vekstaksjer."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmdvc1hKZ3VhODZSbFR5YlRQMGdseDBsMG5XblZxYVRKSGltRk9BMHFodmVGTHIwckoyQ1ViTzJKdERkNTVxUEFZNklaNzZoNnltcnJXY3NmbUZqUXRGcHZmdnlpUjBvZkNaNUg2R2VGQmtVQ3N1OFprTDc0Wi1NNU5nNTVKUXNpSVNfYjJvMlR5VE9hZ2NfZUVhaWxKeUVFQVF6ME5UWW4?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNFlURGxDai1qOHduWFViUmFRWXV4c0owQkdjZGU0cmhwTTRia3liSFhqM1dWWk9JVURiZ01jd1lkRVdacXZGLTVnS2ZfNFZEa3lUdDY2RVIzZjlLNGNuTjJhM2VNSU5ZaUdMODdvbU5OY3RvbWE5QktscFp4LVZIeDJZdGU5clNzNXFscFpjUjV5bzcwMXpKemotY1VTQ1d2cW5r?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "OpenAI lanserer GPT-6.3 Astra i et tiltakende kappløp om markedsandeler",
-    "summary": "OpenAI har avduket sin nyeste modell GPT-6.3 Astra for å opprettholde sitt teknologiske forsprang overfor utfordrere som Anthropic. Lanseringen sammenfaller med en intensiv kommersiell satsing mot slutten av året for å styrke selskapets gjentakende abonnementsinntekter. Modellens forbedringer er primært rettet mot avansert resonnering og komplekse arbeidsoppgaver for bedriftskunder.",
-    "why_it_matters": "Utviklingstempoet innen generativ kunstig intelligens styrer store deler av investeringsviljen på børsene og krever enorme energi- og IT-investeringer.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Økt tilgang på kraftigere modeller kan redusere automatiseringskostnader for kunnskapsbedrifter, men krever samtidig betydelige oppgraderinger av eksisterende IT-infrastruktur."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Intensivert konkurranse mellom AI-utviklere kan legge press på marginene dersom høye regnekostnader ikke motsvares av tilsvarende betalingsvilje hos bedriftskunder."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "Finansavisen",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQblZhaWIyREgzc0xIYWlfWVhNeTJaUEJUTTVTR0ZIQ0pBakZsZC1KY0g3eDdfbUdLSVEtb2NUNksybFVQeHpSVGFPSWNJR2o3d2tJWUNUQWVPMXpEaTE3RklQcG9uVDNYdFd0TjRNUDhxamprQlVJMkw0WDJQTjd4bGNWdw?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Netflix sikrer seg rettigheter til fotball-VM i USA for 3,5 milliarder dollar",
-    "summary": "Strømmeselskapet Netflix har inngått en avtale verdt minst 3,5 milliarder dollar for eksklusive visningsrettigheter til fotball-VM for det amerikanske publikummet. Avtalen markerer en historisk forskyvning der direktesendt idrett flyttes vekk fra tradisjonelt lineær-TV og over på globale abonnementsplattformer. Nyheten ble positivt mottatt av investorene og løftet aksjekursen på Wall Street.",
-    "why_it_matters": "Globale strømmeaktørers inntog i direktesport truer den tradisjonelle forretningsmodellen til etablerte kringkastere i både USA og Europa.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Forbrukere",
-      "effect": "Seere må trolig forberede seg på ytterligere fragmentering av idrettstilbudet og økende faste abonnementskostnader for å følge store sportsbegivenheter."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Høye rettighetskostnader øker kapitalbehovet for strømmeselskaper, men kan styrke abonnementsvekst og annonseinntekter på lengre sikt."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS1NaQlYwbWhLWmdtaEhCbDR3NURPZ0N0WjJ0Xzk5aGNtOXRtX256SXdRcXpPaThzMmtiNEVQTURqSzY5M01OQUJDTEF4QzRqQUo2Y2JBQlNKY3NwbGtKVHV2RHJQQ3VwcjVoR3Rjanprb3dlMlZmdWRmakZTbzF3bkw1NUY?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRldIY2xoQWd6YjNXYzNnUmNzdFY2cHIwNm9Sb0JqQTF2eGpzNXdZcUZ0cmRKeURQZWFvbjNPcDRaNjNORWRkOXFfMERHRlB3ZWdaLUdjZHBqc3AteHVTbjFfemJiQzBIMG05WWo3M1pOWGVNbTNYUmNmc2N1aGx1Z3lJV25PWGoyRURDUg?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "Finansavisen",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYzhmMU50bGFWRkM1Z0xKZi1Wa1hsbURGUmVoX2szOUhHa1c3U2pMdGpCNTBmR0pZNUJtcWhkMm0tc3pzb0ZteWFJUjlsWHRaMXAyWS1SXzFZVjV1OEhLZXh3ampTVWY5RFVSaUpGNjhJVHpGVmhFb2RBaHY3bkZkOEs0X2hIMDFTMEJ2OXhfb3lhbkZZMHJHNTRvdw?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Bølge av cyberangrep rammer delstater og storselskaper – sikkerhetsaksjer stiger",
-    "summary": "Delstaten Maryland har erklært unntakstilstand etter cyberangrep mot offentlige trygdesystemer, mens revisjonsgiganten Deloitte og pensjonsleverandører melder om rammet lønns- og kundedata. Samtidig har frykt for AI-drevne angrep ført til kraftig børsoppgang for cybersikkerhetsaksjer. Hendelsene belyser sårbarheten i samfunnskritisk IT-infrastruktur og komplekse verdikjeder.",
-    "why_it_matters": "Digitale trusler påfører næringsliv og myndigheter store ekstrakostnader og truer kontinuiteten i samfunnskritiske finans- og forvaltningstjenester.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Økende frykt for sofistikerte cybertrusler kan føre til kapitalrotasjon inn i IT-sikkerhetsselskaper med sterk teknologisk markedsposisjon."
-     },
-     {
-      "area": "Offentlige finanser",
-      "effect": "Myndigheter tvinges til å omdirigere budsjettmidler mot digital beredskap og gjenoppretting av sårbare forvaltningssystemer."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Selskaper med svake sikkerhetsrutiner risikerer store erstatningssøksmål og tap av kunders tillit ved lekkasje av sensitive data."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZDhUZmFVUXdqN0FSYmtCNmV5NFo3RTRxTDVTRW9vSVhQRUt3azlNSEFKc1hydGFFS1ZNVHpqZEthY3dkUUpzQW9acjZRRzBqVnFCRHpPamRTWkVjaXZraXUyME1hMm9zbDNSVE1obzZIRUVEQ00xTHp1Z25iSVNxaElVd18?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTW5tN3l3alVzNmZReDlXc0MzMGQwVVRLMVVkRzdrNkkwSGVWbnBybXdhU1FDLU1PX2RQeEhueTVTRXljSURVUzdXWFhtUWthLTZEQVFBcGdRVER5NnRleHNseGpfT0FPcmFaam9XSHRYSW16RkVyRTF5dENVQ3hhdFkwVWJQWkR4SmVoTEYxSEcwYWVaa19RZHVPcjRMOURjcEd2OVZJNWFQUllfbkNRU3dsNlpxUQ?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE82YlFQcXliNVZXMHZlSTZDZG4zdERfcWtjZ2JSbnE5WU9wU2taaENYTjdlVG9ES2tTdV95QnJxbGhnVnhXVHAtNjRBcmRvdVNFLWE0UFJpeVUxcElhQmhfT0JOUnAwTFRCZFFxLUw1eGhwZDJ6emQzVnlJOUFzSkNzb0xBLXRKNXRTTFB4UmNqMWtxaFFCcHoyMTBBbDBPY1VMWVB0RUtHVHhBRXo2UGRMZ0NDdGY2NnRaMw?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Sterkt amerikansk velgerkrav om forbud mot aksjehandel for politikere",
-    "summary": "En undersøkelse utført av CNBC viser at 48 prosent av amerikanske velgere mener et forbud mot aksjehandel for folkevalgte bør være topprioritet for den nye Kongressen. Bakteppet er en utbredt bekymring i befolkningen for interessekonflikter og urettmessig bruk av innsideinformasjon blant toppolitikere. Kravet kan tvinge fram nye lovforslag som begrenser politikeres personlige finansielle disposisjoner.",
-    "why_it_matters": "Allmenn tillit til like spilleregler er avgjørende for kapitalmarkedenes funksjon og for å forhindre regulatorisk favorisering av selskaper.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Regulering",
-      "effect": "Strengere begrensninger på politikeres verdipapirhandel kan redusere mistanken om interessekonflikter ved utforming av næringspolitikk og subsidier."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Økt åpenhet og restriksjoner kan gi investorer større tillit til at selskaper vurderes ut fra fundamentale forhold fremfor politiske bindinger."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Østfold-entreprenør konkurs etter kontrakttap og svake utsikter",
-    "summary": "Et entreprenørselskap i Østfold har meldt oppbud etter tap på inngåtte kontrakter og vedvarende svake markedsutsikter, noe som berører ti ansatte. Saken illustrerer de fortsatte utfordringene i den norske bygg- og anleggssektoren som følge av høye finansierings- og materialkostnader. Pressede marginer gjør at mindre aktører har lite buffer når prosjekter går i underskudd.",
-    "why_it_matters": "Bygg- og anleggsbransjen er en sentral konjunkturmåler for norsk fastlandsøkonomi og en av de største sysselsetterne i landet.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Arbeidsmarked",
-      "effect": "Fortsatte konkurser blant mindre entreprenører kan føre til økt ledighet blant fagarbeidere og presse lokale underleverandører i regionen."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Svak ordreinngang og tøffe anbudsprosesser kan tvinge fram ytterligere konsolidering og kostnadskutt blant norske byggmestere og entreprenører."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/naeringsliv/i/6PzLq3/entreprenoer-konkurs-10-ansatte-rammes?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Oljesatsing i Venezuela nærmer seg børsnotering i USA",
-    "summary": "Nye petroleumsprosjekter i Venezuela beveger seg ett skritt nærmere en formell notering på amerikanske børser. Prosessen følges tett av internasjonale energiselskaper som vurderer potensialet for økte investeringer i det ressursrike, men politisk krevende landet. En eventuell økning i landets oljeproduksjon kan gradvis påvirke den globale tilbudssiden.",
-    "why_it_matters": "Endringer i oljeproduksjonen fra store produsentland som Venezuela har direkte innvirkning på de globale råoljeprisene og dermed Norges petroleumsinntekter.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Energi og råvarer",
-      "effect": "Økt tilførsel av råolje fra venezuelanske felt kan på sikt legge et nedadgående press på de globale oljeprisene."
-     },
-     {
-      "area": "Offentlige finanser",
-      "effect": "Eventuelle fall i den globale oljeprisen kan svekke statens inntekter fra petroleumsskatt og redusere overføringene til Oljefondet."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Finansavisen",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR1NycWdEQmc5U1BqX250SzNqM0txbE1zVWs0Ti1HODVnLUI0Xy1sbHNRZDd6WlVGRGphdVFBUE5RcFZfOEg1R0t1em9mcmR5RERUbHVlcEdNWndxYTJVR2gyMzlpYnBhSTJkWXhxZW5aZ2x6RGJaaTRaY1VfSHo0NWR4SGJ0cmkyV2Z6M2RXQVpwWllyTlBmVHhOdUs5c3VnNm83WGtLR21Ndw?oc=5",
-      "paywall": true
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "Donald Trump kunngjør julevåpenhvile i Ukraina med støtte fra partene",
-    "summary": "Både Ukrainas president Volodymyr Zelenskyj og Russlands president Vladimir Putin har signalisert støtte til et forslag om midlertidige våpenhviler i forbindelse med julen og nyttåret, etter separate samtaler med Donald Trump. Samtalene omfatter også utveksling av krigsfanger, selv om dødelige angrep mot sivile og militære mål fortsatte rett forut for kunngjøringen.",
-    "why_it_matters": "En midlertidig våpenhvile kan representere den første konkrete diplomatiske pausen i den langvarige krigen og påvirke den regionale sikkerhetssituasjonen i Europa.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Dersom en våpenhvile trer i kraft over høytiden, kan det åpne en dør for mer omfattende internasjonale fredsforhandlinger utover våren."
-     }
-    ],
-    "sources": [
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "paywall": false
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "To døde etter skyting ved islamsk senter i Milwaukee",
-    "summary": "To personer er bekreftet døde etter at en bevæpnet mann åpnet ild utenfor Milwaukee Islamic Dawah Center i den amerikanske delstaten Wisconsin. Gjerningspersonen bar verneutstyr påført hakekors, og politiet etterforsker hendelsen som et målrettet og rasistisk motivert angrep mot det lokale muslimske miljøet.",
-    "why_it_matters": "Angrepet forsterker bekymringen for økende høyreekstrem vold og trusler mot religiøse minoriteter og forsamlingshus i USA.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Angrepet forventes å utløse skjerpede sikkerhetstiltak rundt religiøse forsamlingslokaler i amerikanske byer foran kommende høytider."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     },
-     {
-      "name": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFV3b09CV25WLW1BRlhxZVJ0NTBZaHBZZHJFYTZERXBEc1o1NFNuWnJ5X1dXQXdLaElhajRmLU01SkJOaTl1U3J1U21tTVdyMDl3ckt1bWV4amNOdzJzYkRjcFVnbEFHY0YwTXpSdWVHdnh6S3VkZmc0NkYwS2ptYXdiWnltVmYyN2Ribnl2eFNFSGxVTHhlVGRLZHE?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Storbritannias statsminister offentliggjør logg over 54 møter med Manchester City",
-    "summary": "Storbritannias statsminister Andy Burnham har frigitt en liste som dokumenterer at han deltok på 54 møter og arrangementer knyttet til Manchester City mens han var borgermester i Greater Manchester. Frigivelsen skjer etter intensivert offentlig debatt og krav om åpenhet rundt politiske bånd samtidig som fotballklubben etterforskes for påståtte brudd på økonomiske regelverk.",
-    "why_it_matters": "Saken reiser prinsipielle spørsmål om integritet, habilitet og grensene mellom politiske beslutningstakere og mektige næringsinteresser i idretten.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Regulering",
-      "effect": "Innsynskravene kan føre til strammere regler for offentlige personers habilitet og kontakt med mektige kommersielle idrettsorganisasjoner."
-     }
-    ],
-    "sources": [
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
-      "paywall": false
-     },
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
       "paywall": false
      }
     ]
