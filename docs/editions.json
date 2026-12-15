@@ -1,5 +1,388 @@
 [
  {
+  "id": "2026-12-15-08",
+  "hour": 8,
+  "date": "2026-12-15",
+  "generated": "15.12.2026 04:29",
+  "market_checked": "15.12.2026 04:29",
+  "markets": [
+   {
+    "name": "Brent-olje",
+    "symbol": "BZ=F",
+    "unit": "USD/fat",
+    "value": 84.51,
+    "change_pct": 1.0885167464115053,
+    "timestamp": "15.12 kl. 04:20",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "Oslo Børs (OSEBX)",
+    "symbol": "^OSEBX",
+    "unit": "indekspoeng",
+    "value": 2091.3,
+    "change_pct": 0.035875726483469705,
+    "timestamp": "14.12 kl. 00:00",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "S&P 500",
+    "symbol": "^GSPC",
+    "unit": "indekspoeng",
+    "value": 6984.58,
+    "change_pct": -1.1546566244514334,
+    "timestamp": "14.12 kl. 22:53",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "symbol": "^IXIC",
+    "unit": "indekspoeng",
+    "value": 23308.75,
+    "change_pct": -1.1836971064899227,
+    "timestamp": "14.12 kl. 23:15",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Dow Jones",
+    "symbol": "^DJI",
+    "unit": "indekspoeng",
+    "value": 48499.55,
+    "change_pct": -1.0089627520824984,
+    "timestamp": "14.12 kl. 22:53",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "STOXX Europe 600",
+    "symbol": "^STOXX",
+    "unit": "indekspoeng",
+    "value": 642.16,
+    "change_pct": -0.35688793718773315,
+    "timestamp": "14.12 kl. 18:00",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Nikkei 225",
+    "symbol": "^N225",
+    "unit": "indekspoeng",
+    "value": 58300.68,
+    "change_pct": -0.652448488128532,
+    "timestamp": "15.12 kl. 03:35",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Hang Seng",
+    "symbol": "^HSI",
+    "unit": "indekspoeng",
+    "value": 22051.84,
+    "change_pct": -1.256158661172091,
+    "timestamp": "15.12 kl. 04:16",
+    "previous_missing": false,
+    "status": "Siste handel"
+   }
+  ],
+  "overview": "Globale markeder preges i dag av skuffende kinesiske nøkkeltall og en markant styrket amerikansk dollar som legger press på råvarepriser og øvrige valutaer. Samtidig skaper handelsspenninger ved G20-toppmøtet og massive kapitalinvesteringer i teknologisektoren usikkerhet om den videre økonomiske veksttakten.",
+  "stories": [
+   {
+    "title": "Kinesiske nøkkeltall skuffer og demper globale vekstutsikter",
+    "summary": "Kinesisk industriproduksjon og detaljhandel viste overraskende svak utvikling i november, samtidig som det langvarige fallet i eiendomsinvesteringene fortsatte å tynge økonomien. Til tross for myndighetenes tidligere stimulansetiltak sliter verdens nest største økonomi med å gjenvinne momentet. Dette forsterker bekymringen for den globale etterspørselen etter industriråvarer og energi.",
+    "why_it_matters": "Svakere kinesisk vekst kan redusere global råvareetterspørsel og dermed ramme eksportinntektene til råvarebaserte økonomier som Norge.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Avtagende etterspørsel fra kinesisk industri kan legge vedvarende nedadgående press på prisen på industrimetaller og råolje i verdensmarkedet."
+     },
+     {
+      "area": "Handel",
+      "effect": "Norske eksportbedrifter innen maritim sektor og bearbeidede råvarer kan oppleve tregere ordreinngang dersom kinesiske industribedrifter kutter sine internasjonale innkjøp."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Skuffende makrotall fra Kina kan svekke risikoviljen globalt og tynge sykliske aksjer notert på både Oslo Børs og europeiske børser."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC International",
+      "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+      "paywall": false
+     },
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOEtXcjVRMWhIUFhkYlMwbmhCUGJUeHAwdjB6dTJNLVE5cHRjd0FRSXBkc1BoSHJzSEM4dVVVRDhoX20yWWdlemU4RnY1T1g2U3pZa2N3N2dlQ0p6Qnd1U2xSb1lGV3AwOXZvQ1FUbWJsLW00R1RaT05WTTFNNDhnaFhkdW5STUZMekpEVlZMbGNLbHc1WHBRc0FxckNXN0RBWEExZ0t6c3hQbFZDRlVrSzRaVEZ2Zw?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Amerikansk dollar klatrer til årstopp i forkant av rentebeslutninger",
+    "summary": "Den amerikanske dollaren har nådd sitt sterkeste nivå på ett år idet finansmarkedene posisjonerer seg før kommende rentebeslutninger fra sentrale sentralbanker. Valutastyrkingen drives av forventninger om at rentene i USA kan holdes høyere lenger enn i Europa og andre regioner. Samtidig bidrar kapitalflyt inn mot amerikansk teknologi til å understøtte dollarens dominerende posisjon.",
+    "why_it_matters": "En sterkere dollar fordyrer internasjonal handel målt i lokal valuta og kan skape importert prispress i Norge via svakere kronekurs.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Kronekurs",
+      "effect": "En bred dollarstyrking kan presse den norske kronen ytterligere og gjøre det dyrere for norske importører å kjøpe varer fra utlandet."
+     },
+     {
+      "area": "Renter",
+      "effect": "Fortsatt valutapress og importert prisvekst kan begrense Norges Banks handlingsrom til å gjennomføre fremtidige rentekutt like raskt som ventet."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Norske eksportører som fakturerer i dollar kan få bedret sin konkurransekraft og oppnå høyere inntekter omregnet til norske kroner."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEVqRnFqNDk3VHdQdGV4a2xwbTRLUmR2YzZxdzBTV2JyMkV5ZVpady1BdjRoZTVlZ3JDMjlWd2F1bkZ0RGRHblZKRHFod1MyY01zMnIwWVh5MWc0U0Z6alJWUGpxeHc4QjRuXzYxNUVSOTRMN0NPS2ZDai1Wdkl6LXZOM3NKWWI3cFRuRGNzOW5aZTEwblVUbkVzMUs5UmNneEVqOWFhQXV4SDdG?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHRLMENqYUM0VmE0bnI5c3ZZZ2RRaW1LOEtPODBNdHlPT2JrOENUZnk0SHVCZ2VGMHhzMElHeVNfNTlrMFhGUVdXZnVXQnFKeXZFd0Vrd1hsMU85VWdvWm5ST3AxMGZURjZuN2duSm5LamxlcGtFa3NURjBIMHVpODR4VFc1bi1mZHZiNHNnbTIzVDA0M3ZEUmx0NmdOZ001YUJhX3lzTkxRUlBxNW9rM3FfNA?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Oljeprisen faller på frykt for overtilbud tross saudiarabiske kutt",
+    "summary": "Råoljeprisene falt mandag etter at markedets frykt for et vedvarende globalt tilbudsoverskudd overskygget nye produksjonsbegrensninger fra Saudi-Arabia. Svakere etterspørselsvekst i Kina og økende produksjon fra land utenfor Opec-alliansen legger press på markedsbalansen. Sikkerhetshendelser i Midtøsten ga kun kortvarige utslag i oljemarkedet.",
+    "why_it_matters": "Lavere oljepriser påvirker direkte inntektene til den norske staten og lønnsomheten i petroleumsrelatert leverandørindustri.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Utsikter til et oljeoverskudd i markedet kan presse nordsjøoljen nedover og redusere oljeselskapenes kontantstrømmer i de kommende kvartalene."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "Lavere oljepriser kan redusere statens direkte petroleumsinntekter og dermed begrense kapitaltilførselen til Statens pensjonsfond utland."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Svakere oljepris kan føre til kursfall for toneangivende energiselskaper og leverandørbedrifter på Oslo Børs."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Oracles resultater viser sterk skyvekst og massive kapitalutgifter",
+    "summary": "Teknologiselskapet Oracle slo markedets forventninger i andre kvartal med 38 prosent inntektsvekst i skydiversjonen, drevet av etterspørsel etter kunstig intelligens. Samtidig rapporterte selskapet at det brukte over 24 milliarder dollar på tre måneder til bygging av datasentre og infrastruktur. Den høye pengebruken understreker hvor kapitalkrevende utbyggingen av neste generasjons AI-tjenester har blitt.",
+    "why_it_matters": "Teknologisektorens enorme investeringsbølge påvirker globale kredittmarkeder og utgjør en betydelig andel av verdiskapingen i Oljefondets aksjeportefølje.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Selskaper med høy gjeldsgrad og voksende investeringsutgifter kan oppleve økt kursvolatilitet dersom avkastningen på AI-investeringene lar vente på seg."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Vedvarende massiv etterspørsel etter nye datasentre kan stimulere underleverandører innen kraftinfrastruktur, halvledere og avansert kjøleteknologi globalt."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/boers-og-finans/i/7P5Kmw/oracle-dro-inn-22-09-milliarder-dollar-i-andre-kvartal-slo-forventningene?utm_medium=rss",
+      "paywall": true
+     },
+     {
+      "name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUhrQXdkSmNEV0doQWxYc3V5V0x5bHRxYmF6YnJPRThWM3BCaUlIS0Z2aVJJWlJGanM0c05CeW5VSUdOalFEcGNCOENCQ2E2eWs1dTRmSEt5anA5VUM5S1Z1T3Zqb3hyMjQ4Z001M0gwZkVnZEhuNERkbnNRODE0QVVrNXJlSXU5Vkl6T3hSa3JlN1hkWVpmYVF6Yk5zaDI4RmtqY0YtU1NpenBTdzJZ?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORjZxWkhkblhyZzI5YjZQUjZzSTRNR3lMM2NOOU1hcENOQ1p6NzVoQlcyTERGNnJlVEZsUll3VzJ3T043UmJuWXRNZ0tRWldvaDhxWUFINVRsR3RQUE1zWU1YNkQ5ckViNElodnhyMUFaU0Z6YTJxc2pWVTB6S3NoVmYxdlE?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Tollstrid tilspisser seg ved G20-toppmøtet",
+    "summary": "Under G20-samlingen i Florida har det oppstått nye spenninger om tollsatser og proteksjonisme, der Kinas president Xi Jinping advarer mot opptrapping av handelshindre. Samtidig vurderer kinesiske myndigheter tiltak rettet mot amerikanske bilprodusenter foran et planlagt toppmøte mellom Xi og Donald Trump. USA har på sin side nylig signert en separat handelsavtale med Vietnam for å diversifisere forsyningslinjene.",
+    "why_it_matters": "Handelskonflikter mellom stormaktene truer den frie verdenshandelen og kan ramme små, åpne økonomier som Norge hardt.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Handel",
+      "effect": "Eskalerende tollbarrierer kan forstyrre etablerte forsyningskjeder og føre til økte produksjonskostnader for multinasjonale industriselskaper."
+     },
+     {
+      "area": "Inflasjon",
+      "effect": "Høyere tollsatser på importerte innsatsvarer og ferdigvarer kan bidra til å holde den underliggende prisveksten oppe i store forbruksmarkeder."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Internasjonale bilprodusenter risikerer reduserte markedsandeler og marginpress dersom de trekkes inn i gjengjeldelsestiltak mellom stormaktene."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNal9YMmxlM0NxUG91Q2JmRXp0WHBZNVlhUi1BWS11VmtWbGJsRmgwTk5lSHVKN2VGODBkeE9VRVdzRkZzTXV5QXBtSHNZT3NNREFucjY4cTlxQm92eUJwQlczLUVRNi1hMWdJNkFjcHNjZE1XYU5NcXhZemtla0pSa2tpQjRiM2xnNDZYTm5PN3Y3ampx?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXMtSU9ONERRbkZnX09fNEctN3k5Q2NLbkpSdGt3TWhBZjN0NEN5MjVFOFItM19wMlN2U0FDUERBZkVXdjFJT1dmQTFBVlcxZm1OaE5RRWNoQ1pJUkFDRXFqZElvMVM4LTdnZXpVYktUcnR3eXBWOVJ3WnVIcDJsTEJkd2o3OEYxOURWWlBkSDBvSnRIa3RGa0JIdlVvNVpvWm9vT2tlQ3ZINXpLZHVsdHJqeWM?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWXJBQXZMWlhFd2J1WXNQWURrM1VldUdSNWhqYVYyVG5vTXNTSWxyQ3I0ZXJ0Q3Q3NjdqNEszZERBT0pRbzNUdzlqdGs5SzNfQ0xONE9SVTFyTjF6TVM3QWYxY0k3aGlhYVZCN3VYTTBSZDZLemVybHBaSmxOYVJmSV9UY3lOYURBY2swLXVWSFR5WmRocVZld21mM19TUQ?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Norge skal gi råd om petroleumsforvaltning til Namibia",
+    "summary": "Namibia har gjort flere betydelige oljefunn utenfor kysten og har inngått et samarbeid der Norge skal bistå med rådgivning om ressursforvaltning og lovverk. Det afrikanske landet har ingen tidligere erfaring med kommersiell oljeproduksjon og søker lærdom fra den norske forvaltningsmodellen. Avtalen kan også åpne dører for tettere kontakt mellom norsk oljeindustri og det nye markedet.",
+    "why_it_matters": "Samarbeidet synliggjør Norges rolle som global rådgiver innen forvaltning av naturressurser og kan gi norske selskaper nye oppdrag.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Norske konsulentselskaper og teknologileverandører innen petroleumssektoren kan få nye forretningsmuligheter i Namibias fremvoksende energimarked."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "Bistand til forvaltningsmodeller kan styrke Norges diplomatiske og bilaterale samarbeid med voksende økonomier uten vesentlig risiko for statens finanser."
+     }
+    ],
+    "sources": [
+     {
+      "name": "VG",
+      "url": "https://www.vg.no/nyheter/i/g37XGk/norge-skal-gi-raad-om-olje-til-namibia?utm_medium=rss",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Bilprodusenter kutter produksjonen for å håndtere overskuddslagre",
+    "summary": "Bilkonsernet Stellantis stanser midlertidig driften ved ni nordamerikanske fabrikker for å redusere opphopede lagre etter svakere bilsalg enn ventet. Samtidig gjennomfører europeiske produsenter som Volvo uvanlige salgskampanjer for å nå kunder direkte i et krevende marked. Sektoren er tynget av høye finansieringskostnader og endrede forutsetninger for overgangen til elbiler.",
+    "why_it_matters": "Bilindustriens utfordringer reflekterer svekket kjøpekraft hos forbrukerne og rammer et bredt spekter av internasjonale underleverandører.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Midlertidige produksjonsstanser hos store bilprodusenter kan ramme underleverandører av komponenter og råvarer i form av fallende ordreinngang."
+     },
+     {
+      "area": "Forbrukere",
+      "effect": "Høye finansieringskostnader og fallende bruktbilverdier kan få husholdninger til å utsette nybilkjøp og prioritere nedbetaling av eksisterende gjeld."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd3h4U1hFMkRsTnF1OXV2VnVkRGxGV01yU2Z6WkNyN2ItR0NDSXNxVzZTWVVneVhZNy03dTltd0ZkNXdlXzdtb2FvY2oxU09tUEJoMURmUVE4R2FUQTdtNWlxY1JFalFhVlJ1SEVpOFE5OTJTWl9reVAtMnJZLWE5QTZ0WVpnMWF3ZEpCVjBUVWNkS3Y1a3RuOEliZS1iVGpaV3BtcVNQXzJOZw?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "E24",
+      "url": "https://e24.no/boers-og-finans/i/JnEokX/volvos-krisegrep-ringe-alle-som-kjoerer-bensin-og-diesel?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "G20-toppmøtet preget av skarp strid om krigen i Ukraina",
+    "summary": "Under G20-toppmøtet i Miami vakte Russlands president Vladimir Putin kraftige reaksjoner da han via videolenke avviste at landets krigføring i Ukraina er en invasjon. Europeiske ledere, inkludert Tysklands påtroppende ledelse og britiske representanter, avviste påstandene kontant og krevde en umiddelbar slutt på krigshandlingene. Møtet synliggjorde den fastlåste diplomatiske situasjonen mellom Russland og vestlige allierte.",
+    "why_it_matters": "Den dype diplomatiske splittelsen vanskeliggjør internasjonalt samarbeid om fred og globale sikkerhetsutfordringer.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Den vedvarende diplomatiske splittelsen blant verdens ledere kan gjøre det betydelig vanskeligere å oppnå multilaterale avtaler om internasjonal sikkerhet og sanksjoner."
+     }
+    ],
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     },
+     {
+      "name": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNTZBYVJ4YXk5XzlIcWxOMVA0UVZSU2hUOWp6b3MyQlRrdEZIVnkxc2JXZG5kenpRTDkxUjhpM2o2SUFhVkJrYnhBM3RxMTN4cnFFSWZtZ3h1a0xTUTJKN29CLUR6a09XZnNiNmU3dmFXVWdNem5oYTJhRGNZT1R0SmVHcVllV2F2QUZDUnJ6UmdCbllJOFJfdEZLb2MtNlozRF9DQjF1dWFLQzVITkcydkhIdkFHb0k?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Den brasilianske urfolkslederen Raoni Metuktire er død",
+    "summary": "Den internasjonalt kjente urfolkslederen Raoni Metuktire har gått bort i Brasil i en alder av rundt 94 år. Han ble verdenskjent for sin utrettelige kamp mot avskoging av Amazonas og for urfolks rettigheter til sine territorier. Brasil har erklært nasjonal sorg for å hedre hans livslange engasjement for regnskogen og det globale klimaet.",
+    "why_it_matters": "Raonis bortgang markerer avslutningen på et sentralt kapittel i det internasjonale miljøengasjementet og urfolks rettighetskamp.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Miljø og samfunn",
+      "effect": "Bortgangen til en samlende urfolksleder kan skape usikkerhet om organiseringen av videre motstand mot ulovlig hogst og industriutbygging i Amazonas."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+      "paywall": false
+     },
+     {
+      "name": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSzhYbDNSNlphZWJrRDJETzBPNlhsWHBYbm1SRWRna2RzT2paNC1RTmVoNUg0N3k0SVdya01XaXFRdmJrejF0MjVVMmVfSjdSb0x6WlF2N2pIN0liOWthR3F5aUtUVUMycGxRLUdmbGVsTTFGZnN2R2N5ekxSYnpYTVVfZlFGbTFCc0pONmV2T1R2VkI1Wjdob1QySTFIcU9JTnlsREZTWjVLSXlQWmUzYl9zTkpDUQ?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Omfattende dataangrep lammer australske virksomheter",
+    "summary": "Flere store selskaper i Australia, inkludert en ledende dagligvarekjede, er satt ut av spill etter et massivt cyberangrep med store driftsforstyrrelser som følge. Hendelsen har så langt påført næringslivet milliontap og ført til at sensitive opplysninger har kommet på avveie. Angrepet har utløst en intens debatt om robustheten og sikkerheten i landets kritiske IT-infrastruktur.",
+    "why_it_matters": "Angrepet viser hvor sårbare samfunnskritiske forsyningskjeder er overfor avanserte trusler i det digitale rommet.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Digital sikkerhet",
+      "effect": "Omfattende forstyrrelser i dagligvare- og finanssektoren kan tvinge myndigheter og bedrifter til å innføre strengere krav til digital motstandsdyktighet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-14-20",
   "hour": 20,
   "date": "2026-12-14",
@@ -1396,380 +1779,6 @@
      {
       "name": "Euronews",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORURwcmlsM3VVMThpU2oyczhxVnZoeVpzamtSTWw2dW5haC1mMTZ1WFdhVGVsbWtxN1BwTzV1N1dvaVBUOTc1SW05azA4WkpzbVBWLTh6QTZhUTJic2lxbmIzZEt2dnFpRGtKaXV4aDJWdXZJaU5UUXdkX3dhQWU0MEdnckRLbjBlTmh3WWc0ajlMYWxPc25V?oc=5",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-12-12-20",
-  "hour": 20,
-  "date": "2026-12-12",
-  "generated": "12.12.2026 21:34",
-  "market_checked": "12.12.2026 21:34",
-  "markets": [
-   {
-    "name": "Brent-olje",
-    "symbol": "BZ=F",
-    "unit": "USD/fat",
-    "value": 83.04,
-    "change_pct": null,
-    "timestamp": "11.12 kl. 22:59",
-    "previous_missing": true,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Oslo Børs (OSEBX)",
-    "symbol": "^OSEBX",
-    "unit": "indekspoeng",
-    "value": null,
-    "change_pct": null,
-    "timestamp": null,
-    "previous_missing": false,
-    "error": "HTTP Error 404: Not Found"
-   },
-   {
-    "name": "S&P 500",
-    "symbol": "^GSPC",
-    "unit": "indekspoeng",
-    "value": 7066.17,
-    "change_pct": null,
-    "timestamp": "11.12 kl. 22:39",
-    "previous_missing": true,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Nasdaq Composite",
-    "symbol": "^IXIC",
-    "unit": "indekspoeng",
-    "value": 23587.96,
-    "change_pct": null,
-    "timestamp": "11.12 kl. 23:15",
-    "previous_missing": true,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Dow Jones",
-    "symbol": "^DJI",
-    "unit": "indekspoeng",
-    "value": 48993.88,
-    "change_pct": null,
-    "timestamp": "11.12 kl. 22:40",
-    "previous_missing": true,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "STOXX Europe 600",
-    "symbol": "^STOXX",
-    "unit": "indekspoeng",
-    "value": 643.67,
-    "change_pct": null,
-    "timestamp": "11.12 kl. 18:00",
-    "previous_missing": true,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Nikkei 225",
-    "symbol": "^N225",
-    "unit": "indekspoeng",
-    "value": 57564.61,
-    "change_pct": null,
-    "timestamp": "11.12 kl. 07:45",
-    "previous_missing": true,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Hang Seng",
-    "symbol": "^HSI",
-    "unit": "indekspoeng",
-    "value": 22227.41,
-    "change_pct": null,
-    "timestamp": "11.12 kl. 09:08",
-    "previous_missing": true,
-    "status": "Stengt – siste handel"
-   }
-  ],
-  "overview": "Utsikter til langvarig høye renter preger den norske økonomiske horisonten, mens europeiske statsfinanser utfordres av regjeringskrisen i Belgia og italiensk motstand mot EUs kvotesystem. Samtidig balanserer USA og Kina mellom forhandlinger på G20-nivå og tiltakende teknologiske restriksjoner i bilindustrien.",
-  "stories": [
-   {
-    "title": "Nye prognoser varsler et helt år uten rentekutt i Norge",
-    "summary": "Ferske økonomiske anslag indikerer at Norges Bank kan bli tvunget til å holde styringsrenten uendret gjennom hele det kommende året. Vedvarende prispress og en sårbar kronekurs begrenser sentralbankens handlingsrom for raske lettelser.",
-    "why_it_matters": "En forlenget periode med høy styringsrente vil holde lånekostnadene oppe for norske husholdninger og dempe investeringsviljen i næringslivet.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Renter",
-      "effect": "Husholdninger med flytende boliglån må trolig belage seg på uendrede månedlige rentekostnader i overskuelig fremtid, noe som begrenser disponibel inntekt til annet forbruk."
-     },
-     {
-      "area": "Bolig",
-      "effect": "Vedvarende høye lånerenter kan dempe prisveksten i boligmarkedet ettersom lånekundene får strammere rammer under bankenes kredittvurderinger."
-     },
-     {
-      "area": "Kronekurs",
-      "effect": "Dersom Norges Bank holder renten oppe lenger enn handelspartnerne, kan rentedifferansen gi støtte til den norske kronen mot euro og dollar."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Aftenposten",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTlJIcVNTS0l2UVJ6a2lFdUJXNlJrVTd5UGZBZnhFUTJ5VGhYc2JOMVMtdHFJOVl6UThqVk5hNTR3NnNEX1JhanJ3UUQ1c0VHcFd0bzRsNHREYzFXZ1JnYnpfcjhieDFncVdfel83VC1ZeFBnd2dIYjhsa01reWVhT2hESXFHNFZnRGN0WEtTMHNVZnBSTGphU3U1YVQwU0haX2dYSVFFWDZ6X2pJREtFcENwM1A1RFhsQVRJajBTeW15VXd6VzdUQUtXb3VTRG1ISlZ4S3VFTS1qUDZpc3dtQ3pGR2VTNnJIcnd4VjNKRHl0akZLVUtKbW5PQWtfQQ?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Regjeringskollaps i Belgia etter dyp budsjettkrise",
-    "summary": "Belgias statsminister Bart De Wever har levert sin avskjedssøknad etter at fempartikoalisjonen ikke klarte å bli enige om nødvendige innstrammingstiltak i statsbudsjettet. Landet står overfor strenge krav fra EU om å redusere sitt store budsjettunderskudd.",
-    "why_it_matters": "Politisk lammelse i Belgia skaper ny uro rundt europeisk budsjettdisiplin og statsgjeld i en tid med økende lånekostnader i eurosonen.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Offentlige finanser",
-      "effect": "Manglende evne til å kutte offentlige underskudd kan føre til sanksjoner fra EU-kommisjonen og økte risikopremier på belgiske statsobligasjoner."
-     },
-     {
-      "area": "Renter",
-      "effect": "Økt politisk usikkerhet i kjernen av eurosonen kan presse de europeiske statsrentene oppover og komplisere rentefastsettelsen for Den europeiske sentralbanken."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnZfakh1RTdjUXhOLVpobUhmQ1ZaaEpIaUJuYXJNSFl3Nnp6TUxFUVYtWF9iQnZLWlJVVDA5R0FDalZ1cHREV1dHemR5ZnMtR3VraVVVTjNzNW1PaXFmamR0SU5UdEFZN2JEZHdzT3VHbF9lTHdESlpnMnNLa3hFU1NEMUI?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Kina innkaller amerikanske bilprodusenter over teknologiregler",
-    "summary": "Kinesiske myndigheter har kalt inn representanter for General Motors og andre amerikanske bilprodusenter som svar på USAs varslede restriksjoner mot oppkoblede biler. Konflikten markerer en ny opptrapping av den teknologiske drakampen mellom de to supermaktene.",
-    "why_it_matters": "Verdens to største bilmarkeder innfører gjensidige barrierer som truer globale forsyningskjeder innen bil- og programvareindustrien.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Vestlige bilprodusenter risikerer mottiltak og regulatoriske hindre i Kina, noe som kan redusere deres markedsandeler i et av verdens største bilmarkeder."
-     },
-     {
-      "area": "Handel",
-      "effect": "Bruk av nasjonale sikkerhetslover på forbrukerteknologi kan fragmentere globale forsyningslinjer og gjøre elektroniske komponenter dyrere for produsenter over hele verden."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUUF6UmhzcDliamYzd2FMVU1jZTNqNHFDZnA1NlRDZi0xV1dSMGpWR3RYOGNjSUhJM29iUjY5SmFPVzNrTndrZ2RlN1p2NmFuZVhjTXpHNUJiQnAtellYY0czNmJkUXhWLXc1OTl3VHl4ejNIVHMydXF2ZE1XekxaZVNfX04yc1RqQ1VFVVZaa203SkhMekdLbXEtdC1TSHQ1ZW5J0gGoAUFVX3lxTFBxN3dxZjNLVUw2N3J0el95VTJaSHdSM3pVY1U2RGhiZ2RnX1Q0cUI5NTlVRDVhc2ZFN0dKUG9nUVJGcmxMMlY5Qk16MWRra21tSWFmWDNia1ItbHNkREl1LVlRZlJfbFMyX21mT1Z3RHZGX09VajN4anBQV3hRZUw1QTlsU1JpSjZXNlVJMEd1MTFWUWhTR0pNRHVjVVhZcGZQalpFMFFXSA?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOejd6WF9vSzJnSUtwdEFsM2RrM1FVVGdTSTdHUmFSUUZZS1lMUmVsSVBfOFB0ZVpRVndzdVVnSm9LeFN4TUlnNVh6aVhERGNzOWVMMVNFZWFXdlNSazh1dktfT19ESEZfbF80bVI4UXVEeDlMZTdrS3RnNHpTdVFwX1ozRE9XYklQeWZDMGlnOUNEOFMyWUx3STRaeExjbUlaQ3NkZnhmSUhHWDZZQ2x1NQ?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Trump og Xi møtes til middag etter G20-toppmøtet",
-    "summary": "Donald Trump skal møte Kinas president Xi Jinping til en formell middag i etterkant av G20-toppmøtet, ifølge kilder i administrasjonen. Møtet tolkes som et forsøk på å etablere en direkte dialog og forhindre at varslede tollbarrierer utløser en full handelsblokade.",
-    "why_it_matters": "En eventuell oppmykning i handelsdialogen mellom USA og Kina kan redusere usikkerheten for verdenshandelen og stabilisere råvareetterspørselen.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Tegn til diplomatisk kontakt mellom lederne kan redusere geopolitisk risikoaversjon og gi løft til eksportrettede aksjer i både USA og Asia."
-     },
-     {
-      "area": "Handel",
-      "effect": "Dersom samtalene demper tolltrusler, kan det forhindre nye forstyrrelser i de globale varestrømmene og dempe inflasjonsimpulser fra økte importkostnader."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYlkwb0RjRl9Hd3VuSktDTU5VY0N6OExCRnNiUVRhR1dlcGdkNlN6TDhhZnhrNS00aE00Q3NvTTJTc3p0SnN6ZWcwdkRPeXRfb3JRM0ZIaXI0TXZzYkRHQzViaFlYLXJLZUp1b1hSYzQ5YjRXTldhNGhyU2NzR3hHcUUzVThGRzdERTBkRUxkZUdmTUg1U3JuVU1TLTFvemZVN2xxdThaOV9tU0pJZkN4ODN3bFc?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Trump unngår statsstenging med midlertidig budsjettavtale",
-    "summary": "USAs president har undertegnet en midlertidig bevilgningslov som forlenger finansieringen av føderale etater i tre måneder og avverger en umiddelbar shutdown. Samtidig viser nye målinger at velgertilfredsheten med håndteringen av inflasjonen har falt til nye bunnivåer.",
-    "why_it_matters": "Kortsiktige budsjettforlengelser utsetter vanskelige finanspolitiske oppgjør og opprettholder usikkerheten rundt amerikansk gjeldsvekst.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Offentlige finanser",
-      "effect": "Tre måneders nødløsning forhindrer stans i offentlige tjenester på kort sikt, men skyver bare den underliggende budsjettkonflikten foran seg til våren."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Misnøye med prisveksten signaliserer at vedvarende høye levekostnader fortsetter å tære på husholdningenes kjøpekraft til tross for synkende overordnet inflasjon."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
-      "paywall": false
-     },
-     {
-      "name": "CNBC International",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93UzJreHhXb1ZIdXNFaXlxUV8wMjdlQmVDWktKYjBlSHJEQjMwWlZ0MEJXRkJWWURJZ2EwUk9zWGVFLTUzaHk1UWI2bU1NTU45Rm5ld1ctaVBJcFI3VnRza0RncjdpeGxEVTBTQk41X3FpcktvdzBnYWhhU0hMZ9IBgwFBVV95cUxNMGw1YmZGMk95bmw5WjRqMVFVMURkT2ZtUTdmQnBOS1dIRmVKcUxkaGUzNkxsejNBUXhhOXZWUThUeHp0bW1fMFdTTFAyYVFTZEZhdjVPZUNwZ2pNN09HRWdpRkhheTZkY0dLaXZEdEFkOFFuOXpGTGtxdEtYVi1ab1hRdw?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Meloni stanser utvidelsen av EUs kvotehandelssystem",
-    "summary": "Italias statsminister Giorgia Meloni har satt foten ned for en planlagt utvidelse av EUs system for klimakvoter (ETS). Tiltaket begrunnes med frykt for at økte karbonkostnader vil ramme italiensk industri og husholdninger for hardt i en økonomisk sårbar periode.",
-    "why_it_matters": "Uenigheten truer fremdriften i EUs grønne giv og skaper regulatorisk uforutsigbarhet for europeiske selskaper og energisektoren.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Energi og råvarer",
-      "effect": "Motstand mot strengere kvoteregler kan legge press nedover på europeiske karbonpriser og forsinke investeringer i utslippsfri industriproduksjon."
-     },
-     {
-      "area": "Regulering",
-      "effect": "Splittelsen mellom EU-landene kan føre til langvarige forhandlinger som gjør det vanskelig for kraftkrevende bedrifter å planlegge langsiktige avkarboniseringstiltak."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS3owMHhqazJQZ1FxWkZ2Uzd1RnF5NWQyT013RnVZZGVZTy1EWlF6Ui1fT2VjYjFEMl9Tb2V6N3RDT1Bndm9BWlcyRW5rOW9qNXI3S1E4T0c2QUNMcEZQaDZYaWV4MHdPQVZWdk9kcFVxeVN6a2ZYekhDWU5WenJ4blRZM0M?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Kraftig kursfall i bankaksjer vekker bekymring for kredittveksten",
-    "summary": "Aksjekursene til internasjonale banker har opplevd et markant fall, noe analytikere og markedsaktører omtaler som et faresignal for realøkonomien. Kursnedgangen knyttes blant annet til frykt for økende tap på næringseiendom og tregere refinansiering under høye renter.",
-    "why_it_matters": "Svakheter i banksektoren kan føre til innstramming i kredittilgangen for næringslivet og bremse den globale økonomiske veksten.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Uroen i finanssektoren kan smitte over på brede børser ettersom bankenes helsetilstand ofte fungerer som en ledende indikator for sykliske aksjer."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Strammere utlånspraksis hos bankene kan gjøre det vanskeligere og dyrere for selskaper å refinansiere forfallende gjeld de kommende månedene."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbmloZUx5QWJsbHN0LXBSOFpNRktDTVcwQ093UVVKSTB5WVRSaGtwaFJOR3QwbFl5bV9pMDhVSkJpdjVRZ0wtcnowdlFZWGJ0VEdqTnJFRFZjS1dVY0JOYm1LVWFleWo0OF9Pc215NkEwOHV4VWMya2g4UWtESmltSjRiOEhqSlhWcVV0SW5RMVowSzdMN1NwdkRMSWZYUGFLeGVXbkFCUWRTQldwbHJwS0hraE8xQQ?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Norsk skattedebatt tilspisser seg før varslede endringer",
-    "summary": "Flere norske formuende eiere og gründere gjør store tilpasninger eller flytter utenlands i forkant av ventede skattereformer. Profilerte næringslivsledere peker på mer gunstige skatte- og eierbetingelser i naboland som Sverige som årsak til utflyttingen.",
-    "why_it_matters": "Kapitalflukt og tap av aktive eiere kan svekke tilgangen på privat risikokapital og gründervirksomhet i det norske markedet.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Offentlige finanser",
-      "effect": "Dersom store skattytere etablerer seg i andre land, kan det redusere fremtidige skatteinntekter fra formue og utbytte for den norske statskassen."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Tap av private investormiljøer kan tvinge norske oppstartsselskaper til å hente kapital i utlandet tidligere i sin vekstfase."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Finansavisen",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbkM1aHk1aGFqRUlJbmtWZzlqNWw2bFB2cXhYUzdGOEZFN1gtRWN2dW5DNlY5ZHBVYXZjcm4xUmx4Q2lwM0dWZ1FwMktjME5FZVlWS29ReVBYbU1MM0ZqbE9fRW1uNEI1UDJ6NmgwbDJrM0t6SFdnLXpDWW9sTzJhRGRoelE2OVlrWmxZV1JsZ0oxOGcwLS16YlJDbDdVTnBjT3hPTDgwdElvd2doUUw4SHBpR2pScUtXSmxr?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "E24",
-      "url": "https://e24.no/norsk-oekonomi/i/0vKRw6/grunderflyktning-mye-bedre-i-sverige?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "Minst elleve omkommet i eksplosjon ved ammunisjonsfabrikk i Serbia",
-    "summary": "En voldsom eksplosjon har rasert en ammunisjons- og sprengstoffabrikk i Barič nær Beograd. Minst 11 personer har mistet livet og over 1700 er skadet, og serbiske myndigheter har erklært tre dagers nasjonal landesorg mens årsaken etterforskes.",
-    "why_it_matters": "Fabrikken var en sentral del av Vest-Balkans største forsvarsindustri, og katastrofen rammer både lokalmiljøet og landets våpenproduksjon hardt.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Tapet av produksjonskapasiteten kan svekke Serbias forsvarsindustrielle leveranser i en tid med høy internasjonal etterspørsel etter ammunisjon."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Carles Puigdemont tilbake i Spania etter ni år i eksil",
-    "summary": "Den katalanske separatistlederen Carles Puigdemont har returnert til Spania etter nesten et tiår i politisk eksil etter folkeavstemningen i 2017. Han ble tatt imot av tusenvis av tilhengere i Barcelona, hvor han gjentok kravet om katalansk uavhengighet.",
-    "why_it_matters": "Puigdemonts retur reaktiverer den fastlåste konflikten mellom Madrid og den katalanske løsrivelsesbevegelsen og kan true stabiliteten i Spanias regjeringskoalisjon.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Gjenoppvekkingen av den katalanske uavhengighetsdebatten kan true stabiliteten til Spanias nasjonale mindretallsregjering som er avhengig av katalanske stemmer i parlamentet."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMmxMdVVGWlNDR0FrQWNpNmJKdWUwSE5vV19GZlBSWnRMUnNxbW51UWxiU1R0YUNhR1F0YmZ4QVYtT1UwN2tjM3JxSldSUWQ2dzc5dkk3ZGZINThVVHNUYU14RHNESTg2SVRYTE92V1doSHNGdy1IQjNjZEU0aXNOUGRZbnpHdmkyVXMwTzhuX0cxakdGeXEzUjlmbjNnWTJvS0EzLUo2RGlKWlB0dGRsVw?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Skyting ved islamsk senter i Milwaukee etterforskes som hatkriminalitet",
-    "summary": "Minst én person er bekreftet omkommet etter at en gjerningsperson åpnet ild ved et islamsk senter i Milwaukee i USA. Angrepet ble strømmet direkte etter at gjerningspersonen delte høyreekstreme ytringer på nett.",
-    "why_it_matters": "Hendelsen skaper fornyet frykt for politisk og religiøst motivert vold i USA og utløser krav om skjerpet beskyttelse av trossamfunn.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Regulering",
-      "effect": "Angrepet forventes å intensivere debatten om regulering av direktesendinger på sosiale plattformer og sikkerhetstiltak rundt religiøse forsamlingslokaler i USA."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNN",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcVREZFp3Q1NBZUV1Q1cwcjl0S3VqYzVNcHZvNjB4LXFWX0hPR1kyX01UdERmaXpEMDlHWUlJTjFpQnpLdVpTX1V1bXljd2RoSDNZYVVMWl9LMlZXVjBoeUEyWVZKeUdNd2txWE95ZTIzRDR6X3JScnR6RkdCanY4c3lRYlJ4R3NNc0E?oc=5",
       "paywall": false
      }
     ]
