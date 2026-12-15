@@ -1,5 +1,350 @@
 [
  {
+  "id": "2026-12-15-20",
+  "hour": 20,
+  "date": "2026-12-15",
+  "generated": "15.12.2026 15:38",
+  "market_checked": "15.12.2026 15:38",
+  "markets": [
+   {
+    "name": "Brent-olje",
+    "symbol": "BZ=F",
+    "unit": "USD/fat",
+    "value": 82.4,
+    "change_pct": -2.4967459472251763,
+    "timestamp": "15.12 kl. 15:32",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "Oslo Børs (OSEBX)",
+    "symbol": "^OSEBX",
+    "unit": "indekspoeng",
+    "value": 2071.2,
+    "change_pct": -0.9611246593028477,
+    "timestamp": "15:42 CET",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "S&P 500",
+    "symbol": "^GSPC",
+    "unit": "indekspoeng",
+    "value": 7010.84,
+    "change_pct": 0.3759710676948469,
+    "timestamp": "15.12 kl. 15:42",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "symbol": "^IXIC",
+    "unit": "indekspoeng",
+    "value": 23529.174,
+    "change_pct": 0.9456706172574547,
+    "timestamp": "15.12 kl. 15:42",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "Dow Jones",
+    "symbol": "^DJI",
+    "unit": "indekspoeng",
+    "value": 48471.1,
+    "change_pct": -0.05866033808562543,
+    "timestamp": "15.12 kl. 15:42",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "STOXX Europe 600",
+    "symbol": "^STOXX",
+    "unit": "indekspoeng",
+    "value": 635.84,
+    "change_pct": -0.984178397907054,
+    "timestamp": "15.12 kl. 15:27",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "Nikkei 225",
+    "symbol": "^N225",
+    "unit": "indekspoeng",
+    "value": 58198.21,
+    "change_pct": -0.17576124326509346,
+    "timestamp": "15.12 kl. 07:45",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Hang Seng",
+    "symbol": "^HSI",
+    "unit": "indekspoeng",
+    "value": 22126.36,
+    "change_pct": 0.3379309844439238,
+    "timestamp": "15.12 kl. 09:09",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   }
+  ],
+  "overview": "Dagen preges av sprikende amerikanske inflasjonssignaler og regulatoriske gjennombrudd for selvkjørende teknologi i Europa, mens fallende tankrater legger press på Oslo Børs. Samtidig varsler regionale allianser økt motstand mot amerikansk handelspress, og europeiske land samler seg om nye, tunge forsvarsinvesteringer.",
+  "stories": [
+   {
+    "title": "EU åpner for Teslas førerassistentsystem",
+    "summary": "EU har godkjent Teslas avanserte førerassistentsystem for bruk på europeiske veier, selv om teknologien fremdeles forutsetter at en sjåfør overvåker kjøringen. Vedtaket markerer et regulatorisk gjennombrudd for den amerikanske elbilprodusenten etter lang tids gransking og forhandlinger. Nyheten sendte Tesla-aksjen markant oppover i førhandelen og ga drahjelp til øvrige teknologiselskaper.",
+    "why_it_matters": "Godkjenningen åpner et enormt europeisk marked for Teslas programvareinntekter og setter en ny standard for regulering av autonom transport i Europa.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Økt optimisme rundt kommersialisering av programvaren kan styrke verdsettelsen av Tesla og relaterte leverandører innen kunstig intelligens og sensorteknologi."
+     },
+     {
+      "area": "Konkurranse",
+      "effect": "Europeiske bilprodusenter kan bli tvunget til å akselerere egne investeringer i selvkjørende programvare for å unngå tap av markedsandeler i premiumsegmentet."
+     },
+     {
+      "area": "Regulering",
+      "effect": "EUs godkjenningsrammeverk etablerer presedens som andre vestlige myndigheter trolig vil skjele til når nasjonale trafikkregler skal tilpasses automatisert bilkjøring."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnpVa3NRMGN3OUJpOHpVZGZIWDFSWTc2RXlDLUJ5Njl0emMyTnNQUlJSSWpsT3VxNjdDemw1MWZYNldCRWxMZXRCeUp1eEpiQnRyUzZkcjREcnlZQ1dNOVZQb0owNmEyQV9EWDhQbmZNM09KQ2U1NnhBeEVvazh1dGZFSWMwNi0zcHFFQ3lYVDNvaTRJcEtYZHNtcGV3Ym9pQVU5MHRWZ1dUWWVn?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "E24",
+      "url": "https://e24.no/boers-og-finans/i/9BEKQE/tesla-aksjen-stiger-etter-eu-ja-til-selvkjoering?utm_medium=rss",
+      "paywall": true
+     },
+     {
+      "name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT2N5Q3JPamY4c3luS3hPNEdpRmdtamVINDNLb3ByREplMS1GNVczcGVjZlFFUXRmWHdCU0M4ZV9VVGtoN09Jbm1pNW1TT0s3amtuUzI1NzJVMjdRd1Faenl1X2dGR0VaYXV1d1VOOVB3RDVmY0c3M1FwSE44Z1JkTTRNYjRRVDFZM09xbDMwUWpNM3dOeTZHS2VMbVJOZ2hibXVTN2EyUEdnWjFa?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Amerikansk produsentprisvekst spriker – kjerneinflasjonen holder seg seig",
+    "summary": "Amerikanske produsentpriser falt uventet med 0,1 prosent i november som følge av lavere energipriser. Samtidig steg kjerneinflasjonen, renset for mat og energi, med 0,4 prosent i samme periode. Tallene viser at det underliggende kostnadspresset i bedriftsleddet fremdeles biter seg fast i amerikansk økonomi.",
+    "why_it_matters": "Vedvarende kjerneinflasjon hos produsentene kan forplante seg til forbrukerprisene og tvinge Federal Reserve til å holde styringsrenten høyere lenger.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Renter",
+      "effect": "Stadig underliggende prispress i leverandørkjeden reduserer sannsynligheten for snarlige amerikanske rentekutt og kan holde internasjonale lånekostnader oppe."
+     },
+     {
+      "area": "Inflasjon",
+      "effect": "Dersom bedrifter velter de økte kjernekostnadene over på sluttbrukerne, kan det forsinke den globale desinflasjonsprosessen de neste kvartalene."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Utsikter til en langvarig periode med stram pengepolitikk kan dempe risikoviljen og tynge verdsettelsen av høyt belånte vekstselskaper."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Nye EU-regler kan ramme 40 prosent av elbilene i det norske markedet",
+    "summary": "Nye og skjerpede tekniske regelverk fra EU skaper betydelig usikkerhet i bilbransjen og kan berøre opp mot 40 prosent av alle nye elbiler i Norge. Bransjeaktører advarer om kompliserte tilpasningsprosesser og mulige forsinkelser i leveranser av nye bilmodeller. Norge må som EØS-medlem innføre de felleseuropeiske typegodkjenningene og sikkerhetskravene.",
+    "why_it_matters": "Ettersom Norge er et av verdens mest elbilintensive land, kan regulatoriske hindringer i EU raskt forskyve tilbudet og forsinke utskiftingen av den norske bilparken.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Forbrukere",
+      "effect": "Regulatoriske flaskehalser og begrenset modellutvalg kan føre til lengre ventetider og potensielt høyere priser for norske bilkjøpere."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Bilimportører og forhandlere risikerer økte administrative kostnader og usikker varetilgang dersom produsentene sliter med å oppfylle kravene i tide."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Dagens Næringsliv",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRmtJMlRIN0h4aDJ3WTBWMG5QTXpyd2xRUjZ0eHNUNkdqOTNEN2ZUT0tqZWQ3c01JZmpIU3lYNlhSTDV1VmlJY3k5bWF5S2h6Z0hPa0VSTXVvbzhlYkJMT25lVlllX1ZxdU1MV0hkc28zNnFYWkhweWVZbkUtYXhfUXlpc2VJMHBfQllORE1xN0Z2MlAwcFh1Q2JvVGFGWkRQbXZtcGh3UExqemxLenZEdw?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Brasil, Canada og Mexico danner allianse mot Trumps handelspolitikk",
+    "summary": "Brasil, Canada og Mexico har tatt initiativ til å etablere en felles diplomatisk og økonomisk front for å motvirke handelspress fra påtroppende president Donald Trump. Samarbeidet tar sikte på å koordinere tiltak mot ensidige amerikanske tollbarrierer og beskytte de etablerte handelsavtalene i regionen. Tiltaket markerer en sjelden samling av nøkkeløkonomier i Nord- og Sør-Amerika i forkant av ventede handelskonflikter.",
+    "why_it_matters": "Alliansen signaliserer økt motstand mot amerikansk proteksjonisme og kan føre til en mer fragmentert global handelsorden.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Handel",
+      "effect": "Koordinerte mottiltak fra store råvare- og produksjonsland kan utløse gjensidige tollbarrierer som forstyrrer etablerte globale forsyningslinjer."
+     },
+     {
+      "area": "Geopolitikk",
+      "effect": "Tett regionalt samarbeid uavhengig av Washington kan redusere USAs bilaterale forhandlingsmakt og akselerere oppbyggingen av alternative handelsblokker."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbWIxRHdvZHEyMktJN2hocDdqMWFvZ3NNZkQ3cXhxYVA4WHcwdGF1Z3NwLUIwTkNPbzdIYWpXYVRCSGN2VDJYcXMyTTU1dGozUlFLMEdSRzh4TEd2OTAyeUdXSUdMX2l0MmtEYmNPa3JoMno1X0k0eldWeEpNUFdpZmUtdHp0eFFoOUNWQjNBbXJDWWIxbVJvWEt0dGFPbEpaV3RwVFFXYlBqdEZBVHhwejlR?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Regjeringen vil ikke lovfeste automatisk overtid for deltidsansatte",
+    "summary": "Regjeringen har besluttet å ikke innføre en lovfestet rett til overtidstillegg fra første time utover avtalt arbeidstid for deltidsansatte. Bakgrunnen er ferske anslag som viser at en slik endring kunne ha kostet norsk næringsliv opp mot 15 milliarder kroner årlig. Forslaget har vært møtt med kraftig motstand fra arbeidsgiversiden, særlig innen varehandel og helsesektor.",
+    "why_it_matters": "Avgjørelsen avverger en markant kostnadsøkning for store deler av norsk tjenestesektor og skjermer lønnsomheten i arbeidsintensive næringer.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Virksomheter innen detaljhandel og servicenæringer slipper store ekstra lønnsutgifter, noe som skjermer driftsmarginene i en periode med høyt kostnadsnivå."
+     },
+     {
+      "area": "Arbeidsmarked",
+      "effect": "Unnlatelsen av å lovfeste overtid kan bevare fleksibiliteten for deltidsansatte, men opprettholder samtidig inntektsforskjellen mellom heltids- og deltidsarbeidende."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/norsk-oekonomi/i/aGWwrd/vil-ikke-lovfeste-rett-til-overtid-for-deltidsansatte?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "India og EU snubler i forhandlingene om investeringsavtale",
+    "summary": "EU og India maktet ikke å sluttføre en felles investeringsavtale i forkant av det planlagte toppmøtet om frihandel. Uenighetene knytter seg blant annet til tvisteløsningsmekanismer og markedstilgang for europeiske investorer i indisk infrastruktur og tjenester. Partene fortsetter likevel arbeidet med den overordnede handelsavtalen som skal knytte de to store markedene tettere sammen.",
+    "why_it_matters": "Avtalen er avgjørende for EUs strategi om å redusere Kina-avhengigheten og sikre tilgang til verdens raskest voksende store økonomi.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Handel",
+      "effect": "Mangel på en forpliktende investeringsbeskyttelse kan gjøre europeiske industrikonsern mer tilbakeholdne med å flytte store produksjonsanlegg til India."
+     },
+     {
+      "area": "Konkurranse",
+      "effect": "Fortsatte regulatoriske barrierer i India gir asiatiske og nasjonale aktører et vedvarende fortrinn fremfor europeiske selskaper i regionen."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjFlNzhUOXRQSDk0d3RWU3hITXduQ1F3d2ljOFREc1owRjVwN0pGNkNnb3ZXa3UxbWcyelBzSVhpdnlJalJ3SDBTR2Q1Xy1keE1jdGhXVXZrNUhYaE9UQXhIeEhlOWxWWTNHaW1nT1M3MTFGRDE2eHVHWjNqOTZ1ZjQwMFd0clNWbGlLRnAtNVliSEh0eVdhbnBfc19PTzh4cmlLUWtRaGh5aXBkWEswNA?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Tankratene faller til tremånedersbunn og tynger Oslo Børs",
+    "summary": "Fraktkostnadene for råoljetankere på sentrale globale ruter har falt til det laveste nivået på tre måneder til tross for fortsatt spenning og angrep i Midtøsten. Den markante nedgangen i rater førte til kursfall for rederiaksjer på Oslo Børs, som åpnet rett ned og trakk hovedindeksen i minus. Markedet preges av økt skipstilbud og midlertidig avdempet etterspørsel etter råoljefrakt.",
+    "why_it_matters": "Shipping og råoljetransport utgjør en vesentlig bærebjelke på Oslo Børs og har direkte innvirkning på inntjeningen til toneangivende norske rederier.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Svakere rater svekker inntjeningsforventningene til rederiene og legger en kortsiktig demper på kapitaltilstrømningen til sykliske aksjer på Oslo Børs."
+     },
+     {
+      "area": "Energi og råvarer",
+      "effect": "Lavere fraktpriser kan redusere handelsmarginene for oljetransportører og bidra til å holde transportkostnadene for importert råolje nede globalt."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNW1KT19BV1JTOGE2ZDFwcGNiMGJlRWEzQlhvVExHQWxNYUxnbWVLbE00LVpVUDJKWXhMZ0VWSjFTbm1DcU5oeWJlRXNjS0ZxWmZxdWZNdlpzaENJSUUtaGRFcjdQeFN3dWtVMGxFcXhtN3AtQTgxcTA3ZUprUjNjWlh3MHI4ckY1ZkhTMXZPdTNhckJJVHdBZU5uYThyeUpRT3RmU3Q4MXdmbTFLYkwyWGJ3?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Dagens Næringsliv",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcDdoTW1CWi0tUVhXZTZ0MVZCMnhSQVN2Z2YtOEkxNTVMTlQ2X2ozbmJ4SFBHcFRORlFWa0FxWVhFNnJ4OXdUb0NYMmFpSGF1MHltaVRoa3IzRVVodkFzOXZFbDRWbnREWXVrektDTTJtcmV1QUppRVVpM084Y0V1YW1nRGJpeU5ORDlz?oc=5",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "Russland og Ukraina starter krigens mest omfattende fangeutveksling",
+    "summary": "Russland og Ukraina har innledet en storstilt fangeutveksling som omfatter rundt 3 000 personer over to dager i Belarus, etter fremforhandlede samtaler i Abu Dhabi. Utvekslingen er den mest omfattende siden den fullskala invasjonen startet i 2022. Avtalen gjennomføres til tross for at kampene ved fronten raser videre med uforminsket styrke.",
+    "why_it_matters": "Hendelsen representerer et sjeldent diplomatisk lyspunkt og viser at partene fortsatt evner å forhandle om humanitære spørsmål tross dyp mistillit.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Gjennomføringen av en så omfattende fangeutveksling kan bidra til å etablere fungerende diplomatiske kanaler for framtidige humanitære eller våpenhvilesamtaler."
+     }
+    ],
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     },
+     {
+      "name": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIM3hmeFBlbWdxMTIxVWZWWjhUQ0dSQUpFbDRFT1NCMnB0Q1FpRU1pLTIxQlgyUVN5Ty1fQV9BbzhnbWloUS1vS015RzF3YkliSll3S096UGZEbUJlamozdnJBdTlZWVVOamIwRHY1NWJJdzN6b3pmMFlB?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Omfattende politioperasjon mot gjengkriminalitet på Haiti krever nesten 300 liv",
+    "summary": "Nærmere 300 mennesker har mistet livet i løpet av en åttedagers politiaksjon rettet mot voldelige gjenger i Carrefour på Haiti. Aksjonen involverte både haitisk politi og styrker fra El Salvador, og FN uttrykker nå sterk bekymring for maktbruken under operasjonen. Den humanitære krisen i landet forverres stadig ettersom volden rammer sivilsamfunnet hardt.",
+    "why_it_matters": "Det eskalerende voldsnivået og de høye dødstallene understreker den akutte sikkerhetskrisen i Karibia og utfordringene ved internasjonale stabiliseringsoperasjoner.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Samfunn",
+      "effect": "De omfattende tapene av menneskeliv og vedvarende uro lammer den sivile infrastrukturen og forsterker den akutte humanitære krisen for lokalbefolkningen."
+     }
+    ],
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Europeiske Nato-land signerer felles milliardkontrakt for Patriot-missiler",
+    "summary": "En allianse av europeiske Nato-land har inngått en felles anskaffelsesavtale i milliardklassen for innkjøp av Patriot-luftvernsystemer. Innkjøpet skal styrke det europeiske luftvernet og erstatte materiell som tidligere er donert til forsvaret av Ukraina. Avtalen reflekterer den storstilte opprustningen og samordningen av forsvarsmateriell blant europeiske allierte.",
+    "why_it_matters": "Avtalen demonstrerer at europeiske Nato-medlemmer tar et større felles løft for egen territoriell sikkerhet i møte med økt trussel fra Russland.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Den felles storkontrakten vil styrke alliert avskrekkingsevne og tvinge europeisk forsvarsindustri til å oppskalere produksjonskapasiteten for avanserte missiler."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Aftenposten",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZW5WRFp0ZkhCVklVS2NvTG5jalAwY0l4bHJ3YUszcW01WU5Bd3hxOU0yS3FxYXBfMF8zTzlBZ3hQUGtNSGhwQm4xdlJIdWItWTllb1kzc1Yyekl3TnkzakxLM0FvUkxYeWdHMU5QWEdxUzJTbmxpeGhKOFA4cDROUjc0c0FWLUtVQ2FydmE4OUhsYnhDWUdnQ3JFYjNjN24tOXFPakNSTUJuUzdH?oc=5",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-15-08",
   "hour": 8,
   "date": "2026-12-15",
@@ -1379,406 +1724,6 @@
      {
       "name": "Aftenposten",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaFdFeFpadG96WExneUhORnlEN0NPc0ZGSEdpUGxtTjhjZGtmNDdWeG1EdVYyaExVdkdMS3NDVjZOT0ZZMWdGOUJuWGxZN2xWTHpLYWtvYXBXWGRadnA5VVNNUTdNM1NTMHBIMnRyczNGM0h4dDZkTVNEazZ3QnZrRWgzMnRRWUt0bC1sZnZUM0lHd0JvaGZJ?oc=5",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-12-13-08",
-  "hour": 8,
-  "date": "2026-12-13",
-  "generated": "13.12.2026 00:01",
-  "market_checked": "13.12.2026 00:01",
-  "markets": [
-   {
-    "name": "Brent-olje",
-    "symbol": "BZ=F",
-    "unit": "USD/fat",
-    "value": 83.04,
-    "change_pct": 0.0,
-    "timestamp": "11.12 kl. 22:59",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Oslo Børs (OSEBX)",
-    "symbol": "^OSEBX",
-    "unit": "indekspoeng",
-    "value": 2070.37,
-    "change_pct": null,
-    "timestamp": "11.12 kl. 00:00",
-    "previous_missing": true,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "S&P 500",
-    "symbol": "^GSPC",
-    "unit": "indekspoeng",
-    "value": 7066.17,
-    "change_pct": 0.0,
-    "timestamp": "11.12 kl. 22:39",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Nasdaq Composite",
-    "symbol": "^IXIC",
-    "unit": "indekspoeng",
-    "value": 23587.96,
-    "change_pct": 0.0,
-    "timestamp": "11.12 kl. 23:15",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Dow Jones",
-    "symbol": "^DJI",
-    "unit": "indekspoeng",
-    "value": 48993.88,
-    "change_pct": 0.0,
-    "timestamp": "11.12 kl. 22:40",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "STOXX Europe 600",
-    "symbol": "^STOXX",
-    "unit": "indekspoeng",
-    "value": 643.67,
-    "change_pct": 0.0,
-    "timestamp": "11.12 kl. 18:00",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Nikkei 225",
-    "symbol": "^N225",
-    "unit": "indekspoeng",
-    "value": 57564.61,
-    "change_pct": 0.0,
-    "timestamp": "11.12 kl. 07:45",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Hang Seng",
-    "symbol": "^HSI",
-    "unit": "indekspoeng",
-    "value": 22227.41,
-    "change_pct": 0.0,
-    "timestamp": "11.12 kl. 09:08",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   }
-  ],
-  "overview": "Globale handelsrelasjoner og proteksjonistiske signaler preger nyhetsbildet før G20-toppmøtet, samtidig som USA unngår en umiddelbar nedstengning av statsapparatet. I Norge rettes oppmerksomheten mot fornybar energi og politisk risikohåndtering etter nye grep i den betente Fosen-saken.",
-  "stories": [
-   {
-    "title": "JD Vance varsler slutten på globaliseringen foran toppledere ved G20",
-    "summary": "USAs påtroppende visepresident JD Vance planlegger å erklære globaliseringens æra for over under et møte med toppledere foran G20-toppmøtet. Uttalelsene markerer en tydelig videreføring av den proteksjonistiske linjen med vekt på nasjonal industri og tollmurer. Budskapet forsterker usikkerheten rundt internasjonale handelsavtaler og etablerte forsyningslinjer.",
-    "why_it_matters": "For en åpen og eksportorientert økonomi som Norge kan økt global proteksjonisme svekke markedsadgangen og ramme internasjonale investeringer.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Handel",
-      "effect": "Eksportrettede industrier kan oppleve redusert markedsadgang dersom vestlige land innfører mer proteksjonistiske tiltak for å verne egen industri."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Globale selskaper må trolig fremskynde flyttingen av produksjonskjeder nærmere hjemmemarkedene for å unngå potensielle nye tollbarrierer."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Økt usikkerhet rundt fremtidige globale handelsbetingelser kan dempe risikoviljen blant investorer og legge press på selskaper med store globale forsyningsnettverk."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "CNBC International",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYThjaVliQ1NKZnFvX2x5UTA0ZFhjZUl1c0pkMVVRZkw1UTI2dVVmOWF3NmdhTFNUMVAyWmR0Yl80THVNOEtkamk0Z1A0amRlZkZBZFBrTkxQM0xLTEFKLVVZX2h3MjhWY2pmOGJFWjBENkw2amZTaGpaNk01Rklzbm8zaXUxRGZCWFNaSWZ0MGN3MUhDMkNjYg?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVjM1Sm96TUR0QlloTzBYMHBzVGxLd09XS0pxaWg3Z1ExQ0VEazFjUU1rU0xYeEQ0STV6blFkVGg4Ynpoa21xQ2h3eDlJblFOSVhZSmg4SVRCaUtfSnh3ZWMtMTZkdVFNMzhKcHNwWGNrVS1aYXlfWE1vdW0xU0xSb2F4cWRBZFNETFFJSXVUR05iSWhJUFhUdnRJM2E3U3B6NWtPVVBJRTNIdUR5eWhQdA?oc=5},{",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Trump undertegner budsjettlov og avverger nedstengning av staten",
-    "summary": "President Donald Trump har signert en midlertidig bevilgningslov som sikrer videre drift av amerikanske føderale etater og avverger en statlig nedstengning. Loven gir midlertidig finansiering frem til mars, da Kongressen på ny må forhandle om bevilgningene. Avtalen gir et kortsiktig pusterom i finansmarkedene, men utsetter bare de krevende oppgjørene om budsjettunderskudd og gjeldstak.",
-    "why_it_matters": "Finansiell stabilitet og forutsigbarhet i USA er avgjørende for globale rentemarkeder, dollarkursen og den generelle markedsroen.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Renter",
-      "effect": "Utsatt budsjettkonflikt kan bidra til å holde de amerikanske statsrentene stabile på kort sikt ettersom akutt statlig driftsstans unngås."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Føderalt ansatte og næringsliv som leverer tjenester til staten unngår forsinkede utbetalinger, noe som opprettholder den kortsiktige kjøpekraften i økonomien."
-     },
-     {
-      "area": "Offentlige finanser",
-      "effect": "Den midlertidige løsningen forskyver kun de strukturelle budsjettkuttene til våren, noe som opprettholder usikkerheten rundt USAs langsiktige gjeldsbane."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWRGX2pORXB2aUFNWlEwVjNiV1hfNkR5OWZEb2Fwa3Z1N2p4b0tVMmI2YTJNYWFPYS1BMFhlY19uNEZKQjItQzRLaUVEMjZfMlJSTXctLTktaDFfWTQza2cwYTU2dDBiUWFZUU04SkN2QTROcEttbEVLeXdhNjRlMko3aDdKNGFrSG4tbW9FZ3JqRXlF0gGaAUFVX3lxTE5lQ1RaRHFvMGZIZGROQTBkMFhpeGxwekhBMHBmeEtDRHlsMEJfc3RJbnFKNmNkUXNxYmlQdWVleEJDWDZQYUlSYkRUeDlpZmN5cjZjMkctXzRJYnFvZmNNOGhMSkIwU041QmlHNEZhSUtCZm9wQVBHRGNmam5zeVh6Vm1aVEtCR2dWaTR1U1pBSVBHZk0wV2lTUUE?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYzBMTEh4MXFfMDVWODdHWDZkcnRQZGlZclU2VG9BV0RzNnFCMkUyNGV6TDVYeGtkWHZ3aE1GYmxMZlRfMERHbW9abFFpZ1RYZHUtWXlDNjJVNjlxUV9rZlZWLTJtVHNuX0VoaUltREFDZVkxNDhJUnlUdzZJSkZ3bmdPM2Q5eXRqSkVIZ2lxdkI4bF9PTUQzQ20xNExaZDFIRnFUYlFPLUQ2TFky?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "USA planlegger bilateral handelsavtale med Vietnam under G20",
-    "summary": "Det hvite hus varsler at Donald Trump forventes å undertegne en ny handelsavtale med Vietnam under det forestående G20-toppmøtet. Samtidig skal Trump møte Kinas president Xi Jinping til samtaler om handelsforholdet mellom de to stormaktene. Grepet sees som et forsøk på å knytte tettere bånd til alternative asiatiske produksjonsland, samtidig som presset mot Kina opprettholdes.",
-    "why_it_matters": "Endringer i handelsavtaler i Asia påvirker globale forsyningslinjer og prisene på industrivarer som importeres til vestlige land.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Handel",
-      "effect": "Vietnam kan styrke sin posisjon som et sentralt produksjonsknutepunkt for vestlige selskaper som søker alternativer til tradisjonell kinesisk eksport."
-     },
-     {
-      "area": "Konkurranse",
-      "effect": "Norske importører av forbruksvarer og elektronikk kan oppleve skiftende innkjøpspriser ettersom varestrømmene omdirigeres mot sørøstasiatiske leverandører."
-     },
-     {
-      "area": "Geopolitikk",
-      "effect": "Direkte handelsavtaler med utvalgte asiatiske land kan forsterke den økonomiske maktkampen mellom USA og Kina i regionen."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "CNBC International",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2lvMFNYZVJfMC1laDNBdGFrN1JZYkdlNGZBS3I4eWFHdXQtandOTVA4cUdVc016STFaQkN3SHh2Um5QVXVpTWwwcUxOMFhhWDYzbWRBY2FGSDYzajFLUkM0MlhseHp2WnpNRDFqOUhrSDB1TElBbTVRMGpqNHdLdWxaT0NTaXREZHAtS2Y3MEdKVTVDWm9WcHp6cnc5S2l2NUHSAacBQVVfeXFMTXBJWFdUcFZrdHB4U1l2ZGdmNG1ES2hHc2dyUTNCSGE3TEw3LUVIY0tZVm9FYXlUR0RPcnI5UlcwSzZFTUJUNDJNcWhXbWxNbjdBMXZwV1dodW03enZGT3JWem9oczJQUHFrS1RpeW4yNVlTaGF4QVRLTVdPRDFQOGlsS1JRNXQxOUpwY2lmcEpzQ0tzOFJURU5pYXZrbHlxUU9CMktVd1E?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "USA trapper opp tollpresset mot Mexico og gjør G20-avtale usannsynlig",
-    "summary": "Amerikanske myndigheter hevder at overskuddskapasitet og produksjon i Mexico legitimerer nye handelstiltak, noe som gjør et handelsgjennombrudd under G20 lite trolig. Washington øker presset for å forhindre at utenlandske varer omdirigeres via Mexico for å slippe unna amerikanske tollsatser. Uenigheten skaper betydelig usikkerhet rundt det fremtidige handelsrammeverket i Nord-Amerika.",
-    "why_it_matters": "Handelsfriksjon i Nord-Amerika rammer integrerte produksjonskjeder og kan forplante seg til internasjonale industrimarkeder.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Handel",
-      "effect": "Innføring av nye tollsatser mot Mexico kan øke produksjonskostnadene for nordamerikansk industri og skape forstyrrelser i etablerte logistikkjeder."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Industriselskaper med stor eksponering mot meksikansk fabrikkproduksjon kan oppleve marginpress og fallende aksjekurser dersom handelskonflikten eskalerer."
-     },
-     {
-      "area": "Inflasjon",
-      "effect": "Høyere tollsatser på importerte innsatsfaktorer kan føre til økt prispress på varige konsumgoder for amerikanske husholdninger."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeDdyRnJWYk9NM3h5ZFpJRmlydVBHdUg2SWhJQWpoU3VWN1djYWp4R3pYT0lNR3YxN1ZoZk5jSTlzcWUyZGNZNnV1eVUzcmwyYW42dDlIcjI5b3p4ZDFnalFNSTNKaDd3anZZQ0RORHB0ZUhYNUt6OFhFeDJyTHR3MWpyRlhJTE1nbXphTFFid0ZMQ20tbGdQU0V5OU5aZGxQYlZXMUg3cFZQWWN2amtFODdlQ1FGcXZKWUxMMlRVVk5LUzN5YVRUV1hVM2k2c2gtRWNXUVZ3VmZDdw?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMTE3a2pBYmY0ZTR0SjQxb0pncE1MbGhFeHIxLUZjaTFzSnc4Z0xDV0NNLWllQVUwYUpudDUwOFlwdzJobzNDdl9mekpHZHJDLUpMZ2RSMzZ4cEhCd3M4aW1FdVFXTHN1eVBadlBoQ2lLcE4zNzZwY20tQUVZUmx0Rkg1S2RCQjhHeXBIdE81U1dGZXVMbmFyRXZYZENHZ0ZCWnZyVlFlOEthdzNfNHV3bw?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Canada og India inngår frihandelsavtale som fjerner toll på 95 prosent av handelen",
-    "summary": "Canadas statsminister Mark Carney og Indias statsminister Narendra Modi har fullført forhandlingene om en omfattende bilateral frihandelsavtale. Avtalen kutter eller eliminerer toll på over 95 prosent av varehandelen mellom de to landene. Gjennombruddet markerer en betydelig oppmyking i de diplomatiske og økonomiske relasjonene etter en lengre periode med spenninger.",
-    "why_it_matters": "Avtalen viser at store økonomier fortsatt søker markedsåpning og frihandelsavtaler som motvekt til tiltagende global proteksjonisme.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Handel",
-      "effect": "Eksportører i begge land får vesentlig lavere etableringshindre, noe som kan øke handelsvolumet på tvers av energi, landbruk og teknologisektoren."
-     },
-     {
-      "area": "Energi og råvarer",
-      "effect": "Canadiske råvare- og energiselskaper kan oppnå bedre markedsadgang til Indias raskt voksende økonomi og øke sine langsiktige inntekter."
-     },
-     {
-      "area": "Konkurranse",
-      "effect": "Europeiske og globale aktører kan møte skjerpet konkurranse i det indiske markedet fra canadiske leverandører som nå får gunstigere tollsatser."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     },
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb1dzRnY5elkxRTdZTGswU0N2S3dvbE50dTNkTktZZGhhQkpObDl3UVFZUE1iaXF5VlFDaThyQ0hWRWhnLVdnaUZPRUFoMU5mZkRrNGtrRW9MUUNJbDJwMEtsY2JtbHF0bFZibnNCMldwQm5KRy12ZUxhRTdmQWpsQzJJMnhiQlRPSUNZ?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Houthi-angrep mot havnen i Jeddah og saudiarabisk oljerørledning",
-    "summary": "Jemens Houthi-bevegelse hevder å ha utført angrep mot havneanlegg i Jeddah og en viktig saudiarabisk oljerørledning. Angrepene representerer en fornyet eskalering av trusselen mot kritisk energi- og transportinfrastruktur på Den arabiske halvøy. Saudiarabiske myndigheter har foreløpig ikke bekreftet omfanget av eventuelle materielle ødeleggelser eller produksjonsavbrudd.",
-    "why_it_matters": "Fornyet uro rundt saudiarabisk infrastruktur skaper frykt for forsyningsforstyrrelser som kan løfte oljeprisen og påvirke norske petroleumsinntekter.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Energi og råvarer",
-      "effect": "Trusler mot saudiarabisk oljeeksport kan gi et oppadgående press på oljeprisen dersom markedet priser inn en høyere geopolitisk risikopremie."
-     },
-     {
-      "area": "Offentlige finanser",
-      "effect": "Høyere råoljepriser kan føre til økte skatteinntekter fra sokkelen og høyere kapitaltilførsel til det norske Oljefondet."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Rederier og logistikkselskaper kan oppleve forhøyede forsikringspremier og økte fraktrater som følge av den vedvarende krigsrisikoen i regionen."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Terje Aasland overtar Fosen-ansvaret i regjeringen midt i frykt for rettssaker",
-    "summary": "Olje- og energiminister Terje Aasland overtar ansvaret for å lose regjeringen gjennom den fastlåste Fosen-saken. Finansminister Trygve Slagsvold Vedum har uttrykt sterk bekymring for nye rettsprosesser og vedvarende konflikt rundt vindkraftanleggene. Endringen i ansvarsfordelingen signaliserer et forsøk på å finne en varig politisk løsning på arealkonfliktene i reindriftsområdene.",
-    "why_it_matters": "Saken setter en viktig presedens for konsesjonsprosesser, urfolksrettigheter og vilkårene for fremtidige energiinvesteringer i Norge.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Regulering",
-      "effect": "Tydeligere politisk styring kan bidra til å avklare usikkerheten rundt konsesjonsvilkår for store vindkraftanlegg i samiske reinbeitedistrikter."
-     },
-     {
-      "area": "Energi og råvarer",
-      "effect": "Fortsatt juridisk usikkerhet kan forsinke nye investeringer i landbasert fornybar energi som industrien etterspør for det grønne skiftet."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Kraftutbyggere risikerer økte prosjektkostnader og lengre saksbehandlingstid dersom kravene til forhåndsavtaler og kompensasjon strammes inn."
-     }
-    ],
-    "sources": [
-     {
-      "name": "VG",
-      "url": "https://www.vg.no/nyheter/i/EbpOlK/fosen-saken-terje-aasland-overtar-ansvaret?utm_medium=rss",
-      "paywall": false
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "Dødelig eksplosjon ved serbisk sprengstoffabrikk ryster Balkan",
-    "summary": "Minst 11 personer omkom og mer enn 1 700 ble skadet i en serie voldsomme eksplosjoner ved en sprengstoff- og ammunisjonsfabrikk i Barič nær Beograd. Eksplosjonene jevnet deler av industrianlegget med jorden, knuste vinduer i mils omkrets og utløste tre dagers landesorg. Tragedien har rammet kjernevirksomheten i Vest-Balkans største forsvarsindustri og utløst en massiv krisehåndtering.",
-    "why_it_matters": "Ulykken rammer en sentral europeisk våpen- og ammunisjonsprodusent og setter søkelys på industriell sikkerhet i europeisk forsvarssektor.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Bortfallet av produksjonskapasitet ved den serbiske fabrikken kan skape akutt mangel på ammunisjonskomponenter i det regionale forsvarsmarkedet."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-      "paywall": false
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Belgias regjering kollapser etter at statsminister De Wever går av",
-    "summary": "Belgias statsminister Bart De Wever har levert sin avskjedssøknad til kong Philippe etter et langvarig dødvann i forhandlingene om landets statsbudsjett. Kongen har godtatt oppsigelsen og bedt regjeringen fortsette som et forretningsministerium inntil videre. Sammenbruddet bunner i dyp uenighet mellom koalisjonspartnerne om kutt i offentlige utgifter og skattereformer for å tette budsjettunderskuddet.",
-    "why_it_matters": "Politisk lammelse i Belgia vanskeliggjør nødvendige finanspolitiske reformer og skaper fornyet usikkerhet i hjertet av EU-samarbeidet.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Offentlige finanser",
-      "effect": "Manglende budsjettvedtak kan føre til økt rentepremie på belgisk statsgjeld dersom internasjonale kredittbyråer nedgraderer landets utsikter."
-     }
-    ],
-    "sources": [
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "paywall": false
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     },
-     {
-      "name": "CNN",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWHprVVVaY1RocXRlN19vRU9NXzhaTGVfUU83NEl0YXM2dmlIOVVFX2NSeFNhLVJqd3RTX2oxNWE4a25RWVFTdnRZdVd6Ykc4UWt1OF92MHlEd0RYNGZ0T0ZDUE9VQ2xNc0h4d1FHb0ZGd1BnQTY5bElsbUFLbUpSUllRQllQT28?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Trump presser Zelenskyj til fredssamtaler i Moskva etter anspent samtale",
-    "summary": "Donald Trump skal i en opphetet telefonsamtale ha oppfordret Ukrainas president Volodymyr Zelenskyj til å reise til Moskva for direkte fredsforhandlinger. Ifølge rapporter skal Trump ha stilt spørsmål ved Zelenskyjs vilje til å avslutte krigen, samtidig som han understreket sin personlige dialog med Vladimir Putin. Utspillet forsterker frykten i europeiske hovedsteder for et brått skifte i USAs støtte til Ukraina.",
-    "why_it_matters": "En endring i USAs linje overfor Ukraina vil få store ringvirkninger for europeisk sikkerhetspolitikk og forsvarsalliansens samhold.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Et eventuelt bortfall av amerikansk støtte kan tvinge europeiske NATO-land til å øke egne forsvarsbevilgninger og overta mer av byrden."
-     }
-    ],
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
-      "paywall": false
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
-      "paywall": false
-     },
-     {
-      "name": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORURwcmlsM3VVMThpU2oyczhxVnZoeVpzamtSTWw2dW5haC1mMTZ1WFdhVGVsbWtxN1BwTzV1N1dvaVBUOTc1SW05azA4WkpzbVBWLTh6QTZhUTJic2lxbmIzZEt2dnFpRGtKaXV4aDJWdXZJaU5UUXdkX3dhQWU0MEdnckRLbjBlTmh3WWc0ajlMYWxPc25V?oc=5",
       "paywall": false
      }
     ]
