@@ -520,12 +520,18 @@ def main():
         except (IndexError, ValueError, AttributeError):
             sys.exit(f"Ugyldig schedule-verdi: {schedule!r}")
 
-        if scheduled_local_hour in (8, 9):
+        # Godta kun cron-tidspunktet som tilsvarer nøyaktig 08:00 eller 20:00
+        # i Europe/Oslo. De alternative UTC-tidene håndterer sommertid/vintertid,
+        # men skal ikke opprette en ekstra utgave.
+        if utc_hour == (8 - utc_offset) % 24:
             hour = 8
-        elif scheduled_local_hour in (20, 21):
+        elif utc_hour == (20 - utc_offset) % 24:
             hour = 20
         else:
-            print(f"Cron tilsvarer {scheduled_local_hour:02d}:xx norsk tid; ingen utgave.")
+            print(
+                f"Cron {utc_hour:02d}:xx UTC er ikke riktig for norsk "
+                f"08:00/20:00 med UTC-offset {utc_offset:+d}; hopper over."
+            )
             return
     elif not force:
         # Ved push utenfor utgivelsesvinduet skal vi ikke lage en utgave.
