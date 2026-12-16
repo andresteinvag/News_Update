@@ -6,10 +6,8 @@ on:
     # Python velger riktig lokale utgave basert på hvilken cron som utløste kjøringen.
     - cron: "5 6 * * *"
     - cron: "5 7 * * *"
-    - cron: "5 8 * * *"
     - cron: "5 18 * * *"
     - cron: "5 19 * * *"
-    - cron: "5 20 * * *"
   workflow_dispatch:
 
 permissions:
