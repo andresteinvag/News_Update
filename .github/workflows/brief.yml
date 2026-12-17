@@ -2,12 +2,10 @@ name: Økonomibrief
 
 on:
   schedule:
-    # Fire faste UTC-tidspunkter dekker 08:00 og 20:00 norsk tid gjennom sommer- og vintertid.
-    # Python velger riktig lokale utgave basert på hvilken cron som utløste kjøringen.
-    - cron: "5 6 * * *"
-    - cron: "5 7 * * *"
-    - cron: "5 18 * * *"
-    - cron: "5 19 * * *"
+    # Fast vintertid: 08:00 og 20:00 i Norge (UTC+1).
+    # Sommertid justeres manuelt når klokken stilles.
+    - cron: "0 7 * * *"
+    - cron: "0 19 * * *"
   workflow_dispatch:
 
 permissions:
