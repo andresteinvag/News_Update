@@ -1,5 +1,339 @@
 [
  {
+  "id": "2026-12-19-20",
+  "hour": 20,
+  "date": "2026-12-19",
+  "generated": "19.12.2026 22:53",
+  "market_checked": "19.12.2026 22:53",
+  "markets": [
+   {
+    "name": "Brent-olje",
+    "symbol": "BZ=F",
+    "unit": "USD/fat",
+    "value": 87.8,
+    "change_pct": 0.0,
+    "timestamp": "18.12 kl. 22:59",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Oslo Børs (OSEBX)",
+    "symbol": "^OSEBX",
+    "unit": "indekspoeng",
+    "value": 2103.42,
+    "change_pct": 0.0,
+    "timestamp": "18.12 kl. 00:00",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "S&P 500",
+    "symbol": "^GSPC",
+    "unit": "indekspoeng",
+    "value": 7301.33,
+    "change_pct": 0.0,
+    "timestamp": "18.12 kl. 22:40",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "symbol": "^IXIC",
+    "unit": "indekspoeng",
+    "value": 24888.18,
+    "change_pct": 0.0,
+    "timestamp": "18.12 kl. 23:15",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Dow Jones",
+    "symbol": "^DJI",
+    "unit": "indekspoeng",
+    "value": 49574.63,
+    "change_pct": 0.0,
+    "timestamp": "18.12 kl. 22:40",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "STOXX Europe 600",
+    "symbol": "^STOXX",
+    "unit": "indekspoeng",
+    "value": 643.73,
+    "change_pct": 0.0,
+    "timestamp": "18.12 kl. 18:00",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Nikkei 225",
+    "symbol": "^N225",
+    "unit": "indekspoeng",
+    "value": 60482.35,
+    "change_pct": 0.0,
+    "timestamp": "18.12 kl. 07:45",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Hang Seng",
+    "symbol": "^HSI",
+    "unit": "indekspoeng",
+    "value": 22006.64,
+    "change_pct": 0.0,
+    "timestamp": "18.12 kl. 09:09",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   }
+  ],
+  "overview": "Internasjonale markeder preges av opptrappede handelstrusler fra Donald Trump mot viktige allierte samt fornyet geopolitisk uro rundt energiforsyningen i Midtøsten. På hjemmebane setter kapasitetsmangel i strømnettet og økende nettleie synlige begrensninger for både industriutbygging og norske forbrukeres kjøpekraft.",
+  "stories": [
+   {
+    "title": "Trump varsler massiv biltoll mot Canada og øker handelspresset i Asia",
+    "summary": "Donald Trump truer med 50 prosent toll på canadisk bilindustri idet en tidsfrist nærmer seg, samtidig som han legger hardt press på Sør-Korea for å redusere handelsgapet mot USA. Den aggressive retorikken skaper frykt for alvorlige forstyrrelser i de etablerte nordamerikanske leverandørkjedene. Tiltakene signaliserer en kraftig opptrapping av amerikansk proteksjonisme mot tradisjonelle handelspartnere.",
+    "why_it_matters": "En opptrapping av tollbarrierer mellom USA og nære handelspartnere kan svekke global handelsvekst og skape ny usikkerhet for eksportrettede økonomier, inkludert Norge.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Handel",
+      "effect": "Innføring av høye tollsatser kan tvinge bilprodusenter til kostbare omstruktureringer av forsyningslinjene sine og føre til dyrere kjøretøy for forbrukerne i Nord-Amerika."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Økt politisk usikkerhet og frykt for handelskrig kan tynge verdsettelsen av globale industriselskaper med høy eksponering mot det amerikanske markedet."
+     },
+     {
+      "area": "Inflasjon",
+      "effect": "Høyere importkostnader på innsatsfaktorer og ferdigvarer kan bremse det globale inflasjonsfallet og gjøre det vanskeligere for sentralbanker å senke styringsrentene raskt."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWJqb0ltQU9BNWFmVnVUdDNuc2tHbF9JZlowZXJuV1Z5YVNKaWhmcHpWSDFYeWFDYy1GMHk3azRFb242dFFFOF9zcnl5bTZBTVhsSzdJQllNTmREN2ZLdnFCeXctSTJGdVQ4SDR3QnY1V29FdVVJTVE5NTlUcUd0UXJtc3k1NUJMTGk5RFFRUG5HcTlueGlWM2xDNjFrakVKaHlZeHNmVzN6dFBzVmFRZThFX192UWxHWjdYcFNFY0FXTUVk?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "CNBC International",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNlRHSUVDaEpXWngwMDNjM2V6VFZLYWxySUpvXzFoMC1IZFBvWk00am1sQW1ZV08yMTZYV0t5OEJvSDZkR2Fna3A0WWdoMG5KdHk1VmVXcWl5cUNQbm5vQWpHWVgwclU5bDZKWmtKX1Q3ZnA5NC1tYUp4MHQzTlNTeHZvS2toRUtDNWt6Nkh1ZVhIbWxsd3VhYnZKTHJhQdIBowFBVV95cUxNZlZOV3lia2lKS2tDWmIxVWFITGduNlItWVNwQXY3S1ZURWFGcWU4ZU8wS1RQLTdhRDI5UXM1ZnlTRi1CUUowdklaZ1NoVWNxYlFuYUhqSGlEWTFNQ2tOa1FmNFBwenoxa0JlcXFxZUZ3M0cyS0lGaTRzODBUVms2cUlEWjRSYTU4R0JMdnJrX05qbVBmN1VJb0pyMnVJdW1JSHYw?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Strømkø på Østlandet stopper gigantisk datasentersatsing frem til 2040",
+    "summary": "Det amerikanske investeringsselskapet Blackstone ønsker å etablere et av Norges største datasentre, men får beskjed om at nødvendig nettkapasitet ikke er på plass før etter 2040. Den lange ventetiden i strømkøen rammer ikke bare datasentre, men også annen kraftkrevende industri i Sør-Norge. Mangelen på overføringskapasitet i strømnettet har blitt en akutt flaskehals for store industriinvesteringer.",
+    "why_it_matters": "Forsinkelser i nettet hindrer ny industriutvikling og kan føre til at store utenlandske kapitalinvesteringer innen digital infrastruktur flyttes ut av Norge.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Manglende nettkapasitet tvinger utenlandske og norske investorer til å skrinlegge eller utsette prosjekter, noe som kan hemme veksten i nye norske teknologiarbeidsplasser."
+     },
+     {
+      "area": "Energi og råvarer",
+      "effect": "Den strenge kødannelsen på Østlandet viser at investeringstakten i regionalt strømnett henger etter behovet fra grønn omstilling og elektrifisering."
+     },
+     {
+      "area": "Regulering",
+      "effect": "Prioriteringen av hvem som skal tildeles tilgjengelig strøm først kan presse frem strengere politiske føringer for hvilke industriformål som anses samfunnskritiske."
+     }
+    ],
+    "sources": [
+     {
+      "name": "NRK",
+      "url": "https://www.nrk.no/artikkel/onsker-a-bygge-giga-datasenter-far-ikke-strom-for-etter-2040-1536026",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Houthi-angrep mot Saudi-Arabia fornyer spenningen i oljemarkedet",
+    "summary": "Yemenittiske Houthi-opprørere har tatt på seg ansvaret for angrep på kraftstasjoner i Jazan-regionen i Saudi-Arabia og truer samtidig saudiske havneanlegg. Opptrappingen skjer parallelt med at det rapporteres om intensiverte kamphandlinger i regionen. Sikkerhetssituasjonen rundt Rødehavet og viktige saudiske forsyningsknutepunkter fortsetter dermed å skape forstyrrelser for internasjonal sjøtransport.",
+    "why_it_matters": "Nye trusler mot saudiarabisk infrastruktur øker risikopremien i oljeprisen og kan påvirke globale råvaremarkeder direkte.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Vedvarende trusler mot saudisk infrastruktur kan løfte den geopolitiske risikopremien på råolje og bidra til økt volatilitet for nordsjøolje."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "Et eventuelt oppsving i oljeprisen som følge av forsyningsfrykt vil kunne styrke Norges petroleumsinntekter og gi økt tilførsel til Oljefondet."
+     },
+     {
+      "area": "Handel",
+      "effect": "Uro rundt saudiske havner og maritime ruter kan tvinge rederier over på lengre omveier, noe som hever globale fraktrater og forsinker leveranser."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Økende nettleie vekker bekymring blant forbrukere og industribedrifter",
+    "summary": "Nettleien fortsetter å øke over store deler av landet som følge av massive investeringer i det norske strømnettet, men energiministeren avviser krav om å endre finansieringsmodellen. Både forbrukerorganisasjoner og industritoppe uttrykker dyp uro for kostnadsveksten. Myndighetene fastholder at brukerne av strømnettet selv må dekke regningen for oppgraderingene.",
+    "why_it_matters": "Høyere nettleie reduserer norske husholdningers disponible inntekt og svekker den tradisjonelle konkurransefordelen norsk kraftkrevende industri har hatt.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Forbrukere",
+      "effect": "Høyere faste månedlige nettkostnader reduserer husholdningenes disponible inntekt og kan dempe privat konsum i en tid med allerede høye levekostnader."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Økte driftskostnader fra nettet kan svekke marginene til mellomstore industribedrifter som er avhengige av forutsigbare og lave energipriser for å konkurrere globalt."
+     },
+     {
+      "area": "Inflasjon",
+      "effect": "Dersom bedrifter velger å velte de økte nettkostnadene over på sluttproduktene, kan det bidra til at kjerneinflasjonen holder seg mer seiglivet enn Norges Bank anslår."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/energi-og-klima/i/Wmq77j/nettleien-oeker-noen-maa-betale?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Gjeldseksplosjon innen AI-sektoren gir hedgefond økt innflytelse i kredittmarkedet",
+    "summary": "Teknologiselskaper har tatt opp enorme mengder gjeld for å finansiere investeringer i kunstig intelligens, noe som har utløst en gjeldsbølge i kredittmarkedene. Utviklingen har åpnet døren for at hedgefond og private kredittaktører har sikret seg langt større forhandlingsmakt over selskapenes lånebetingelser. Analytikere advarer om at den høye gjeldsgraden gjør teknologisektoren sårbar dersom inntjeningen fra AI lar vente på seg.",
+    "why_it_matters": "Kredittrisiko i store teknologiforetak kan forplante seg til det globale finanssystemet og påvirke porteføljer som det norske Oljefondet.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Dersom gjeldsbetjeningen blir for krevende for AI-selskaper med svak kontantstrøm, kan det utløse korreksjoner i verdsettelsen av høyt prisede vekstselskaper."
+     },
+     {
+      "area": "Renter",
+      "effect": "Et stort tilbud av obligasjoner fra teknologisektoren kan presse opp kredittpåslagene og gjøre refinansiering dyrere for andre låntakere i bedriftsmarkedet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmFDYU52ZThZQ1NjdGdsYWFuZHRyMVE2ak9aVjJSVnI1dmlFRUV2bXNrNEVIZ2lBUVpGeEN1LUd6SGZyeklOREZ3eTBmc2RzWVV2RXdUTC1xU1FxREpUTmMyZlpQWnlvNjBTbnVmQlZ2UllmZ2FXTEFPTEJ5WjFkMk1RUlB1LXd0SkVScnZYekZtY3VhbDFNS0Z5SjcwbXpVZDZCZGVnSjZNb0Zza0JhOUdB?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Strammere privatøkonomi rammer norsk uteliv og serveringsbransje",
+    "summary": "Aktører i den norske utelivs- og serveringsbransjen melder om merkbart mer nøkterne gjester, der folk i økende grad kutter ut forretter og dyre bestillinger for å spare penger. Både privatpersoner og bedrifter holder strammere i pengeboken under julebordsesongen enn tidligere år. Utviklingen illustrerer hvordan de høye rentene og svekkede kjøpekraften nå slår direkte inn i tjenestesektoren.",
+    "why_it_matters": "Nedkjøling i utelivs- og servicebransjen er et tidlig tegn på at innstrammingene i pengepolitikken fungerer og demper den innenlandske etterspørselen.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Forbrukere",
+      "effect": "Vedvarende høye boliglånsrenter tvinger husholdningene til å prioritere faste boutgifter fremfor fritidsforbruk og restaurantbesøk."
+     },
+     {
+      "area": "Arbeidsmarked",
+      "effect": "Lavere omsetning i serveringsbransjen kan føre til bemanningskutt og redusert behov for sesongarbeidere utover vinteren."
+     },
+     {
+      "area": "Renter",
+      "effect": "Tydeligere tegn til fallende aktivitet i tjenestesektoren gir Norges Bank ytterligere argumenter for at pengepolitikken virker tilstrekkelig innstrammende."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/naeringsliv/i/Pvyde6/folk-dropper-forretten?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "Romania anklager Russland for droneangrep mot tre lasteskip i Svartehavet",
+    "summary": "Romanias president retter direkte anklager mot Russland etter at tre sivile lasteskip ble rammet av droneangrep i romansk territorialfarvann i Svartehavet. Hendelsen har skapt sterk bekymring i NATO ettersom angrepene fant sted i et medlemslands havområde.",
+    "why_it_matters": "Angrepene representerer en alvorlig eskalering nær NATOs grenser og øker risikoen for direkte konfrontasjoner i Svartehavet.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Angrepene i NATO-farvann kan føre til skjerpet maritim overvåking og økt militær beredskap langs alliansens østflanke."
+     }
+    ],
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     },
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Omfattende politioppbud og massearrestasjoner under levekostnadsprotester i Frankrike",
+    "summary": "Franske myndigheter utplasserte 70 000 politifolk og arresterte hundrevis av demonstranter etter at mindre folkemengder trosset demonstrasjonsforbud før jul. Protestene er rettet mot høye levekostnader og fallende reallønninger, men det massive sikkerhetsoppbudet hindret gjentakelse av tidligere plyndringsbølger.",
+    "why_it_matters": "Uroen reflekterer en dyp sosial og politisk misnøye med prisvekst og offentlige innstramminger i en av EUs ledende økonomier.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Sikkerhetstiltakene og protestene kan legge en demper på den viktige julehandelen for detaljhandelsbutikker i sentrale franske bykjerner."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Dødelige sammenstøt i Bangladesh etter protester for avsatt statsminister",
+    "summary": "Minst seks personer har mistet livet og over 50 er skadet etter at tilhengere av den avsatte statsministeren Sheikh Hasina støtte sammen med sikkerhetsstyrker i Bangladesh. Demonstrantene blokkerte store motorveier og krevde at Hasina får returnere fra sitt eksil i India, noe som førte til voldelige sammenstøt.",
+    "why_it_matters": "Vedvarende politisk ustabilitet i Bangladesh truer landets skjøre overgangsregjering og skaper usikkerhet for internasjonal handel og tekstilproduksjon.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Handel",
+      "effect": "Blokkerte transportårer og uro i byene kan forstyrre produksjon og eksport fra landets store klesindustri som forsyner vestlige markeder."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-19-08",
   "hour": 8,
   "date": "2026-12-19",
@@ -1320,284 +1654,6 @@
      {
       "name": "Associated Press",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-12-16-20",
-  "hour": 20,
-  "date": "2026-12-16",
-  "generated": "16.12.2026 09:55",
-  "market_checked": "16.12.2026 09:55",
-  "markets": [
-   {
-    "name": "Brent-olje",
-    "symbol": "BZ=F",
-    "unit": "USD/fat",
-    "value": 82.37,
-    "change_pct": 0.060738581146768666,
-    "timestamp": "16.12 kl. 09:45",
-    "previous_missing": false,
-    "status": "Siste handel"
-   },
-   {
-    "name": "Oslo Børs (OSEBX)",
-    "symbol": "^OSEBX",
-    "unit": "indekspoeng",
-    "value": 2052.84,
-    "change_pct": -0.6754402941745674,
-    "timestamp": "09:55 CET",
-    "previous_missing": false,
-    "status": "Siste handel"
-   },
-   {
-    "name": "S&P 500",
-    "symbol": "^GSPC",
-    "unit": "indekspoeng",
-    "value": 6893.46,
-    "change_pct": 0.0,
-    "timestamp": "15.12 kl. 22:34",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Nasdaq Composite",
-    "symbol": "^IXIC",
-    "unit": "indekspoeng",
-    "value": 23106.428,
-    "change_pct": 0.0,
-    "timestamp": "15.12 kl. 23:15",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Dow Jones",
-    "symbol": "^DJI",
-    "unit": "indekspoeng",
-    "value": 47713.51,
-    "change_pct": 0.0,
-    "timestamp": "15.12 kl. 22:35",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "STOXX Europe 600",
-    "symbol": "^STOXX",
-    "unit": "indekspoeng",
-    "value": 630.88,
-    "change_pct": -0.6034251863055617,
-    "timestamp": "16.12 kl. 09:41",
-    "previous_missing": false,
-    "status": "Siste handel"
-   },
-   {
-    "name": "Nikkei 225",
-    "symbol": "^N225",
-    "unit": "indekspoeng",
-    "value": 58033.11,
-    "change_pct": 0.9538698765134024,
-    "timestamp": "16.12 kl. 07:45",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Hang Seng",
-    "symbol": "^HSI",
-    "unit": "indekspoeng",
-    "value": 21956.81,
-    "change_pct": 0.5116033151675081,
-    "timestamp": "16.12 kl. 09:08",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   }
-  ],
-  "overview": "Verdensøkonomien preges av vedvarende inflasjonstrykk og sentralbanker som forsøker å balansere rentenivået, samtidig som handelsspenninger og valutasvingninger skaper usikkerhet i markedene. Her i Norge rammer det svake kroneforholdet og et tøft boligmarked husholdninger og næringsliv hardt.",
-  "stories": [
-   {
-    "title": "Årets svakeste krone mot dollar",
-    "summary": "Den norske kronen har svekket seg kraftig og har nå nådd årets svakeste nivå mot amerikanske dollar, til tross for at den for få uker siden var styrket med ni prosent for året.",
-    "why_it_matters": "En svak krone øker kostnadene på importvarer og bidra til importert inflasjon i Norge.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Kronekurs",
-      "effect": "En vedvarende svak kronekurs kan gjøre importerte varer og tjenester betydelig dyrere for norske forbrukere, noe som øker det generelle prispresset i økonomien."
-     },
-     {
-      "area": "Energi og råvarer",
-      "effect": "Internasjonale råvarer handles i dollar, noe som betyr at svakere kroneverdi driver opp de lokale kostnadene for foretak som er avhengige av utenlandske innsatsfaktorer."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Eksportrettede bedrifter med inntekter i utenlandsk valuta kan oppleve forbedrede konkurransevilkår, men fordelen motvirkes ofte av dyrere import og høyere finansieringskostnader."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/norsk-oekonomi/i/M51LpR/aarets-svakeste-krone-mot-dollar?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Storbritannia: Inflasjonen uendret på 3,6 prosent",
-    "summary": "Inflasjonen i Storbritannia holdt seg uendret på 3,6 prosent i november, stikk i strid med forventningene om videre oppgang tross vedvarende press fra drivstoff og energi.",
-    "why_it_matters": "Dette gir sentralbanken et vanskelig dilemma før de skal avgjøre om renten skal heves ytterligere.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Renter",
-      "effect": "Uendret inflasjon på et relativt høyt nivå kan tvinge sentralbanken til å opprettholde et strammere pengepolitisk regime for å få prisveksten ned mot målet."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Høye priser over tid svekker realdisponibel inntekt og kjøpekraft for britiske husholdninger, noe som kan dempe den samlede økonomiske veksten."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Forventninger om at rentene kan forbli høye over lengre tid kan tynge verdsettelsen av rentefølsomme aksjer og selskaper med store låneopptak."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Financial Times",
-      "url": "https://www.ft.com/content/example1",
-      "paywall": true
-     },
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Sveriges sentralbank holder renten i ro",
-    "summary": "Svenske Riksbanken velger å holde styringsrenten uendret, bare dagen før Norges Bank skal legge fram sin egen rentebeslutning.",
-    "why_it_matters": "Beslutningen gir en pekepinn på den nordiske renteutviklingen og presset i de skandinaviske økonomiene.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Renter",
-      "effect": "Avventende sentralbanker i Norden kan signalisere at rentetoppen er nådd, noe som kan gi så尔t tiltrengt avlastning for belånte husholdninger."
-     },
-     {
-      "area": "Kronekurs",
-      "effect": "Dersom Norges Bank velger en annen rentebane enn nabolandene, kan det skape kortsiktige svingninger i kroneforholdet mellom SEK og NOK."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/internasjonal-oekonomi/i/qORPxw/sveriges-sentralbank-holder-renten-i-ro?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Trumps signal om chip-eksport til Kina",
-    "summary": "Ifølge nyhetsbyrået Xinhua har Donald Trump uttalt til Kinas president Xi Jinping at USA er villige til å tillate større eksport av avanserte brikker til Kina.",
-    "why_it_matters": "Dette kan dempe den langvarige teknologikrigen og åpne opp for mer stabil handel mellom stormaktene.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Teknologiselskaper som er avhengige av global forsyningskjede for halvledere, kan oppleve redusert regulatorisk risiko og mer forutsigbare rammevilkår."
-     },
-     {
-      "area": "Geopolitikk",
-      "effect": "En oppmykning i handelsrestriksjoner kan redusere spenningsnivået mellom USA og Kina, noe som gagne den globale verdenshandelen."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Redusert politisk risiko knyttet til eksportkontroll kan løfte sentimentet og aksjekursene til ledende produsenter within teknologi og halvledere."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TNmpfYXR4d0hFeHdPS2lXSVZxM2FlcDE0WmRrUGRfRWJwVXcwVDZrdEJNbnFwY0N2dVF3TThzRFBPaTlTdUFXVXF5OERjQ21NblhId3BEV2JsdFF4UTVmUy1pQ2RhSF9aczFqX2U4aUPSAXZBVV95cUxNNFNlSk5MVzVlTkFyT2c0dVRLQkVLbE83ZnJxLWc1RnRQbmZaLTY0ZFBvb3NYNGMweDloOWZJQnV0dFhIcnpqeUtwSl84LTlWZEpIUHp2MzBLc0JXSGtHTFFsWXpTWTBkeGRSd1RiY0pOQndPeWxR?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Financial Times",
-      "url": "https://www.ft.com/content/example2",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Indonesias sentralbank hever renten",
-    "summary": "For å forsvare valutaen mot historiske bunnivåer velger Indoneisas sentralbank å heve styringsrenten ytterligere til 6,25 prosent.",
-    "why_it_matters": "Dette viser det enorme presset fremvoksende markeder opplever som følge av en sterk amerikansk dollar.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Renter",
-      "effect": "Høyere rente og strammere pengepolitikk kan bremse landets økonomiske vekst og redusere innenlandsk etterspørsel etter importerte varer."
-     },
-     {
-      "area": "Kronekurs",
-      "effect": "Strakstiltak for å verne lokal valuta mot kapitalflukt illustrerer sårbarheten i globale finansmarkeder når dollaren styrker seg."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Økte lånekostnader for indonesiske forbrukere og bedrifter kan føre til økt andel mislighold og strammere privatøkonomi."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/example",
-      "paywall": true
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/markets/asia/example",
-      "paywall": false
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "Siktet ICE-agent fengslet for drap i Minneapolis",
-    "summary": "En amerikansk immigrasjonsoffiser har blitt siktet for drap etter å ha skutt Alex Pretti i Minneapolis, en hendelse som har vakt sterke nasjonale reaksjoner i USA.",
-    "why_it_matters": "Saken kaster lys over konsekvensene av hardhendte føderale operasjoner og behandlingen av immigrasjonspolitikk under administrasjonen.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Samfunn og sikkerhet",
-      "effect": "Hendelsen forsterker debatten om politivold og ansvarsforhold for føderale etater i USA."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Storbritannia vurderer ny finansieringsmodell for BBC",
-    "summary": "Den britiske statsministeren har lagt frem en ny finansieringsplan for allmennkringkasteren BBC som kutter i den tradisjonelle kringkastingsavgiften.",
-    "why_it_matters": "Endringen reiser viktige spørsmål om fremtiden for uavhengig journalistikk og finansieringen av offentlig media i Europa.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Mediepolitikk",
-      "effect": "Lavere offentlig finansiering kan tvinge BBC til å gjøre strukturelle kutt i sitt journalistiske tilbud."
-     }
-    ],
-    "sources": [
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
       "paywall": false
      }
     ]
