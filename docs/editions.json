@@ -1,5 +1,294 @@
 [
  {
+  "id": "2026-12-22-08",
+  "hour": 8,
+  "date": "2026-12-22",
+  "generated": "22.12.2026 15:41",
+  "market_checked": "22.12.2026 15:41",
+  "markets": [
+   {
+    "name": "Brent-olje",
+    "symbol": "BZ=F",
+    "unit": "USD/fat",
+    "value": 90.8,
+    "change_pct": 3.4168564920273425,
+    "timestamp": "22.12 kl. 15:47",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "Oslo Børs (OSEBX)",
+    "symbol": "^OSEBX",
+    "unit": "indekspoeng",
+    "value": 2141.86,
+    "change_pct": 1.8274999762291966,
+    "timestamp": "15:56 CET",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "S&P 500",
+    "symbol": "^GSPC",
+    "unit": "indekspoeng",
+    "value": 7305.48,
+    "change_pct": 0.056838959477234496,
+    "timestamp": "22.12 kl. 15:57",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "symbol": "^IXIC",
+    "unit": "indekspoeng",
+    "value": 24708.094,
+    "change_pct": -0.723580430549764,
+    "timestamp": "22.12 kl. 15:57",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "Dow Jones",
+    "symbol": "^DJI",
+    "unit": "indekspoeng",
+    "value": 49781.55,
+    "change_pct": 0.4173909114399965,
+    "timestamp": "22.12 kl. 15:57",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "STOXX Europe 600",
+    "symbol": "^STOXX",
+    "unit": "indekspoeng",
+    "value": 650.36,
+    "change_pct": 1.0299349105991729,
+    "timestamp": "22.12 kl. 15:42",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "Nikkei 225",
+    "symbol": "^N225",
+    "unit": "indekspoeng",
+    "value": 61013.6,
+    "change_pct": 0.8783554210443301,
+    "timestamp": "22.12 kl. 07:45",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Hang Seng",
+    "symbol": "^HSI",
+    "unit": "indekspoeng",
+    "value": 22230.68,
+    "change_pct": 1.0180563684415223,
+    "timestamp": "22.12 kl. 09:08",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   }
+  ],
+  "overview": "Verdensøkonomien preges av økt spenning rundt amerikanske eksportrestriksjoner på teknologi og halvledere, noe som skaper uro i globale markeder. Samtidig viser tall fra Norge at boligmarkedet beveger seg mot mer moderate vekstutsikter inn mot det nye året.",
+  "stories": [
+   {
+    "title": "Nye amerikanske eksportrestriksjoner utløser børsuro for teknologi",
+    "summary": "Kina kaller inn sine brikkeprodusenter på teppet etter at USA har vedtatt nye og strengere eksportrestriksjoner for kunstig intelligens og databrikker. USAs grep skaper markant fall i teknologiaksjer og bred børsuro i Asia, samtidig som EU uttrykker misnøye og bekymring for at handelsfreden trues.",
+    "why_it_matters": "Saken rammer globale verdikjeder for avansert teknologi og kan endre betingelsene for selskaper som Nvidia og bredere tech-investeringer som på sikt påvirker internasjonale markeder.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Skjerpede eksportrestriksjoner kan ramme inntjeningen til toneangivende teknologiselskaper og presse ned verdsettelsen i globale vekstmarkeder."
+     },
+     {
+      "area": "Handel",
+      "effect": "Fornyet handelskonflikt mellom USA og Kina kan forstyrre den globale forsyningskjeden for halvledere og føre til fragmenterte markeder."
+     },
+     {
+      "area": "Geopolitikk",
+      "effect": "Økt proteksjonisme tvinger europeiske myndigheter til å posisjonere seg, noe som kan føre til gjensidige handelstiltak og økt regulatorisk risiko."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRVd6cWwwN3otdTJBdlh1dGFVckJ4R3BxYTI3QXFLanVJbXdnX05obUNwTF9OTGMyTWlOZnhVak5TRUMwREI2a2xtRFBGNUJBbEJaSVpCTUdZcDhmTnRjTnBhX0hYNjFHck9keWFtYmpyN3hLUGhNelRjS0NEMGhUbndnZ2I?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVUtRFVVN3g3RGlzWjVUMlBsdmF4dUhOX1hPbERmUFZ0Vk9ObVVnOWliYXVsUFVHMjI4U0Q1MzduUUlsd1lrSmgxQUtjZV9wSXJtNzlVRHF0ZE4yak05V2g1OVRSSnl1bThHMm15QTFNQ3J0S3VSTzd4dlFxY2ZFVVFBUllzelVDRWZaY1NUdjR1U1p2LUpqVzgxVGN0ZnhsZWdfNkg3NHk3S1BjYVgzTA?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVR2eXhCeGx4WnNGdVh5dTVPSmVMaVUzck9TM3lsRjFCcWdMSTNIOEdIUlkyY0xnS19UR2FYbmxTZHg3TlFMbUR1Z2FjcE8wUDQ5eHBDQW9QOWdBd1FjNXZIaGRvMm1uaWZKZDY2OTdpbmREOHItWG1ySzFiYmVfaUdabG1odFAxN1ZESjFQTnNNanhfQ2k0ZG00U3BwOTJqRXIyTGZ6S0lHUTNLVXd6emJwN3o?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Eiendom Norge: Venter moderat boligprisvekst i 2027",
+    "summary": "Eiendom Norge spår en beskjeden oppgang i de norske boligprisene på om lag to prosent gjennom det kommende året. Organisasjonen peker på at det fortsatt er lav fart i markedet som følge av tidligere tiders rentehevinger og stramme utlånsforskrifter.",
+    "why_it_matters": "Et tregt boligmarked påvirker husholdningenes formuesutvikling, byggebransjens aktivitetsnivå og den samlede innenlandske etterspørselen i norsk økonomi.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Bolig",
+      "effect": "Lavere prisvekst gir kjøpere bedre tid og reduserer presset på nyetablerte husholdninger, men kan samtidig svekke nyboligbyggingen ytterligere."
+     },
+     {
+      "area": "Forbrukere",
+      "effect": "Moderat boligprisvekst begrenser veksten i husholdningenes boligformue, noe som kan dempe den fremtidige private konsumveksten."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/naeringsliv/i/EbwXXA/eiendom-norge-tror-boligprisene-vil-stige-med-2-prosent-i-2027?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Kina opplever rekordlave obligasjonsrenter og stagnasjonsfrykt",
+    "summary": "Kinesiske statsobligasjonsrenter faller til historisk lave nivåer ettersom husholdninger sparer fremfor å bruke penger, og næringslivet vegrer seg mot å låne. Utviklingen vekker dyp bekymring for en vedvarende japansk-lignende økonomisk stagnasjon.",
+    "why_it_matters": "Svak etterspørsel i verdens nest største økonomi kan ramme globale råvarepriser og redusere eksportmulighetene for industriland, inkludert Norge.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Vedvarende kinesisk svakhet kan dempe den globale etterspørselen etter olje, metaller og andre industriråvarer."
+     },
+     {
+      "area": "Renter",
+      "effect": "Lave avkastningskrav i Kina reflekterer svak kapitalflyt til realøkonomien, noe som tvinger fram bredere pengepolitiske lettelser."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC International",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Kraftig oppgang i oljeprisen på én uke",
+    "summary": "Oljeprisen har steget med rundt ti dollar i løpet av den siste uken, drevet av strammere markedsbalanse og forsyningsbekymringer. Samtidig dempes det europeiske gassmarkedet av mildere værforhold.",
+    "why_it_matters": "Høyere oljepris styrker de norske eksportinntektene og statens kontantstrøm gjennom Oljefondet, men kan også bidra til å holde den globale inflasjonen oppe.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Offentlige finanser",
+      "effect": "Høyere petroleumspriser øker statens nettokontantstrøm og gir handlingsrom i statsbudsjettet, selv om avhengigheten av fossile inntekter består."
+     },
+     {
+      "area": "Kronekurs",
+      "effect": "Sterkere oljeinntekter kan understøtte den norske kronen gjennom bedrede bytteforhold mot utlandet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/energi-og-klima/i/R1ynE8/oljeprisen-opp-10-dollar-paa-en-uke?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Kina kaller inn brikkeprodusenter etter amerikanske sanksjoner",
+    "summary": "Som svar på Washingtons nye eksportrestriksjoner har kinesiske myndigheter innkalt landets ledende brikkeprodusenter for å vurdere mottiltak. Situasjonen truer den nylige handelsvåpenhvilen mellom stormaktene.",
+    "why_it_matters": "Økt teknologisk konflikt kan føre til brutte forsyningskjeder og høyere kostnader for produsenter som er avhengige av globale halvledere.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Forverrede relasjoner mellom USA og Kina øker risikoen for proteksjonistiske mottiltak og langvarig splittelse i teknologiindustrien."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Teknologibedrifter må raskt omstille sine forsyningskjeder for å unngå å bli rammet av fremtidige sanksjonsrunder."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVR2eXhCeGx4WnNGdVh5dTVPSmVMaVUzck9TM3lsRjFCcWdMSTNIOEdIUlkyY0xnS19UR2FYbmxTZHg3TlFMbUR1Z2FjcE8wUDQ5eHBDQW9QOWdBd1FjNXZIaGRvMm1uaWZKZDY2OTdpbmREOHItWG1ySzFiYmVfaUdabG1odFAxN1ZESjFQTnNNanhfQ2k0ZG00U3BwOTJqRXIyTGZ6S0lHUTNLVXd6emJwN3o?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Musk og SpaceX donerer aksjer for milliarder til barnefond",
+    "summary": "Elon Musk og SpaceX har overført aksjer til en verdi av om lag 28 milliarder kroner til spesifikke barnekontoer knyttet til politiske initiativ i USA. Over ni millioner barn skal ha mottatt aksjegaver gjennom ordningen.",
+    "why_it_matters": "Gaven representerer en av de største private enkeltformuesoverføringene til veldedige eller politiske formål i ny tid og reiser spørsmål om maktkonsentrasjon.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Store overføringer av unoterte og noterte aksjer kan skape midlertidig oppmerksomhet rundt eierstrukturer og verdsettelsen av involverte selskaper."
+     },
+     {
+      "area": "Forbrukere",
+      "effect": "Mottakere av slike midler kan få styrket sin fremtidige finansielle situasjon, noe som indirekte påvirker langsiktig sparing og formuesfordeling."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/boers-og-finans/i/PvyX7X/spacex-og-musk-har-gitt-bort-aksjer-for-28-milliarder-kroner?utm_medium=rss",
+      "paywall": true
+     },
+     {
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOU8xS3NNOGhsS19uVFJGM196bHlIUGtfd0t6b0laWFNMYUFoYU14UFBmZDZGMDhIYWN0UUxPNElfOERtRGJ2dUp2MHcxbGx4Qk9Wc0hmcXRIVWNxeUV6Yk9yNHE1X2RuV3JMcFNRLXJiVEVGbFZHU0U4RlZBWTlkM0pwREo?oc=5",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "Frankie Valli, frontfigur i The Four Seasons, er død",
+    "summary": "Den legendariske sangeren Frankie Valli, kjent for sin særpregede falsett og hits som spredte seg over flere tiår, har døydd 92 år gammel. Han inspirerte også den populære musikalen 'Jersey Boys'.",
+    "why_it_matters": "Han etterlater seg en bauta i moderne popmusikk og populærkultur som har preget flere generasjoner.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Kulturliv",
+      "effect": "Musikkverdenen mister en av sine mest toneangivende stemmer fra det 20. århundre, noe som markerer slutten på en hel æra innen popmusikk."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Dødstallet etter eksplosjon i serbisk fabrikk stiger",
+    "summary": "Minst 20 mennesker har mistet livet i den kraftige eksplosjonen ved en serbisk eksplosivfabrikk. Russiske myndigheter har avviser enhver involvering i hendelsen.",
+    "why_it_matters": "Tragedien rammer lokalsamfunnet hardt og skaper sikkerhetspolitiske spenninger i regionen.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Sikkerhet",
+      "effect": "Hendelsen fører til skjerpede sikkerhetskontroller ved industrielle anlegg i Øst-Europa og øker den geopolitiske mistenksomheten."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JfTWZQQm0xNWJxbERBOUtwUWkzc2RrYUNoNkVJTjRyTldmWWhmSmpGNGRDb3NyWFdiWE8yaTBlRUE3cDFvWmlqMHNaRzRPWU9CeDQ1YXRUZDJzMFFNUWVNVzhNTXh5UE5lQlFXQWtPRlg3SkFobFlCYzZmWVhRMmp6SG9RODQ?oc=5",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-20-20",
   "hour": 20,
   "date": "2026-12-20",
@@ -1385,358 +1674,6 @@
      {
       "name": "The Guardian",
       "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-12-18-20",
-  "hour": 20,
-  "date": "2026-12-18",
-  "generated": "18.12.2026 23:38",
-  "market_checked": "18.12.2026 23:38",
-  "markets": [
-   {
-    "name": "Brent-olje",
-    "symbol": "BZ=F",
-    "unit": "USD/fat",
-    "value": 88.23,
-    "change_pct": 0.9727626459144156,
-    "timestamp": "18.12 kl. 22:59",
-    "previous_missing": false,
-    "status": "Siste handel"
-   },
-   {
-    "name": "Oslo Børs (OSEBX)",
-    "symbol": "^OSEBX",
-    "unit": "indekspoeng",
-    "value": 2103.42,
-    "change_pct": 0.7211400333275941,
-    "timestamp": "18:15 CET",
-    "previous_missing": false,
-    "status": "Siste handel"
-   },
-   {
-    "name": "S&P 500",
-    "symbol": "^GSPC",
-    "unit": "indekspoeng",
-    "value": 7301.33,
-    "change_pct": 1.455270544423759,
-    "timestamp": "18.12 kl. 22:40",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Nasdaq Composite",
-    "symbol": "^IXIC",
-    "unit": "indekspoeng",
-    "value": 24888.18,
-    "change_pct": 1.9164644841216605,
-    "timestamp": "18.12 kl. 23:15",
-    "previous_missing": false,
-    "status": "Siste handel"
-   },
-   {
-    "name": "Dow Jones",
-    "symbol": "^DJI",
-    "unit": "indekspoeng",
-    "value": 49574.63,
-    "change_pct": 1.226860326717616,
-    "timestamp": "18.12 kl. 22:40",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "STOXX Europe 600",
-    "symbol": "^STOXX",
-    "unit": "indekspoeng",
-    "value": 643.73,
-    "change_pct": 0.6189724432217991,
-    "timestamp": "18.12 kl. 18:00",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Nikkei 225",
-    "symbol": "^N225",
-    "unit": "indekspoeng",
-    "value": 60482.35,
-    "change_pct": 0.0,
-    "timestamp": "18.12 kl. 07:45",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Hang Seng",
-    "symbol": "^HSI",
-    "unit": "indekspoeng",
-    "value": 22006.64,
-    "change_pct": 0.0,
-    "timestamp": "18.12 kl. 09:09",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   }
-  ],
-  "overview": "Internasjonale markeder preges av store teknologibevegelser og nye sanksjonssaker mot storbanker, mens debatten om politisk styring av Oljefondet tilspisser seg her hjemme. Samtidig skaper fornyet geopolitisk spenning og skipsangrep i Midtøsten ringvirkninger for både råvarer, shipping og internasjonale forsyningslinjer.",
-  "stories": [
-   {
-    "title": "Etikkrådet advarer mot økt politisk press på Oljefondet",
-    "summary": "Etikkrådet for Statens pensjonsfond utland retter krass kritikk mot foreslåtte endringer og frykter at lukkede vurderinger vil svekke fondets troverdighet. Rådet mener økt politisering kan skape betydelige problemer for forvaltningen og svekke tilliten hos internasjonale aktører.",
-    "why_it_matters": "Oljefondets uavhengighet og etiske rammeverk er avgjørende for fondets internasjonale legitimitet og Norges finansielle omdømme.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Offentlige finanser",
-      "effect": "Dersom fondets etiske rammeverk oppfattes som politisk styrt, kan det svekke Norges troverdighet som en langsiktig og finansiell kapitalforvalter globalt."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Uklare eller hyppig endrede etiske retningslinjer kan skape usikkerhet blant internasjonale samarbeidspartnere og begrense fondets tilgang til attraktive investeringsmuligheter."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/JnE6J4/etikkraadet-med-krass-kritikk-frykter-oekt-politisk-press?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "Dagens Næringsliv",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOc0ROeVhUVWpSVENNQ2ZaOGduLXNpeEx1S01uY0lDN0h0dnRZMml2MU4tT0E0ZFY3cVlENURJdTFreWsyVzZBcENDS05tQjlzNTh3aUFJMkI0ZWgzMXN6TGJzRnJpRmF3MGtRMW9YR3ZPYnhLRWp3Z2s2aTd3dFNHZjh3dXhsRnFuR2gxbkNrc3l1V09HamcwOGs2VlFLOVVwUk1NcHFvTG90M1JhQlAxY3MtTjVsT3dVZnBXclh1aXpJYXpKeWVNZjljMnhNbERmbXdualM0OF9lQQ?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Anthropic passerer 2 billioner dollar i markedsverdi",
-    "summary": "KI-selskapet Anthropic steg 12 prosent og nådde en markedsverdi på over 2000 milliarder dollar for aller første gang. Investorene fortsetter å prise inn massiv inntektsvekst og økt selskapsadopsjon av avanserte generative modeller.",
-    "why_it_matters": "Den voldsomme verdsettelsen bekrefter at kunstig intelligens forblir den fremste vekstdriveren i det globale aksjemarkedet.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Høyere prising av ledende KI-utviklere kan bidra til å løfte hele teknologisektoren og øke Oljefondets avkastning i amerikanske teknologiaksjer."
-     },
-     {
-      "area": "Konkurranse",
-      "effect": "Anthropics økende kapitaltilgang kan tvinge etablerte teknologigiganter som Microsoft og Google til ytterligere milliardinvesteringer for å forsvare markedsandeler."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Nvidia stiger markant etter politiske avklaringer rundt ledelsen",
-    "summary": "Nvidia-aksjen hoppet nesten 12 prosent etter signaler fra påtroppende handelsminister Howard Lutnick om at toppsjef Jensen Huang neppe vil bli straffeforfulgt. Samtidig har selskapets styre vært i tett dialog med myndighetene om veien videre etter nylig uro rundt toppledelsen.",
-    "why_it_matters": "Nvidia er verdens viktigste leverandør av maskinvare for KI, og regulatorisk eller ledelsesmessig uro påvirker hele verdikjeden.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Redusert juridisk usikkerhet kan gjenopprette risikoviljen i halvledersektoren og dempe nedsiderisikoen for de bredere amerikanske aksjeindeksene."
-     },
-     {
-      "area": "Regulering",
-      "effect": "Tett dialog mellom teknologiledere og amerikanske myndigheter kan bane vei for mer forutsigbare rammebetingelser for eksportkontroll og brikkesalg."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ1hyTGRfSmFfejdWR0pMaVpUX2xrdjhRMW5xZDBGYTVwby1iUHZHOGpCWEY4X3EwX2tBeExmZmh5SUo4UGdSMS1ydThyQkpJNVhGN3g0UkdtUDRRRWJ3Mjd0RXBfNU9aeWhrYWJhSmVldER0bnlQek4wUVlNOTZxenhGc0tJNWV0eWdzZDZ3Z21fempkX0pnZDdMd1lSQkVSTFhnMVVDUmVnRTZya28tR3RFZVhUanpZSlNr?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/qORQKm/nvidia-snakket-med-trumps-menn-dagen-etter-huang-oppsigelse?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Citigroup etterforskes for russisk sanksjonsomgåelse på 1 milliard dollar",
-    "summary": "Amerikanske myndigheter avdekker at ansatte i Citigroup skal ha presset banken til å ta inn en klient knyttet til en sanksjonert russisk bank i en transaksjon verdt 1 milliard dollar. Skandalen setter nytt søkelys på svikt i interne kontroller i amerikansk finanssektor.",
-    "why_it_matters": "Strengere sanksjonshåndhevelse mot storbanker øker compliance-kostnadene og compliancerisikoen i det internasjonale betalingssystemet.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Regulering",
-      "effect": "Amerikanske tilsynsmyndigheter kan innføre strengere revisjonskrav og høyere bøter mot internasjonale banker som svikter i etterlevelsen av sanksjonsregelverket."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Globale finansinstitusjoner vil trolig stramme inn sine rutiner for kundekontroll, noe som kan forsinke legitime grensekryssende betalinger for internasjonale selskaper."
-     }
-    ],
-    "sources": [
-     {
-      "name": "The Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWVkZ1doTXpPN0VHdGdncWI5LVZ5anFzdzcyQk05bWRfWWFRd3U3TmExR1FmcHlpYnJyYng2UnVTaVNfWnplYzA3X3RfdWRScUxvTzg3UlZ0djdwOHdUWEZ4bnpNcXg0cXcwM2lIV3hVTE9pVWZQMWVBekdxMkExd04zNjhoUDJwX2h3ellWMVpZNmVYNzJBb3Y3QVdGZkt0c0FDclJlTGdlMjF4SDZQV0h1Vi1pb0JiN2doYg?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLVRYMjRuSXRBLXFubjVxak9mNmh5bGNNR3puZUQ3ZVFwbjdibXVLTlRzQ29qNVlLQ05Mb04xb0dlTUVidjNFQUVrZTZRNXFMNXN6VWs5WU1QbXRrZm16MzBidy1NbF96b25hLXo0VVNWQXgyczhaLXBPMDNKYWVHeGtURkI?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Block Inc. ilagt bot på nesten 1 milliard dollar for hvitvaskingsbrudd",
-    "summary": "Betalingsselskapet Block, som står bak Cash App, er ilagt en kjempebot for forsettlig å ha ignorert retningslinjer mot hvitvasking. Tilsynsmyndighetene slår hardt ned på manglende overvåking av mistenkelige transaksjoner i fintech-sektoren.",
-    "why_it_matters": "Avgjørelsen markerer et vendepunkt mot fintech-bransjens tradisjonelt mer lettvinte tilnærming til compliance og finansiell kontroll.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Fintech-selskaper må trolig allokere betydelig mer kapital til etterlevelse og overvåking, noe som vil presse marginene og bremse produktutrullingen."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Brukere av digitale lommebøker kan oppleve strengere verifiseringskrav og hyppigere sperring av overføringer dersom aktørene innfører mer restriktive rutiner."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY2swR1pzcEZRQmg3MjJCY292SVJ3MnVLaW9TSU8tNENtU0tCY08teHB6OUVqSWJJVUF0VGJpdjdqVGU2UzY0MTRJSC1KRDM0Z0FUS3FKc0g0cDROM1psTUZuLWI0Tms0TnplZE1HM2lsNkhKT1Z6TjNTbl9xZUxuc3ZOaktKQXltcU9WVWhRdWY5MWh6XzhsQnpLcDd5Z25MUWVodDh1MTJsWjFyVVBVbQ?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Uro i Midtøsten og skipsangrep preger shipping og Oslo Børs",
-    "summary": "Oslo Børs opplevde solid oppgang drevet av shipping- og energiaksjer som følge av et rekordhøyt antall skipsangrep i Midtøsten. Tyskland og allierte nasjoner krever nå felles tiltak for å sikre fri navigasjon i strategiske maritime flaskehalser som Hormuzstredet og Bab el-Mandeb.",
-    "why_it_matters": "Økt krigsrisiko i sentrale sjøfartsårer hever fraktrater og energipriser, noe som direkte gagner norsk eksport og børsnotert tonnasje.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Energi og råvarer",
-      "effect": "Trusler mot skipsfarten i viktige sund kan løfte risikopremien på råolje og gi økte inntekter til norske olje- og gassprodusenter."
-     },
-     {
-      "area": "Handel",
-      "effect": "Omruting av skip rundt Afrika forlenger seilingstiden betydelig og kan føre til forsinkelser og høyere fraktkostnader for globale importører."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Finansavisen",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNlVianN2UWY2R29mc1FIZHU3LUJUODl0X21kSW1zRFBLTU5OUkluYUFaeXhWSHpIT3VMUUV4b19ZTjI0ZVppMGRBVGJuX0YzV1hiTGZaMzNYYl9JQzRUSWFiWEM3OEZwc2RWLWR2QmYzOWVQN1J5bExsSW5mVUVZc01DRlV5Ylk0YkhJak5LUFR2V3RjNjJCWk80eG5fZkpzMWtyTXVONWJ4Tjk5RUJOTXpGcXdLY1Q0WkZDeU5XMXNOLUJWczNWbTFNQnVXMjI0ZGloZ3EyOUhQTVdqa0dLWURR?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Kongressen i USA vedtar ny femårig landbrukspakke",
-    "summary": "Det amerikanske Senatet har med tverrpolitisk flertall godkjent en omfattende ny «farm bill» som sikrer milliarder i støtte til matproduksjon, subsidier og ernæringsprogrammer. President Trump har varslet at han vil undertegne lovforslaget.",
-    "why_it_matters": "Pakken gir finansiell forutsigbarhet for amerikansk landbruk og påvirker globale forsyningskjeder og matvarepriser.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Inflasjon",
-      "effect": "Forutsigbare subsidier og støtteordninger til amerikanske storbønder kan bidra til å stabilisere råvareprisene på korn og soyafôr globalt."
-     },
-     {
-      "area": "Offentlige finanser",
-      "effect": "De enorme budsjettforpliktelsene i lovforslaget kan bidra til å øke det amerikanske budsjettunderskuddet ytterligere i de kommende årene."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeEpxejRqaC1lRVRHOXNCd1ZRdGNjMmxKTDRyYi1fSHRPQzZrSHBuSnRCUlFDV2hrWjNzaERWMWR4V2swNnJZLWR3VjRIN0ZWT0NlRzR4NS1rYVJ4ODR4eG5aOU5HeUxrbU11bWdyUHBDNkowVmhfMFBDZWhyWXBjN0ozSzNxdGxNQld1VDBBYWdXWjFweHBrNmdfTGVuYkRjMk80ZVczbVFZTnVpdjJOSW1XTFVWbGZxaF9LYUUtYw?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbEZhaHVuc1RLcE90NHlmWXF5TE01cTFJYmtoM1RjRVRiNlRBanVTUFBaSVRka2NIWlFoUmJ0RDhmbDl3UDlsM0tJSkV2dG9XOGswRU1uamd5bVd1SHMxZl9uclFhbmNiS0NzSzZEclZCS29kX0NWSDdzeHk1cGhwRmxrVGtrdmM2LW9qN0hkSDBzUW5NRzJLVld0SEU?oc=5",
-      "paywall": false
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "Luigi Mangione dømt til 35 års fengsel for toppsjefdrap",
-    "summary": "28 år gamle Luigi Mangione er dømt til 35 års fengsel etter å ha innrømmet drapet på Brian Thompson, toppsjefen i UnitedHealthcare, utenfor et hotell i New York i 2024. Saken har utløst intens offentlig oppmerksomhet og bred debatt i USA om helseforsikringssystemet.",
-    "why_it_matters": "Rettsoppgjøret setter punktum for en hendelse som rystet amerikansk næringsliv og synliggjorde den dype folkelige misnøyen med helsevesenets forretningsmodeller.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Dommen og saken har ført til skjerpede sikkerhetstiltak for næringslivsledere og fornyet politisk press mot helseforsikringsbransjen."
-     }
-    ],
-    "sources": [
-     {
-      "name": "NRK",
-      "url": "https://www.nrk.no/artikkel/luigi-mangione-domt-til-over-35-ars-fengsel-1536538",
-      "paywall": false
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Kongressen overstyrer Trumps veto mot innsyn i Epstein-filene",
-    "summary": "I en sjelden tverrpolitisk avstemning har den amerikanske Kongressen overstyrt Donald Trumps presidentveto mot en lov som krever offentliggjøring av Epstein-dokumenter. Loven trer dermed i kraft og pålegger myndighetene å frigi omfattende bevismateriale.",
-    "why_it_matters": "Avgjørelsen representerer et markant politisk nederlag for presidenten og etablerer fullt innsyn i en av tiårets mest omtalte maktmisbrukssaker.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Den tvungne frigivelsen av dokumentene kan skape betydelige politiske og juridiske rystelser for høytstående samfunnstopper internasjonalt."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     },
-     {
-      "name": "CNN",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0WkNycktUX0lCekpfQUxpRGFZaDh5NXdsS2tlYUR2VENIWlI0X29ka1FZV2VSbHZuS2E1RUxwZlNmQ0dOeHFHRF9YcXpSWGNrMmlrSE14QWNfODdBS1U3dDU0UURoSmVJNWZCbFd0WjlLdw?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "FNs sikkerhetsråd vedtar gradvis tilbaketrekking fra Libanon",
-    "summary": "FNs sikkerhetsråd har vedtatt en resolusjon som legger rammene for en faset uttrekking av fredsstyrken UNIFIL fra Sør-Libanon etter nesten femti års tilstedeværelse. Beslutningen markerer et dramatisk skifte i det internasjonale sikkerhetsengasjementet i regionen.",
-    "why_it_matters": "Tilbaketrekkingen endrer maktbalansen langs grensen mellom Israel og Libanon og skaper et nytt regionalt sikkerhetsvakuum.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Uten internasjonale fredsstyrker i buffersonen øker faren for direkte militære konfrontasjoner mellom israelske styrker og libanesiske militante grupper."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
       "paywall": false
      }
     ]
