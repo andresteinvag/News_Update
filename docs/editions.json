@@ -1,5 +1,309 @@
 [
  {
+  "id": "2026-12-26-08",
+  "hour": 8,
+  "date": "2026-12-26",
+  "generated": "26.12.2026 14:51",
+  "market_checked": "26.12.2026 14:51",
+  "markets": [
+   {
+    "name": "Brent-olje",
+    "symbol": "BZ=F",
+    "unit": "USD/fat",
+    "value": 88.22,
+    "change_pct": 0.0,
+    "timestamp": "24.12 kl. 19:43",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Oslo Børs (OSEBX)",
+    "symbol": "^OSEBX",
+    "unit": "indekspoeng",
+    "value": 2154.98,
+    "change_pct": 0.0,
+    "timestamp": "23.12 kl. 00:00",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "S&P 500",
+    "symbol": "^GSPC",
+    "unit": "indekspoeng",
+    "value": 7430.93,
+    "change_pct": 0.0,
+    "timestamp": "24.12 kl. 19:41",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "symbol": "^IXIC",
+    "unit": "indekspoeng",
+    "value": 25187.15,
+    "change_pct": 0.0,
+    "timestamp": "24.12 kl. 20:15",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Dow Jones",
+    "symbol": "^DJI",
+    "unit": "indekspoeng",
+    "value": 50539.15,
+    "change_pct": 0.0,
+    "timestamp": "24.12 kl. 19:50",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "STOXX Europe 600",
+    "symbol": "^STOXX",
+    "unit": "indekspoeng",
+    "value": 658.61,
+    "change_pct": 0.0,
+    "timestamp": "24.12 kl. 18:00",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Nikkei 225",
+    "symbol": "^N225",
+    "unit": "indekspoeng",
+    "value": 60245.04,
+    "change_pct": 0.0,
+    "timestamp": "25.12 kl. 07:45",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Hang Seng",
+    "symbol": "^HSI",
+    "unit": "indekspoeng",
+    "value": 22697.41,
+    "change_pct": 0.0,
+    "timestamp": "24.12 kl. 05:09",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   }
+  ],
+  "overview": "Nyhetsbildet i romjulen preges av geopolitisk uro med nye russiske angrep mot Ukraina og spenninger rundt USAs ambassade i Irak. Samtidig varsler Kina kapasitetskontroll innen sol- og batteriproduksjon, mens europeiske gasslagre viser tegn til stabilisering.",
+  "stories": [
+   {
+    "title": "Kina planlegger produksjonskontroll for solceller og batterier",
+    "summary": "Kinesiske myndigheter planlegger å innføre restriksjoner på kapasitetsveksten innen produksjon av solceller og batterier fra 2027. Målet er å dempe den massive overkapasiteten som har preget sektoren og presset globale marginer.",
+    "why_it_matters": "Dette kan bremse prisfallet på fornybar teknologi internasjonalt og påvirke investeringsbeslutninger i grønn industri globalt.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Redusert kinesisk overproduksjon kan løfte de globale markedsprisene og bedre marginene for vestlige produsenter av grønn teknologi."
+     },
+     {
+      "area": "Energi og råvarer",
+      "effect": "Høyere utstyrspriser kan midlertidig bremse utbyggingstakten for nye solkraftverk, men skape mer forutsigbare rammebetingelser på lang sikt."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR1JyRmpHTGhKZXBSSXdRLXV1N1FjNktweERkMEJIakNLV0RoamVFVmhkdzVodnpRQlJpdUs4Y2Vjc1BfYVJYeGJQN2xBeXdGZ0Zlc2RVeGRkaWlMcVdjczJSNDNMOGZhNW1XVnlCZWJKRnZjM1Nkc2s4MV9BRVlOUzZxRlJfTU5ueVpPZlJIRFNKcVp1YnllaEs4clJSbUFpeHY5ZEFDeW1RazBKelA4MWRkNA?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Avtagende tømming av europeiske gasslagre",
+    "summary": "Uttaket fra EUs gasslagre har avtatt, og lagernivåene ligger nå på linje med nivåene observert i 2021. Dette reduserer den umiddelbare faren for akutt energimangel gjennom resten av vintermånedene.",
+    "why_it_matters": "Utviklingen påvirker direkte europeiske gasspriser og dermed Norges eksportinntekter fra sokkelen.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Mer komfortable lagernivåer kan legge en demper på gassprisene i Europa og redusere risikoen for prissjokk utover vinteren."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "Lavere eller mer stabile gasspriser kan redusere statens direkte petroleumsinntekter og dermed den løpende tilførselen til Statens pensjonsfond utland."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ0liem1OTWV6bUxmVnZIZUhsVWNHQU5PRjJfLU83T05Vc0JsZFVKWDlOMng5VXZRM2dlNDNyZWJ2OXVFa3dIY1NIM0xxcnc2RWpqbF9hUkl4VDNQa25YUTh5VHVUX0N4a1dTemJlX3VNLW1kQ3hQZ2QxVEl1UmNHNVRLRXNTTTVnQlFxWWdfYnlHZHNQVnRxSHBWdkV1QUNrRkVMVlBFMF9SQlFsQVlCNjZud0Y?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Dramatiske endringer i norsk arbeidsliv varslet",
+    "summary": "Ifølge E24 står norsk arbeidsliv overfor en omfattende endring som kan utgjøre hundretusenvis av kroner for mange ansatte. Endringen møtes med jubel fra fagforeningene, mens arbeidsgiverne uttrykker bekymring.",
+    "why_it_matters": "Endringer i norske lønns- eller pensjonsforhold kan gi betydelige utslag i bedriftenes kostnadsbilde og arbeidstakernes kjøpekraft.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Arbeidsmarked",
+      "effect": "Økte økonomiske rettigheter kan styrke arbeidstakernes disponible inntekt, men samtidig øke de samlede arbeidskraftkostnadene for bedriftene."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Bedriftenes driftsmarginer kan komme under press dersom kostnadsøkningen ikke lar seg velte over på sluttbrukerne i markedet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/privatoekonomi/i/z0GJ2q/en-dramatisk-endring-for-norsk-arbeidsliv?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Kina mot skatterekord etter oppstramming overfor formuende",
+    "summary": "Kina er på vei mot å samle inn rekordhøye 300 milliarder dollar i inntektsskatt etter en omfattende innstramming rettet mot landets rikeste innbyggere. Myndighetene intensiverer skatteinndrivelsen for å bøte på strammere offentlige finanser.",
+    "why_it_matters": "En hardere skattelinje mot formuende kan påvirke privat kapitalflyt og forbruket i verdens nest største økonomi.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Offentlige finanser",
+      "effect": "Økte skatteinntekter kan gi sentrale kinesiske myndigheter større handlingsrom til å stimulere svakere deler av økonomien."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Strengere håndheving kan svekke risikoviljen blant kinesiske privatinvestorer og dempe etterspørselen etter luksusgoder og forbruksaksjer."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV0hRYU5CNW00eGV4SVpRN0QwNktUekMyV3ZXRk9zUG43WF84TGJXOHZxR0NSc1JHbGx2T2JlMl83OXBCSlRjMl9JY0ZDSzhTNGVrdDBIYzVnMzNhVlJEdFlXTXpWSGlESVQ5SUJWbWVlNmJqbzlmdWtET242Sm84elkyS1M?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Myndighetene myker opp omstridt lakseforbud",
+    "summary": "Det meldes om at et omstridt forbud knyttet til laksesektoren blir oppmyket. Dette gir lettelser for en næring som har vært underlagt krevende reguleringer og debatt.",
+    "why_it_matters": "Sjømatsektoren er en av Norges viktigste eksportnæringer, og endringer i regelverket slår direkte ut i selskapenes inntjeningsevne.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Mindre strenge rammebetingelser kan gi oppdrettsselskapene økt operasjonell fleksibilitet og lavere regulatoriske etterlevelseskostnader."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Regulatoriske lettelser kan styrke sentimentet rundt sjømataksjer på Oslo Børs og redusere usikkerhetspremien i sektoren."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMDlrcVRaaGZFU0pvYkMxOXAwaTBmTENoTmFHMnh3djByQlYta3FUTjdEcjVsWFRMbmJJd0MyUUZWNVh3MF9nNnZ5TGlmM1ZGTUVnQl8tdWY1X2dhQWN1VmpkSzNlQXg5bU5CMXZYZER2eVMtWGNzdk5BRUE4eTNvSmhKOGVtdWliaUFjOQ?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Kina vil fremskynde dataregler for kunstig intelligens",
+    "summary": "Kina planlegger å trappe opp arbeidet med å innføre nye dataregler som skal tilrettelegge for trening av modeller innen kunstig intelligens, melder statlig TV. Målet er å sikre at hjemlige teknologiselskaper har tilgang til data samtidig som statlig kontroll opprettholdes.",
+    "why_it_matters": "Regulering og tilrettelegging for KI er en sentral driver for den globale teknologikonkurransen mellom USA og Kina.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Regulering",
+      "effect": "Raskere etablering av standarder kan redusere juridisk usikkerhet for kinesiske teknologiselskaper og stimulere videre teknologiinvesteringer."
+     },
+     {
+      "area": "Konkurranse",
+      "effect": "Statlig støttede datarammer kan gi kinesiske KI-modeller bedre treningsforhold og skjerpe den globale teknologikonkurransen med vestlige aktører."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORFNSWUNoaHNySjBJUS11ZGpyS1pIcDNCZ2dhbEZ0bXJXeUlOck0wMkd3M2RhaUd0a2lMTWJlcTBnRnZtVTNhMXhmQUhsZ0R3bWp5TFVVSkh1Q2F1MGVpNjF1aHVQN21CWXd1UjlrN3poNjdlZHJLODNkdkNTczlOa2VhNEZuTHc0M3BwaElmdVRCU0w5eUxSam52bmtTQ3ZVaFktWlhyNFQ3LWlZNWluRi13?oc=5",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "Russiske angrep gjenopptatt mot Kyiv etter våpenhvile",
+    "summary": "Like etter at julevåpenhvilen utløp, gjennomførte Russland nye missilangrep mot den ukrainske hovedstaden Kyiv og andre byer. Én person er bekreftet omkommet og minst 13 er skadet, ifølge ukrainske myndigheter.",
+    "why_it_matters": "Angrepene understreker at krigen fortsetter med uforminsket styrke, og fjerner håp om en varig diplomatisk pause på kort sikt.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Eskalerte angrep mot sivil infrastruktur forsterker behovet for vestlig luftvernstøtte og opprettholder den vedvarende sikkerhetskrisen i Europa."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC International",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTzJLVXZUZEUwd095MnpZNTJpcDMtZUNBQWVSeWo2Z0x0T1ZFWFljaUZjNUpHYnFjZURmakNGUEJoTlk4Qlp4RGo1bFJ1RlRvRVV6bS10cXh6NDQ0cE5BZm1EdVMtWWloRURRQktaRXdhU2Z6Z2Z1RHJxSUJiX1cxZFdyeXlsbXc10gGOAUFVX3lxTE1rTFRId2xuZ1J2TGhqdDNHdHNmVC1aM3hkMEpOQ2w4dF9fSXoxSDNhWTJ0ZVJzQjF0Y3JZa2s5OWZOZ1NkNDBqbUtxczNITHlMbGdrTmhHTHVjYUNpZm81T3ZSQW1pcGV6ZzdBdmJ0R3dWOWZjaXVXVHNaRkpxbmIxejF5OFJrbFhhd3VpT2c?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Militstrusler mot USAs ambassade skaper frykt i Bagdad",
+    "summary": "Irakske myndigheter har skjerpet sikkerheten i Bagdad etter at den Iran-støttede militsen Kataib Hizbollah ba innbyggere holde seg minst 250 meter unna USAs ambassade. Irakske myndigheter lover å slå hardt ned på eventuelle angrep.",
+    "why_it_matters": "En opptrapping av konflikten mellom pro-iranske grupper og amerikanske interesser i Irak kan true den regionale stabiliteten i Midtøsten.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Økt spenningsnivå i Bagdad kan føre til fornyede militære konfrontasjoner og forstyrre den skjøre politiske balansen i Irak."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Boko Haram-angrep i Tsjad krevde over 50 soldatliv",
+    "summary": "Minst 56 tsjadiske soldater ble drept og 145 skadet i et voldsomt angrep utført av Boko Haram i Tsjadsjø-regionen. Tsjads hær opplyser at over 200 opprørere også ble drept i de påfølgende kampene.",
+    "why_it_matters": "Angrepet er et av de dødeligste i regionen på lenge og understreker den alvorlige sikkerhetskrisen i Sahel-området.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Den forverrede sikkerhetssituasjonen kan undergrave stabiliteten i Tsjad og vanskeliggjøre internasjonalt humanitært arbeid i det urolige grenseområdet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-25-08",
   "hour": 8,
   "date": "2026-12-25",
@@ -1292,393 +1596,6 @@
      {
       "name": "CNN",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JfTWZQQm0xNWJxbERBOUtwUWkzc2RrYUNoNkVJTjRyTldmWWhmSmpGNGRDb3NyWFdiWE8yaTBlRUE3cDFvWmlqMHNaRzRPWU9CeDQ1YXRUZDJzMFFNUWVNVzhNTXh5UE5lQlFXQWtPRlg3SkFobFlCYzZmWVhRMmp6SG9RODQ?oc=5",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-12-20-20",
-  "hour": 20,
-  "date": "2026-12-20",
-  "generated": "20.12.2026 23:07",
-  "market_checked": "20.12.2026 23:07",
-  "markets": [
-   {
-    "name": "Brent-olje",
-    "symbol": "BZ=F",
-    "unit": "USD/fat",
-    "value": 87.8,
-    "change_pct": 0.0,
-    "timestamp": "18.12 kl. 22:59",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Oslo Børs (OSEBX)",
-    "symbol": "^OSEBX",
-    "unit": "indekspoeng",
-    "value": 2103.42,
-    "change_pct": 0.0,
-    "timestamp": "18.12 kl. 00:00",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "S&P 500",
-    "symbol": "^GSPC",
-    "unit": "indekspoeng",
-    "value": 7301.33,
-    "change_pct": 0.0,
-    "timestamp": "18.12 kl. 22:40",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Nasdaq Composite",
-    "symbol": "^IXIC",
-    "unit": "indekspoeng",
-    "value": 24888.18,
-    "change_pct": 0.0,
-    "timestamp": "18.12 kl. 23:15",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Dow Jones",
-    "symbol": "^DJI",
-    "unit": "indekspoeng",
-    "value": 49574.63,
-    "change_pct": 0.0,
-    "timestamp": "18.12 kl. 22:40",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "STOXX Europe 600",
-    "symbol": "^STOXX",
-    "unit": "indekspoeng",
-    "value": 643.73,
-    "change_pct": 0.0,
-    "timestamp": "18.12 kl. 18:00",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Nikkei 225",
-    "symbol": "^N225",
-    "unit": "indekspoeng",
-    "value": 60482.35,
-    "change_pct": 0.0,
-    "timestamp": "18.12 kl. 07:45",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Hang Seng",
-    "symbol": "^HSI",
-    "unit": "indekspoeng",
-    "value": 22006.64,
-    "change_pct": 0.0,
-    "timestamp": "18.12 kl. 09:09",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   }
-  ],
-  "overview": "Nyhetsbildet preges av skjerpede teknologiske og geopolitiske spenninger etter nye amerikanske eksportkontroller for KI-brikker og droneangrep mot oljetankere i Basra. Samtidig skaper en dyp krise i det norske nyboligmarkedet og budsjettstrid i Kongressen i USA usikkerhet for næringsliv og finansmarkeder.",
-  "stories": [
-   {
-    "title": "Senatet i USA vedtar strengere eksportkontroll for kunstig intelligens",
-    "summary": "Det amerikanske senatet har vedtatt en lovpakke som strammer inn eksportkontrollen for avanserte KI-brikker etter undersøkelser knyttet til Nvidia. Lovforslaget sendes nå videre til Representantenes hus for endelig behandling midt i økende bekymring for teknologilekkasjer til strategiske rivaler.",
-    "why_it_matters": "Lovgivningen kan begrense det globale markedet for amerikanske halvlederselskaper og forsterke den teknologiske handelskrigen mellom USA og Kina.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Handel",
-      "effect": "Strengere eksportrestriksjoner kan tvinge globale teknologiselskaper til å omstrukturere forsyningskjedene sine og redusere salget av avansert maskinvare til asiatiske markeder."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Økt regulatorisk usikkerhet rundt internasjonale leveranser kan skape kortsiktig volatilitet for halvlederprodusenter og teknologitunge aksjeindekser."
-     },
-     {
-      "area": "Geopolitikk",
-      "effect": "Den skjerpede teknologikontrollen kan provosere frem nye mottiltak fra kinesiske myndigheter og ytterligere polarisere det globale teknologilandskapet."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "CNBC International",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Droneangrep mot oljetankere i Basra truer energiforsyningen",
-    "summary": "To oljetankere er rammet av droneangrep ved Basra-havnene i Irak, og det rapporteres om midlertidig stans i oljepumpingen. Angrepet rammer et av verdens mest sentrale eksportknutepunkter for råolje og skaper ny uro i Persiabukten.",
-    "why_it_matters": "Angrep på sentral oljeinfrastruktur kan øke den geopolitiske risikopremien på råolje og påvirke norske petroleumsinntekter.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Energi og råvarer",
-      "effect": "Fysiske angrep på lasteinfrastruktur kan utløse et umiddelbart prishopp på nordsjøolje på grunn av frykt for bortfall av leveranser fra Midtøsten."
-     },
-     {
-      "area": "Offentlige finanser",
-      "effect": "Et vedvarende løft i oljeprisen kan gi økte skatteinntekter fra sokkelen og styrke statens overskudd i Statens pensjonsfond utland."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Dersom oppgangen i oljemarkedet biter seg fast, kan det føre til høyere drivstoffpriser og forsinke det ventede fallet i konsumprisene."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY3NMTXFlT0JoUDNoa01CcWRpYVF1QWtDVjRFTEdmM0swa21CY1FzeE1oQ0RqU0E5V05xV3MwTlRwc0NNVWZpMFBRcjRGb01ycS1lRFBXT3FYSFMydVo4cVF3MjM2bmFJcGFwbVAzWlFuYXZRRHRyUHpDc2ZQdFMzWnlDR0ZodXNkTWpUSVByX0lmYjNuWmhkTHpMOEJqWVZpeC1ZS3JIRG05Nm14dWVnNWRZMjd6dzZybDQzci1pVGJ0bDdt?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Krise i nyboligsalget skaper frykt for fremtidig boligmangel i Norge",
-    "summary": "Nyboligmarkedet i Norge opplever et historisk tungt tilbakeslag der meglere melder om dramatisk lavt salgstempo sammenlignet med tidligere år. Samtidig advarer analytikere om at den lave byggeaktiviteten legger grunnlaget for et kraftig prissjokk i bruktboligmarkedet når rentene etter hvert faller.",
-    "why_it_matters": "Den kraftige nedgangen i boligbygging kan føre til langvarig boligmangel og presse kjøpe- og leiepriser i norske byer betydelig opp.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Bolig",
-      "effect": "Lav igangsetting over lengre tid kan skape et alvorlig tilbudsunderskudd som driver prisene kraftig opp når etterspørselen vender tilbake."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Sviktende ordreinngang i boligsektoren kan føre til permitteringer og økt konkursrisiko blant entreprenører og underleverandører i byggenæringen."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Færre ferdigstilte boliger kan presse leieprisene oppover og gjøre det enda mer utfordrende for førstegangskjøpere å komme inn på boligmarkedet."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/norsk-oekonomi/i/xJ4R8V/nyboligmarkedet-bloer-det-mest-utfordrende-jeg-noen-gang-har-jobbet-med?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "Finansavisen",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYVJjREg0X2NfWlhBOGRhenUxTjNVZEpZeURjUk1hRXFSMFRpUDZvVHJicHdIU3FhV0h0U1BPb0l1RDVoLWpiWmlDelFIa0xSWnhTSGxkRDZvcW80MWFDYWEtWGZKSTU5ZlBHSlREYzd0TG5Nd2lnYTdqT1k5c3VNVzM5eHdmN3pfTm5CQkFzYkFHNkpjdHBlV0FnM0trc3pWZXU0?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Det amerikanske forsvarsbudsjettet stemt ned for første gang på over seksti år",
-    "summary": "Det amerikanske senatet har overraskende avvist det årlige forsvarsbudsjettet på 1150 milliarder dollar etter politisk uenighet i kammeret. Dette markerer første gang på mer enn seks tiår at det tradisjonelt brede forsvarsforliket feiler i Kongressen.",
-    "why_it_matters": "Budsjettkrisen skaper usikkerhet rundt amerikanske forsvarsbestillinger, militære allianser og finansiering av vestlige sikkerhetstiltak.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Offentlige finanser",
-      "effect": "Manglende budsjettvedtak kan utløse midlertidige finansieringskutt og administrativ usikkerhet for føderale etater og forsvarsrelatert virksomhet i USA."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Politisk lammelse i bevilgningene kan tynge aksjekursene til forsvarsleverandører som er avhengige av langsiktige og forutsigbare statlige kontrakter."
-     },
-     {
-      "area": "Geopolitikk",
-      "effect": "Usikkerhet rundt det amerikanske forsvarsbudsjettet kan svekke tilliten til USAs evne til å forplikte forutsigbar finansiell og materiell bistand til allierte."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaU83d2x1XzZkalE3d0NSOURvS0dUOEwyUGs4c0NLN0ZnSy1TSnVEeW9TZDRSclJOUFVtVWFnMEtIZi1mR0lMWlJmYklhcllUSGF2UVdkQTRmWXV6M0xnSGFTandLWUlOSEtBUWFJVjRzQi1iVUhDblJhb3l0V0ZRWnkyZ3rSAYoBQVVfeXFMTktybmZMdzFCaktyMXhsaFhrYlkxeUYybE1HZktVckRQWTVvMjRsVGJrVjlzNkRMR0RRcUh2SlhCTzhncmR0djhHQTNpb1B0UjRGUDdDMTQwOTJMSEVQLXpic0NqRVF5VTJJQjcxakhjbWYwcnV0Rm9PWTNIUU1zVmpZX2JrQVNHdkRn?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Långivere stiller strengere krav til OpenAI midt i voksende markedsuro",
-    "summary": "Kredittytere og investorer krever nå tøffere betingelser og strengere innsyn fra OpenAI etter hvert som tvilen om selskapets langsiktige lønnsomhet vokser. Samtidig begrenser konkurrenter som Anthropic tilgangen til sine modeller, noe som øker spenningen i hele KI-økosystemet.",
-    "why_it_matters": "Strammere tilgang på kapital for ledende teknologiselskaper kan bremse de enorme investeringene som har drevet børsene de siste årene.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Strengere krav til lønnsomhet og kapitaldisiplin kan tvinge teknologiselskaper til å kutte kostnader og prioritere kortsiktig inntjening fremfor ren vekst."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Økende skepsis til høye verdsettelser i teknologisektoren kan føre til korreksjoner i globale vekstaksjer og redusere risikoviljen i aksjemarkedene."
-     },
-     {
-      "area": "Konkurranse",
-      "effect": "Dersom store aktører stenger tilgangen til modellene sine for trening, kan det heve etableringshindrene for nye utfordrere innen kunstig intelligens."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTldDUXdEdzBLMDRtR1YxbDJzc0VVMkV6bGZYWjVVZ05XQjl3Q0Nzbnh6SDg4QTJZa2dPZnBnOTZIeS1iX29oVkNZczhfM3psN2JWbVc3SUdBQ0lTUG93ZllxRHRWaUl1LXpvREdta3QyM20zUjNHOG9WMC1XZ09XQzdLMHc?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "CNBC International",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Dagens Næringsliv",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1h3dTY2aE40SlBjV3BodUIxdllWUnlEOFJiVFNYalVLa1BhN2tULV82Tk9mVEl3dUV4TGJZXzNQSnZYUVVsUEZWOWsyMkhXMnd0eGpycF83cXU3ZWVUV1ZXODdMYzJHclozRFRvLXRyckdzeXE2aWgtUTVwLVdjVWw0eUpkbV9EaFhYaGo3dkdkblZIY2ROaFN5TEFObzFtQVVaNERJMHU?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Berkshire Hathaway øker eierandelen i Delta Air Lines over ti prosent",
-    "summary": "Warren Buffetts investeringskonglomerat Berkshire Hathaway har foretatt nye aksjekjøp som løfter eierandelen i flyselskapet Delta Air Lines til over ti prosent. Grepet tolkes som et signal om fornyet tillit til fundamentale verdier og passasjervekst innen kommersiell luftfart.",
-    "why_it_matters": "Store investeringer fra verdens mest profilerte verdiinvestor kan gi et positivt sentimentløft for hele transport- og reiselivssektoren.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Flaggingen av et så stort institusjonelt kjøp kan tiltrekke flere investorer til flyaksjer og bidra til multippelekspansjon i sektoren."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Et langsiktig og kapitalsterkt ankerfeste på eiersiden kan gi Delta bedre finansiell fleksibilitet til flåtefornyelse og ruteutvidelser."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdzZpV0RLNDV4N3VyUFNMTXB6OE1zLVl0eWlaX1Fvb0NxR1J2YTM4ZzRDNkdXVmFtTmpMT3pVazl0V18yYzZsTlctQTIzNlRuWWFSUG0tWEF5NlUxM1cyeXFuN0VVbWx2alhGd0htUGZGb1BiLW4ybkhhRkxzT3NfcV9Sci1TOGQ0Y1RDNUczZ2luMElfd2ZZ0gGcAUFVX3lxTE9pYXc2ZXlsWHZCV2taeHAyRVg2X2hOTkpfQ29XdEtndlhoN2dDR3RzcDJMOHZRZkVTTjlkUVJRS0VCSTNud1BnUUh0cFVGY1kyWmxGWlZPUzVvemxnLXlORUZyUlJVWTEwMVdZMGVNcXFrOVNCM2FvMkZxUEUwcGZnUXJ4UWptcWM3TGxmRzYyRXhCUFJ6d1lPQkRjeg?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "JP Morgan satser stort på kursfall på Oslo Børs",
-    "summary": "Den amerikanske finansgiganten JP Morgan har posisjonert seg som den mest offensive short-aktøren på Oslo Børs med store veddemål mot kjente norske selskaper. Flere av short-posisjonene er rettet direkte mot virksomheter kontrollert av profilerte norske milliardærer og investorer.",
-    "why_it_matters": "Internasjonale storsatsinger på kursfall kan forsterke nedsiderisikoen og volatiliteten for selskaper notert på den norske børsen.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Betydelige short-posisjoner fra en global storbank kan legge et vedvarende salgspress på utvalgte aksjer og øke kursusikkerheten på Oslo Børs."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Offentliggjøring av store kursfallveddemål kan gjøre fremtidig egenkapitalinnhenting dyrere og mer utfordrende for de berørte norske selskapene."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Finansavisen",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGlSWUpWVTBpN3JoeUY2LVJMVVhfbHBrZktKS0NYbXI5Tm5La0thQjdKZ09wWWgwaW83ejNTUHFJZEFCVkZ0YXYwUlBtRm5jclJWWlFxNzRQb0xjTWo3djFpdmVRNE01U0djRjRfQXM2b1Y0clRuTFI4T3psdDgxelhhNXZWT3ZEMVRRTXVYbUV5SGZkRnlpWmdxa0F4X0FyWjR0ajlXb0QyMmc3NHVyTHVCMlB1R0ppLWRIOXo5NE5hNFk?oc=5",
-      "paywall": true
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "Ukraina lammer transporten over Kertsj-broen med massivt angrep",
-    "summary": "Ukrainske styrker har utført et omfattende angrep med over 200 droner og missiler mot Kertsj-broen, noe som har stanset all tog- og veitransport til den annekterte Krim-halvøya. Myndighetene inspiserer nå skadene mens logistikkforbindelsen mellom Russland og okkuperte områder holdes stengt.",
-    "why_it_matters": "Kertsj-broen er Russlands viktigste forsyningsåre til styrkene i det sørlige Ukraina, og et langvarig brudd svekker den militære forsyningsevnen betydelig.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Bortfallet av denne sentrale transportkorridoren kan skape akutte forsyningsproblemer for russiske militæravdelinger og utløse kraftige gjengjeldelsesangrep mot ukrainske byer."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "paywall": false
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Titusener samlet i voldelige Hizbollah-protester i Beirut",
-    "summary": "Over 150 000 demonstranter deltok i en massiv markering i sentrum av Beirut i protest mot libanesiske myndigheters forsøk på å avvæpne Hizbollah. Demonstrasjonen kulminerte i væpnede sammenstøt og skyting der minst én person ble drept og flere skadet.",
-    "why_it_matters": "Uroen markerer den mest alvorlige konfrontasjonen mellom den iranstøttede militsen og den libanesiske staten på nesten to tiår.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Eskalerende væpnede spenninger i hovedstaden kan lamme Libanons skjøre styringsevne og øke faren for en ny og ødeleggende intern sikkerhetskrise."
-     }
-    ],
-    "sources": [
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "paywall": false
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Masseprotester og voldelige opptøyer mot statsminister Eisenkot i Tel Aviv",
-    "summary": "Tusenvis av tilhengere av tidligere statsminister Benjamin Netanyahu har gjennomført voldsomme demonstrasjoner i Tel Aviv med krav om regjeringens avgang. Den ferske statsministeren Gadi Eisenkot har slått fast at han overhodet ikke vil gi etter for voldelige trusler mot landets institusjoner.",
-    "why_it_matters": "Den interne politiske konflikten forsterker den politiske ustabiliteten i Israel midt i pågående militære spenninger i regionen.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Dypere innenrikspolitisk splittelse kan svekke regjeringens handlekraft i krevende sikkerhetsspørsmål og vanskeliggjøre fremtidige diplomatiske forhandlinger."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
       "paywall": false
      }
     ]
