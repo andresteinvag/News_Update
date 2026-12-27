@@ -1,5 +1,130 @@
 [
  {
+  "id": "2026-12-27-08",
+  "hour": 8,
+  "date": "2026-12-27",
+  "generated": "27.12.2026 15:05",
+  "market_checked": "27.12.2026 15:05",
+  "markets": [
+   {
+    "name": "Brent-olje",
+    "symbol": "BZ=F",
+    "unit": "USD/fat",
+    "value": 87.94,
+    "change_pct": 0.0,
+    "timestamp": "24.12 kl. 19:43",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Oslo Børs (OSEBX)",
+    "symbol": "^OSEBX",
+    "unit": "indekspoeng",
+    "value": 2154.98,
+    "change_pct": 0.0,
+    "timestamp": "23.12 kl. 00:00",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "S&P 500",
+    "symbol": "^GSPC",
+    "unit": "indekspoeng",
+    "value": 7430.93,
+    "change_pct": 0.0,
+    "timestamp": "24.12 kl. 19:41",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "symbol": "^IXIC",
+    "unit": "indekspoeng",
+    "value": 25187.15,
+    "change_pct": 0.0,
+    "timestamp": "24.12 kl. 20:15",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Dow Jones",
+    "symbol": "^DJI",
+    "unit": "indekspoeng",
+    "value": 50539.15,
+    "change_pct": 0.0,
+    "timestamp": "24.12 kl. 19:50",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "STOXX Europe 600",
+    "symbol": "^STOXX",
+    "unit": "indekspoeng",
+    "value": 658.61,
+    "change_pct": 0.0,
+    "timestamp": "24.12 kl. 18:00",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Nikkei 225",
+    "symbol": "^N225",
+    "unit": "indekspoeng",
+    "value": 60245.04,
+    "change_pct": 0.0,
+    "timestamp": "25.12 kl. 07:45",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Hang Seng",
+    "symbol": "^HSI",
+    "unit": "indekspoeng",
+    "value": 22697.41,
+    "change_pct": 0.0,
+    "timestamp": "24.12 kl. 05:09",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   }
+  ],
+  "overview": "Globale handels- og teknologispenninger tilspisser seg ettersom Kina forbereder mottiltak mot amerikanske restriksjoner, samtidig som geopolitisk uro i Midtøsten fortsetter å tære på regionale statsfinanser. Her hjemme skaper datasentres planer om egne gasskraftverk debatt om kraftbalansen, mens en datasikkerhetshendelse hos DNB Finans setter fokus på sårbarheter i finanssektoren.",
+  "stories": [
+   {
+    "title": "Kina fullfører gransking av handelshindre og varsler mottiltak mot USA",
+    "summary": "Kinesiske myndigheter har fullført undersøkelser av påståtte amerikanske handelshindre, men holder foreløpig tilbake de endelige konklusjonene. Samtidig advarer Beijing om mottiltak mot skjerpede amerikanske eksportrestriksjoner for databrikker, noe kinesiske myndigheter frykter kan skape kaos i de globale forsyningskjedene.",
+    "why_it_matters": "En eskalering i handelskonflikten mellom verdens to største økonomier kan forstyrre internasjonale verdikjeder for teknologi og ramme global vekst.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Handel",
+      "effect": "Nye gjensidige restriksjoner og tollbarrierer kan forsinke leveranser av avansert teknologi og tvinge globale selskaper til kostbare omlegginger av forsyningskjeder."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Europeiske og asiatiske teknologibedrifter risikerer å havne i en krevende skvis dersom eksportregler tvinger dem til å velge mellom amerikanske og kinesiske markeder."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Økt geopolitisk usikkerhet rundt halvledersektoren kan føre til forhøyet volatilitet og dempet risikovilje blant investorer i globale vekstaksjer."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "CNBC International",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTUZIbm9xR3JXQVlsS3NHNko0MG5XYzFxWEVHZFJBRWVNOUJhWC0xNVVDVDhNcFYyemdXbHlEZDhsbkt1Y0RVQXBZbnlXdWhfWlFqbHdKNjdVbnNlU1Z4NEtGaFRNMmlLWHp3b2tyYk40WGFFYjJqQXhvM1VtNDA3RG9nbU9fNXYzbEdKZnVBS3g4Q1lKS25JUDdwcHPSAaIBQVVfeXFMTnl4LU1ORTJUQ3pEZ05CelhsZFZodldvUzRRMWxxZmhZZ0pkTW9pQ2xNTUJDMlJQT3JaeDU5UkN0MDdCMGFXQkV2VUZ0N2RBSHh5clhhZFF2Y3NtTEJnODhsRGhFcE5IcG9veVZZNHBmalRpZFoxZUstSkUyM0RpOGtaRDM3VTNYeDRmbndlejIyMnhyOEF5UjFuOVhaYk1ibFFn?oc=5},{",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "general_stories": []
+ },
+ {
   "id": "2026-12-26-20",
   "hour": 20,
   "date": "2026-12-26",
@@ -1295,362 +1420,6 @@
      {
       "name": "Aftenposten",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5feWg4UFU0aEdjazNqLXdKV20zUjdEU0JvQjFBQ2NhQjd3Rkh1Z2pYcGNma0h2d2lYSXFVNHY4Y3RsRVBEWnNiQ0R6YmpaLU44NF9HanRrSVB4R1duOTF1T3FDdVJfNHpmcll3cw?oc=5",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-12-23-08",
-  "hour": 8,
-  "date": "2026-12-23",
-  "generated": "23.12.2026 15:29",
-  "market_checked": "23.12.2026 15:29",
-  "markets": [
-   {
-    "name": "Brent-olje",
-    "symbol": "BZ=F",
-    "unit": "USD/fat",
-    "value": 88.4,
-    "change_pct": -2.643171806167388,
-    "timestamp": "23.12 kl. 15:22",
-    "previous_missing": false,
-    "status": "Siste handel"
-   },
-   {
-    "name": "Oslo Børs (OSEBX)",
-    "symbol": "^OSEBX",
-    "unit": "indekspoeng",
-    "value": 2150.32,
-    "change_pct": 0.3949837991278571,
-    "timestamp": "15:30 CET",
-    "previous_missing": false,
-    "status": "Siste handel"
-   },
-   {
-    "name": "S&P 500",
-    "symbol": "^GSPC",
-    "unit": "indekspoeng",
-    "value": 7316.92,
-    "change_pct": 0.15659477542886435,
-    "timestamp": "23.12 kl. 15:32",
-    "previous_missing": false,
-    "status": "Siste handel"
-   },
-   {
-    "name": "Nasdaq Composite",
-    "symbol": "^IXIC",
-    "unit": "indekspoeng",
-    "value": 24723.96,
-    "change_pct": 0.06421377545349216,
-    "timestamp": "23.12 kl. 15:32",
-    "previous_missing": false,
-    "status": "Siste handel"
-   },
-   {
-    "name": "Dow Jones",
-    "symbol": "^DJI",
-    "unit": "indekspoeng",
-    "value": 49878.22,
-    "change_pct": 0.19418840915961244,
-    "timestamp": "23.12 kl. 15:32",
-    "previous_missing": false,
-    "status": "Siste handel"
-   },
-   {
-    "name": "STOXX Europe 600",
-    "symbol": "^STOXX",
-    "unit": "indekspoeng",
-    "value": 657.31,
-    "change_pct": 1.0686389076818958,
-    "timestamp": "23.12 kl. 15:17",
-    "previous_missing": false,
-    "status": "Siste handel"
-   },
-   {
-    "name": "Nikkei 225",
-    "symbol": "^N225",
-    "unit": "indekspoeng",
-    "value": 60196.63,
-    "change_pct": -1.3389965515885005,
-    "timestamp": "23.12 kl. 07:45",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Hang Seng",
-    "symbol": "^HSI",
-    "unit": "indekspoeng",
-    "value": 22593.49,
-    "change_pct": 1.632023851722031,
-    "timestamp": "23.12 kl. 09:08",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   }
-  ],
-  "overview": "Amerikanske inflasjonstall overgikk forventningene og skaper fornyet usikkerhet om Federal Reserves videre renteløp. Samtidig preges de internasjonale markedene av fallende oljepriser og tiltakende handels- og teknologispenninger mellom USA og Kina.",
-  "stories": [
-   {
-    "title": "Amerikansk kjerneinflasjon akselererte til treårsrekord",
-    "summary": "Feds foretrukne inflasjonsmål, kjerne-PCE, steg med 3,8 prosent på årsbasis i november, noe som var høyere enn markedets forventninger. Prispresset holder seg dermed seiglivet i verdens største økonomi til tross for tidligere renteinnstramminger. Tallene understøttes av at amerikansk forbruk fortsatte å holde seg overraskende sterkt gjennom høsten.",
-    "why_it_matters": "Høyere amerikansk prisvekst kan tvinge Fed til å holde styringsrenten høy lenger, noe som begrenser handlingsrommet til andre sentralbanker og forplanter seg til globale markedsrenter.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Renter",
-      "effect": "Høyere inflasjonstall i USA kan føre til at Federal Reserve utsetter fremtidige rentekutt, noe som holder internasjonale markedsrenter oppe lenger enn tidligere antatt."
-     },
-     {
-      "area": "Kronekurs",
-      "effect": "Dersom rentedifferansen mot utlandet ikke utvides til fordel for Norge, kan den norske kronen forbli under vedvarende press mot amerikanske dollar."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Vedvarende høye lange renter kan gjøre obligasjoner mer attraktive på bekostning av høyt prisede vekstaksjer på de globale børsene."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/internasjonal-oekonomi/i/3B6g9P/prisveksten-i-usa-holdt-seg-paa-3-8-prosent-i-november-viser-feds-favorittmaal?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-      "paywall": false
-     },
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDBqa0pNb2hsZFY2bDVBdUEwMzRqWmFoSkhwNHdWclFHaUJHV3drUl9pN1BjZzl2cDI5dmVncWJuaXJUV1BudXdJdkk2T3lFUlAxWWxhVXVQTzJjU1NDMXFoamhUeTBVMnp1Umc1SHVGWUxvcVZrZGJiWmlEdEFTRGR3cUtjRmNRZnl2eHVkZmdnektFSHVWRG16WnFTS2FiLWxkc3Q1SE8tWFpwY0E?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Kina vurderer eksportforbud på sjeldne jordarter",
-    "summary": "Kinesiske myndigheter vurderer å innføre strengere restriksjoner på eksporten av sjeldne jordarter som svar på nye amerikanske lover om halvledere og kunstig intelligens. Sjeldne jordarter er helt avgjørende for produksjon av høyteknologiske komponenter, batterier og militært utstyr. Motrekkene illustrerer hvordan teknologikrigen mellom stormaktene trappes opp mot kritiske råvarekjeder.",
-    "why_it_matters": "En kinesisk eksportbrems kan ramme vestlig industri hardt, skape forsyningskriser i det grønne skiftet og øke produksjonskostnadene for teknologiselskaper globalt.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Handel",
-      "effect": "Strengere råvareblokader kan tvinge vestlige produsenter til å bygge alternative, mer kostbare forsyningskjeder utenfor Kina på mellomlang sikt."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Europeiske og asiatiske teknologiselskaper kan oppleve forsinkelser og komponentmangel dersom tilgangen til essensielle mineraler strupes brått."
-     },
-     {
-      "area": "Energi og råvarer",
-      "effect": "Økt usikkerhet rundt råvaretilgang kan drive opp markedsprisene på kritiske metaller som benyttes i elbiler og vindturbiner."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/j3z7me/reuters-vurderer-eksportforbud-paa-sjeldne-jordarter?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Oljeprisen faller etter dempede spenninger i Midtøsten – tynger Oslo Børs",
-    "summary": "Oljeprisen opplevde nedgang etter uttalelser fra påtroppende president Donald Trump som tonet ned sannsynligheten for umiddelbare militære angrep mot Iran. Det plutselige bortfallet av en geopolitisk risikopremie forplantet seg umiddelbart til Oslo Børs, der energiaksjer som Equinor og Aker BP tynget hovedindeksen. Investorene posisjonerte seg mer defensivt inn mot julehøytiden.",
-    "why_it_matters": "Oljeprisen er den viktigste enkeltfaktoren for Norges eksportinntekter, skatteinngang fra sokkelen og kursutviklingen på Oslo Børs.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Nedgang i oljeprisen rammer de store energiselskapene direkte og trekker hele den tungt oljevektede Oslo Børs nedover."
-     },
-     {
-      "area": "Offentlige finanser",
-      "effect": "Lavere oljepriser kan på sikt redusere statens petroleumsinntekter og dermed svekke overføringene til Statens pensjonsfond utland."
-     },
-     {
-      "area": "Energi og råvarer",
-      "effect": "En redusert krigsrisikopremie i råoljemarkedet kan gi lavere drivstoffkostnader for transportsektoren og dempe det globale inflasjonspresset."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/Oy3BQV/nedgang-paa-oslo-boers?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "Dagens Næringsliv",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWVVmNC1idEY1WldBZzFadmZNZXctUGozcUZUQ1FxZ21xdlBJMlRXdkJOMzg1ZHZJQ1l1cnVoWlRwX3A5aGlQTHRHUEZfTzNPTkdOZk9Kc2FFX1hkYmR0dFdsZkJuM2FrR010bURLWV9xRnA0dzB4M19qZWdId3FqeS1CUHpDUkMxdzhJ?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Nkom hever beredskapen etter kraftig økning i cyberangrep mot norske bedrifter",
-    "summary": "Nasjonal kommunikasjonsmyndighet (Nkom) varsler at de skjerper den digitale beredskapen før julehelgen som følge av en markant økning i dataangrep mot norske virksomheter den siste uken. Myndighetene oppfordrer bedrifter til å sikre tilstrekkelig teknisk bemanning gjennom høytiden. Sårbarheten øker tradisjonelt i ferier når responstiden hos rammede aktører ofte er svekket.",
-    "why_it_matters": "Systematiske cyberangrep mot samfunnskritisk infrastruktur og næringsliv kan føre til store økonomiske tap, driftsstans og forstyrrelser i betalings- og logistikksystemer i Norge.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Norske bedrifter må øke kostnadene til IT-sikkerhet og beredskapsbemanning for å beskytte verdifulle data og forhindre kostbar driftsstans."
-     },
-     {
-      "area": "Regulering",
-      "effect": "Hyppigere dataangrep kan utløse strengere nasjonale krav til digital motstandsdyktighet og rapportering for både private og offentlige virksomheter."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/teknologi/i/z0rygO/nkom-skjerper-beredskapen-foer-jul?utm_medium=rss",
-      "paywall": true
-     },
-     {
-      "name": "VG",
-      "url": "https://www.vg.no/nyheter/i/bkzbM5/cyberangrepene-oeker-nkom-skjerper-beredskapen?utm_medium=rss",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Japanske storbanker satser milliarder på utlånsboom i India",
-    "summary": "Japans største finanskonsern satser nå milliarder av dollar på å finansiere Indias raskt voksende kredittmarked. Mens vestlige banker har inntatt en mer avventende holdning til ekspansjon, utnytter japanske långivere landets enorme behov for infrastruktur- og næringslivskreditt. Grepet gjenspeiler en pågående omallokering av asiatisk bankkapital bort fra et mer stillestående kinesisk marked.",
-    "why_it_matters": "Skiftet understreker hvordan India etablerer seg som en sentral vekstmotor i verdensøkonomien, noe som tiltrekker seg store internasjonale kapitalstrømmer.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Handel",
-      "effect": "Økt tilgang på kapital kan akselerere utbyggingen av indisk industri og posisjonere landet som et sterkere alternativ til kinesisk vareproduksjon."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Japanske banker kan sikre seg høyere rentemarginer i et ekspanderende vekstmarked enn det som er mulig i et lavrentemiljø i hjemmemarkedet."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Dramatisk kollaps for offshorerederiet AHTS på Oslo Børs",
-    "summary": "Aksjekursen til offshorerederiet AHTS raste med over 70 prosent etter at en enorm mengde nye aksjer ble tilgjengelige for ordinær handel på Oslo Børs. Den massive utvidelsen av det frie aksjeomløpet skapte et akutt overskuddstilbud i markedet som overveldet etterspørselen fullstendig. Hendelsen markerte en av de bratteste enkeltkurskollapsene på markedsplassen denne førjulen.",
-    "why_it_matters": "Saken illustrerer den betydelige nedsiderisikoen for aksjonærer ved selskaper som gjennomfører aggressive restruktureringer med påfølgende massiv aksjeutvanning.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Ekstrem aksjeutvanning kan undergrave tilliten til små og mellomstore vekstselskaper og gjøre investorer mer krevende ved fremtidige kapitalinnhentinger."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Eksisterende aksjonærer opplever et dramatisk verditap når tilbudssjokket i markedet tvinger aksjekursen ned mot restruktureringskursen."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/Wmq37a/flom-av-aksjer-i-handel-i-offshorerederiet-ahts-kursen-raser-76-prosent?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "Finsk jagerfly skjøt ned antatt drone over eget territorium",
-    "summary": "Det finske luftforsvaret avskar og skjøt ned det som mistenkes å være et ubemannet luftfartøy over den sentrale delen av Finland. Hendelsen etterforskes nå av finske myndigheter og militære styrker for å fastslå fartøyets opprinnelse og formål. Nedskytingen finner sted midt i en periode med økt spenning langs NATOs østlige grenser.",
-    "why_it_matters": "Hendelsen forsterker bekymringen for luftromskrenkelser og hybrid krigføring i Norden og kan føre til ytterligere opptrapping av beredskapen i Østersjøregionen.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Luftromskrenkelser over allierte land kan akselerere etableringen av strengere felles overvåkingssystemer og heve den militære beredskapen i hele Norden."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbmd6X3hEdG93RTZ5WG94UVNZT2NMbU5rdnBWNFN6QjdlY0VjWnJ3ekpxZkFIN01WNllTQ185MkNpR25yTm1ZY2gwTEZhZlVOajRNbkpJMlIwM3VVWTFhN3BrRVRkeWQyT3h1aU1HZmRxU3ZyNEUyOXA5ZmR5UzR3ZnRRWU5SZGc4bDByMVdEUGVRRndXYkJoSWctMjNXV2VILUVYeWxILXoybEI3?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Aftenposten",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQkNYSDdXWFJEdVhIdGlRLVBza3N5VnAwdUswRE92MXZZMGs4YUFSUXgxTjFUQXJua0hES2hmY3BrVG5FQW1UT3J3cWRrRkhIUWc4WHlGVk5xX3duMFRrNTRjTjg0bjdwRUFxaldpaWphd3N5aEtXUlo1czBYMVhyRTZDa0ZvYV9aRHljQlNzQVZWRjgyMmU0Wg?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Massive russiske rakettangrep rammet Kyiv like før varslet julevåpenhvile",
-    "summary": "Russiske missilangrep traff boligbygg og infrastruktur i Ukraina og drepte minst 19 personer bare timer før en ensidig erklært våpenhvile i forbindelse med julehøytiden. Både Kyiv og andre byer ble rammet, og angrepene skadet blant annet en barnehage og skoler. Hendelsen understreker den ekstreme usikkerheten rundt diplomatiske initiativer og våpenhvileforsøk i konflikten.",
-    "why_it_matters": "De fortsatte ødeleggelsene illustrerer at det humanitære og sikkerhetsmessige presset på Ukraina forblir intenst på tross av forsøk på midlertidige pauser i kamphandlingene.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Brudd på tillit før varslede våpenhviler kan forlenge krigen ytterligere og øke presset på vestlige allierte for å levere mer luftvernstøtte."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Nordmann dømt til fire års fengsel for jaktammunisjon i Russland",
-    "summary": "Den 66 år gamle nordmannen Odd Rune Berg er i en russisk domstol dømt til fire års fengsel etter at russiske tollere fant tolv jaktpatroner gjenglemt i bilen hans. Forsvareren karakteriserer forholdet som en bagatellmessig forglemmelse, varsler anke og ber norske myndigheter engasjere seg sterkere. Saken reflekterer det svært anstrengte forholdet mellom Russland og vestlige land etter invasjonen av Ukraina.",
-    "why_it_matters": "Dommen understreker den overhengende risikoen for utenlandske borgere som reiser inn i Russland i en tid med dyp diplomatisk krise.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Slike strenge domfellelser kan føre til at Utenriksdepartementet skjerper sine reiseråd og fraråder all unødvendig grensekryssing inn i Russland."
-     }
-    ],
-    "sources": [
-     {
-      "name": "NRK",
-      "url": "https://www.nrk.no/artikkel/odd-rune-berg-domt-til-fire-ars-fengsel-i-russland-1536835",
-      "paywall": false
-     },
-     {
-      "name": "VG",
-      "url": "https://www.vg.no/nyheter/i/wd8LPo/odd-rune-berg-66-dom-klar-i-russisk-rett?utm_medium=rss",
       "paywall": false
      }
     ]
