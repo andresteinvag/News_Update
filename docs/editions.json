@@ -1,5 +1,373 @@
 [
  {
+  "id": "2026-12-27-20",
+  "hour": 20,
+  "date": "2026-12-27",
+  "generated": "27.12.2026 23:46",
+  "market_checked": "27.12.2026 23:46",
+  "markets": [
+   {
+    "name": "Brent-olje",
+    "symbol": "BZ=F",
+    "unit": "USD/fat",
+    "value": 87.94,
+    "change_pct": 0.0,
+    "timestamp": "24.12 kl. 19:43",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Oslo Børs (OSEBX)",
+    "symbol": "^OSEBX",
+    "unit": "indekspoeng",
+    "value": 2154.98,
+    "change_pct": 0.0,
+    "timestamp": "23.12 kl. 00:00",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "S&P 500",
+    "symbol": "^GSPC",
+    "unit": "indekspoeng",
+    "value": 7430.93,
+    "change_pct": 0.0,
+    "timestamp": "24.12 kl. 19:41",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "symbol": "^IXIC",
+    "unit": "indekspoeng",
+    "value": 25187.15,
+    "change_pct": 0.0,
+    "timestamp": "24.12 kl. 20:15",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Dow Jones",
+    "symbol": "^DJI",
+    "unit": "indekspoeng",
+    "value": 50539.15,
+    "change_pct": 0.0,
+    "timestamp": "24.12 kl. 19:50",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "STOXX Europe 600",
+    "symbol": "^STOXX",
+    "unit": "indekspoeng",
+    "value": 658.61,
+    "change_pct": 0.0,
+    "timestamp": "24.12 kl. 18:00",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Nikkei 225",
+    "symbol": "^N225",
+    "unit": "indekspoeng",
+    "value": 60245.04,
+    "change_pct": 0.0,
+    "timestamp": "25.12 kl. 07:45",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Hang Seng",
+    "symbol": "^HSI",
+    "unit": "indekspoeng",
+    "value": 22697.41,
+    "change_pct": 0.0,
+    "timestamp": "24.12 kl. 05:09",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   }
+  ],
+  "overview": "Romjulen preges av geopolitisk posisjonering i forkant av et nytt år, der USAs varslede eksportrestriksjoner på avansert teknologi og signaler om samtaler med Iran setter dagsordenen. Samtidig rettes oppmerksomheten i finansmarkedene mot det amerikanske rentenivået og nye reguleringsgrep i det norske bolig- og leiemarkedet.",
+  "stories": [
+   {
+    "title": "Trump slipper gjennom nye restriksjoner på brikkeeksport til Kina",
+    "summary": "USAs påtroppende president Donald Trump varsler at han vil la et lovforslag om strengere eksportkontroll på avanserte databrikker tre i kraft uten hans formelle underskrift. Selv om Trump har uttrykt skepsis og hevdet at loven kan skade relasjonen til Kina, blokkerer han den ikke. Tiltaket vil ytterligere stramme inn Kinas tilgang til avanserte brikker for kunstig intelligens og produksjonsutstyr.",
+    "why_it_matters": "Lovverket forsterker den teknologiske handelskrigen mellom verdens to største økonomier, med direkte konsekvenser for globale forsyningskjeder og internasjonale teknologiselskaper.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Handel",
+      "effect": "Strengere eksportkontroller kan føre til motreaksjoner fra kinesiske myndigheter og ytterligere oppsplitting av de globale forsyningskjedene for teknologi."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Teknologiselskaper med betydelig omsetning rettet mot Kina risikerer lavere inntektsvekst, noe som kan legge press på verdsettelsen av halvlederaksjer."
+     },
+     {
+      "area": "Regulering",
+      "effect": "Vestlige allierte kan oppleve økt press fra Washington om å samkjøre sine nasjonale eksportregler for å hindre omgåelse av teknologiblokaden."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "USA søker direkte samtaler med Iran samtidig som atomspenningen tiltar",
+    "summary": "En høytstående iransk tjenestemann hevder at USAs påtroppende visepresident J.D. Vance har oversendt en henvendelse med ønske om direkte samtaler mellom landene. Henvendelsen kommer parallelt med uttalelser fra sjefen for Irans atomenergibyrå om at landets kjernefysiske aktiviteter nå er mer omfattende enn noen gang tidligere. Samtidig opprettholdes et høyt konfliktnivå i regionen etter nye israelske angrep mot mål i Libanon.",
+    "why_it_matters": "Eventuelle diplomatiske gjennombrudd eller eskaleringer i Midtøsten påvirker direkte energipriser, fraktruter og risikopremien i verdensøkonomien.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Usikkerhet rundt det diplomatiske sporet og atomsituasjonen kan gi svingninger i råoljeprisene dersom markedet frykter forstyrrelser i forsyningene fra Persiabukta."
+     },
+     {
+      "area": "Geopolitikk",
+      "effect": "Direkte dialog mellom Washington og Teheran kan potensielt dempe faren for en bredere regional storkrig dersom partene finner forhandlingsrom."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "VG",
+      "url": "https://www.vg.no/nyheter/i/pMp8n6/iran-usa-har-bedt-om-direkte-samtaler?utm_medium=rss",
+      "paywall": false
+     },
+     {
+      "name": "CNBC International",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXBVNGFheU5CWHE5ZHdVSWo5SFAxT2docUlRaE5kME5jdlBxX1lRVEVKZm82a3FpTF9TUU9YNUFQemJXei1RMzA3MDh5Tk1zbFZNXzNVMVJWejNVZ1Vtb0wta1VuRnFGcXA1Q2ZUUWdJZzM4MHdMNGtlYTY3WkctVVIyNmNTZmNkSnFnS3FKZFMyWEdtWlphX2ptb0VnUHNaeWtzc9IBqgFBVV95cUxQYlc5dkJnMGRjaUtQbkJZTDhJUm5oZjZmZTJrLXFaYkJEVnpnUXBEQWtoZXR4SW9UckhXWm1BdndaQmdGWm9CT0F3Rmphekl1Z1ZtY3V5M1FjOTU1Yy1vMk9pb2p5WTFMZnN2ZzBtcXY1bnp5MnFIODdqcmV3cTlQY2RGSWt1RHJFZlVQc1cxZHE5b0xCVnRUeVJ3dlpCejAyWFFXWWp0QVBKdw?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Obligasjonsmarkedet avventer Fed-referat i årets siste handelsdager",
+    "summary": "Investorer i det amerikanske rentemarkedet retter oppmerksomheten mot det kommende møtereferatet fra Federal Reserve i en ellers handelsmessig rolig romjulsuke. Markedsaktørene søker klarere signaler om hvor raskt styringsrenten kan kuttes fremover i lys av frykt for vedvarende inflasjonspress. Utsikter til at rentene kan bli holdt høye over lengre tid har skapt fornyet usikkerhet om hvorvidt pengepolitikken vil bremse den økonomiske veksten.",
+    "why_it_matters": "Amerikanske statsrenter danner grunnlaget for globale lånekostnader, kapitalflyt og verdsettelsen av risikoaktiva over hele verden.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Renter",
+      "effect": "Dersom referatet signaliserer en mer haukeaktig tone, kan lange statsrenter stige og forsinke forventede rentekutt også i andre vestlige økonomier."
+     },
+     {
+      "area": "Kronekurs",
+      "effect": "Høyere amerikanske renter over lengre tid kan styrke dollaren og dermed holde den norske kronen under fortsatt svekkelsespress."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Vedvarende høye kapitalkostnader kan dempe risikoviljen blant investorer og tynge selskaper med høy gjeldsbelastning inn i det nye året."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSExiMGV5dVRzUk54UG05ZnUtOG9GOFFBVktxekdkUGd4Q3dTZUU2Z05oSUdfS3dWQUI0VmNjNXMtWWJFZ2lCSFlXS3VIOVdnTXVkTXdvTEZWZVdIalltMkJkN1pnSDhlUnUyZmpZUHZFekt2Zk4ybzNyM1VXZHlVeHlyUldnbGNNRHBWQkxnYnJMYjg5VVFKbEhGSVpYOEVXQk5WdHBmYm5DbzJYTVM1dmd2SQ?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "E24",
+      "url": "https://e24.no/boers-og-finans/i/ezPgBO/vil-uro-utloese-en-resesjon-i-usa?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Kappløp om AI-minnebrikker samtidig som gjeldsforsikring på AI-investeringer stiger",
+    "summary": "Sørkoreanske SK Hynix fremskynder produksjonen av neste generasjons minnebrikker, HBM4E, for å sikre sitt forsprang i den raskt voksende sektoren for kunstig intelligens. Samtidig meldes det om at kostnaden for å forsikre gjelden til AI-relaterte infrastrukturselskaper har steget til rekordhøye nivåer i kredittmarkedet. Kontrasten belyser spenningen mellom massive investeringsplaner og økende bekymring for den finansielle risikoen ved teknologisatsingen.",
+    "why_it_matters": "AI-bølgen har vært hovedmotoren bak det globale børsoppsvinget, og tegn til finansiell slitasje eller endret risikoprising kan gi ringvirkninger i kapitalmarkedene.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Dyrere gjeldsfinansiering kan tvinge teknologiselskaper til å prioritere hardere blant kostbare datasenterprosjekter og infrastrukturinvesteringer fremover."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Økt fokus på lønnsomhet fremfor ren vekst kan utløse korreksjoner blant høyt prisede selskaper som leverer maskinvare til AI-sektoren."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR3FFYlFQRmxvY1ZIODIwb0UtZW95eTZGck1LWlkxWXZsQzZtTk40N08wc0JxbW1leHFuU29hb21vdkVmNnl6b1BXNHZtWVBGZjRHbmZvMmd1MU5qRXR4WU1wTkdPbFRtTUNLS09ubXliTzJnWVBNOXZVX0I2WmJRVFlTWVhhcmsxWDdfQ1otbl9LRWk0VHZENGJjblItR1JwQ2pjVk1Bd0p4LXd0S2JHY2hn?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTy1fQTAxdWVwc0Q4Um10XzhwT1doYk03X2ZnRW5jU2NjQTN3MDV3Yk13ZkNKMEhwQmVVbzZmbXpPRE1rZHJYTXlWZVhEYXBqcTRZVUdublNYLS1QY1k1Yzd3ckc2ZGhrZW1kRjNmbW5DOVpHNENtbmE3MFBzTXVBdnNlVlg?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Regjeringen åpner for kommunale forbud mot Airbnb og korttidsutleie",
+    "summary": "Regjeringen vurderer å gi norske kommuner lovhjemmel til å forby eller innføre strenge begrensninger på korttidsutleie via plattformer som Airbnb. Formålet er å dempe presset på boligmarkedet i pressområder og sikre at helårsboliger ikke forsvinner ut av det ordinære leiemarkedet. Forslaget møter imidlertid skepsis fra lokalpolitikere som frykter svekket turisttilbud og inngrep i privat eiendomsrett.",
+    "why_it_matters": "Reguleringen kan endre rammevilkårene for boliginvesteringer og påvirke tilgangen på utleieboliger i norske byer og typiske turistdestinasjoner.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Bolig",
+      "effect": "Et eventuelt forbud kan føre til at flere leiligheter legges ut for langtidsleie, noe som kan bidra til å bremse den kraftige leieprisveksten i pressområder."
+     },
+     {
+      "area": "Forbrukere",
+      "effect": "Boligeiere som har basert sin personlige økonomi eller lånebetjening på korttidsutleie risikerer betydelig lavere ekstrainntekter dersom regelverket strammes inn."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Tradisjonelle hoteller og overnattingssteder kan oppleve økt etterspørsel og bedre belegg dersom konkurransen fra private korttidsutleiere begrenses lokalt."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/naeringsliv/i/dJmPkB/aapner-for-airbnb-forbud-svaert-skeptisk?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Stadig lavere folkelig støtte til norsk vindkraftutbygging",
+    "summary": "En fersk undersøkelse viser at den folkelige støtten til vindkraftproduksjon i Norge fortsetter å falle, og at skepsisen også er markant blant innbyggere som har levd nær vindturbiner over flere år. Den økende motstanden kommer på et tidspunkt der industrien og det grønne skiftet etterspør betydelig mer fornybar kraft i årene som kommer. Skepsisen omfatter både landbasert vindkraft og debatten om naturinngrep kontra industrielt kraftbehov.",
+    "why_it_matters": "Manglende lokal aksept gjør det krevende for myndighetene å realisere utbyggingsmål, noe som kan gi kraftunderskudd og høyere strømpriser for norsk næringsliv på sikt.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Tregere utbygging av ny fornybar kraft kan føre til at det norske kraftoverskuddet krymper raskere enn forventet mot slutten av tiåret."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Kraftkrevende industriprosjekter og nyetableringer kan bli satt på vent dersom tilgangen på rikelig og rimelig kraft ikke kan garanteres fremover."
+     },
+     {
+      "area": "Regulering",
+      "effect": "Politikere kan bli tvunget til å kompensere berørte vertskommuner med enda høyere skatteinntekter for å sikre lokal aksept for konsesjoner."
+     }
+    ],
+    "sources": [
+     {
+      "name": "NRK",
+      "url": "https://www.nrk.no/artikkel/stotten-til-vindkraft-gar-ned-1537020",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Vannkraftmangel skaper ny geopolitisk gnisning mellom USA og Canada",
+    "summary": "Kapasitetsproblemer og sviktende vannføring i nordamerikansk vannkraft har utløst en ny konfliktflate i handels- og energiforholdet mellom USA og Canada. De to nabolandene er tett integrert i det regionale kraftnettet, men synkende vannkraftreserver setter eksportavtaler og nasjonal forsyningssikkerhet under press. Uenigheten oppstår samtidig som industrielt strømbehov fra både datasentre og elektrifisering øker kraftig på begge sider av grensen.",
+    "why_it_matters": "Energisamarbeid mellom USA og Canada har lenge vært en bærebjelke for stabilitet i det nordamerikanske kraftmarkedet, og friksjon her kan påvirke regionale energipriser.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Reduserte kraftleveranser på tvers av grensen kan drive opp engrosprisene på elektrisitet i de nordøstlige delene av USA i perioder med høy etterspørsel."
+     },
+     {
+      "area": "Handel",
+      "effect": "Gnisningene kan føre til krav om reforhandling av bilaterale energiavtaler og innføring av nasjonale restriksjoner på krafteksport for å trygge eget forbruk."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLTFLRC11bUg3TF9ub0tmM2NZM21pNFFDcWhLOElhbXZYXzJsYkNzZ1o3TnA4X3dXQzZjMjlFUnlFYTh1ODFGdEVWeUV1SE11cEY4UXdJSmE1ZktpZ25tbG5SUzJpNDgyNEJMUHpfb0pESHBMbjloSWgtZFVpMWZOTTZVaGU?oc=5",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "Studentbevegelsens kandidat erklærer seier i Serbias presidentvalg",
+    "summary": "Kjemiprofessor og politisk nykommer Radomir Saičić, som støttes av landets studentbevegelse, har erklært seier i det serbiske presidentvalget. Saičić lå an til en overveldende seier i et valg som bekrefter den sterke medvinden for bevegelsen som utfordret det etablerte styret tidligere i høst. Opposisjonen har imidlertid vært splittet, og valgprosessen har skapt store politiske bølger i landet.",
+    "why_it_matters": "Valgutfallet markerer et markant generasjonsskifte og kan endre Serbias diplomatiske balansegang mellom Den europeiske union og Russland.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "En ny politisk ledelse med utspring i studentbevegelsen kan bidra til å dreie landets utenrikspolitiske kurs nærmere europeisk integrasjon på sikt."
+     }
+    ],
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Minst 21 omkom i trengsel før konsert i Kameruns hovedstad",
+    "summary": "Minst 21 mennesker mistet livet og over 30 ble skadet i en alvorlig trengsel ved et militærstadion i Yaoundé i Kamerun. Tragedien inntraff da tusenvis av musikkfans forsøkte å presse seg gjennom trange innganger i forkant av en konsert med den fransk-kongolesiske rapperen Tiakola. Lokale myndigheter har igangsatt etterforskning av sikkerhetstiltakene og organiseringen rundt arrangementet.",
+    "why_it_matters": "Ulykken retter et skarpt søkelys mot manglende sikkerhetsrutiner og kapasitetskontroll ved store offentlige arrangementer i regionen.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Samfunn",
+      "effect": "Hendelsen vil trolig føre til krav om strengere offentlig regulering av store kulturarrangementer og bedre beredskap ved store arenaer."
+     }
+    ],
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "paywall": false
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Ukraina angriper mål i Russland med egenproduserte ballistiske missiler",
+    "summary": "Ukrainas president Volodymyr Zelenskyj opplyser at landet for første gang har utført et angrep dypt inne i Russland utelukkende ved hjelp av innenlandsk utviklet missil- og ballistisk teknologi. Angrepet markerer et teknologisk og militært skritt fremover for Ukrainas egen forsvarsindustri. Utviklingen skjer parallelt med at russiske missil- og droneangrep fortsetter å ramme ukrainske byer og infrastruktur etter julehelgen.",
+    "why_it_matters": "Egenproduserte langtrekkende våpen reduserer Ukrainas avhengighet av vestlige tillatelser til å angripe mål på russisk territorium, noe som endrer krigens dynamikk.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Ukrainas evne til å ramme militære mål på russisk jord uten vestlige våpen kan eskalere krigshandlingene og øke usikkerheten i europeisk sikkerhetspolitikk."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     },
+     {
+      "name": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQREV4a2NQdTVDQU5KVVVITkd0WVFIaXRPeW4zZE5EU3RsZkpwVDVMeXNyY2pEbDVEaGdFX2hvSHRyQXZrTzFVSERJcEpRTng5YVJDWHJLT0Z0aGNqODN5bm5VS0RYcW1zR2R5WEJ1TE9xclo3Vll0a1Z4RWRWYmV4dw?oc=5",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-27-08",
   "hour": 8,
   "date": "2026-12-27",
@@ -1106,320 +1474,6 @@
      {
       "name": "Associated Press",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-12-24-08",
-  "hour": 8,
-  "date": "2026-12-24",
-  "generated": "24.12.2026 15:29",
-  "market_checked": "24.12.2026 15:29",
-  "markets": [
-   {
-    "name": "Brent-olje",
-    "symbol": "BZ=F",
-    "unit": "USD/fat",
-    "value": 87.58,
-    "change_pct": -0.9276018099547589,
-    "timestamp": "24.12 kl. 15:20",
-    "previous_missing": false,
-    "status": "Siste handel"
-   },
-   {
-    "name": "Oslo Børs (OSEBX)",
-    "symbol": "^OSEBX",
-    "unit": "indekspoeng",
-    "value": 2154.98,
-    "change_pct": 0.21671193124743748,
-    "timestamp": "23.12 kl. 00:00",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "S&P 500",
-    "symbol": "^GSPC",
-    "unit": "indekspoeng",
-    "value": 7399.08,
-    "change_pct": 1.122876838888498,
-    "timestamp": "24.12 kl. 15:30",
-    "previous_missing": false,
-    "status": "Siste handel"
-   },
-   {
-    "name": "Nasdaq Composite",
-    "symbol": "^IXIC",
-    "unit": "indekspoeng",
-    "value": 25125.256,
-    "change_pct": 1.6231056837173519,
-    "timestamp": "24.12 kl. 15:30",
-    "previous_missing": false,
-    "status": "Siste handel"
-   },
-   {
-    "name": "Dow Jones",
-    "symbol": "^DJI",
-    "unit": "indekspoeng",
-    "value": 50279.24,
-    "change_pct": 0.8039982180598981,
-    "timestamp": "24.12 kl. 15:30",
-    "previous_missing": false,
-    "status": "Siste handel"
-   },
-   {
-    "name": "STOXX Europe 600",
-    "symbol": "^STOXX",
-    "unit": "indekspoeng",
-    "value": 657.07,
-    "change_pct": -0.036512452267556395,
-    "timestamp": "24.12 kl. 15:15",
-    "previous_missing": false,
-    "status": "Siste handel"
-   },
-   {
-    "name": "Nikkei 225",
-    "symbol": "^N225",
-    "unit": "indekspoeng",
-    "value": 60615.39,
-    "change_pct": 0.6956535606727599,
-    "timestamp": "24.12 kl. 07:45",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Hang Seng",
-    "symbol": "^HSI",
-    "unit": "indekspoeng",
-    "value": 22697.41,
-    "change_pct": 0.45995550045609956,
-    "timestamp": "24.12 kl. 05:09",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   }
-  ],
-  "overview": "Verdensøkonomien preges av at USA og Kina forlenger sin handelsvåpenhvile med seks måneder, noe som løfter stemningen i globale aksjemarkeder. Samtidig merkes det at sentralbanker globalt vurderer å avvente ytterligere renteøkninger ettersom inflasjonspresset dempes og råvareprisene flater ut.",
-  "stories": [
-   {
-    "title": "USAs og Kinas forlengelse av handelsvåpenhvilen",
-    "summary": "USA og Kina er blitt enige om å forlenge sin gjeldende handelsvåpenhvile i ytterligere seks måneder. Dette bidrar til å dempe usikkerheten rundt tollsatser og internasjonal vareflyt.",
-    "why_it_matters": "Redusert handelstollfrykt bedrer forutsigbarheten for globale leverandørkjeder og gir økt risikoappetit i internasjonale aksjemarkeder.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Redusert geopolitisk handelstollrisiko kan styrke investorenes tillit og løfte verdsettelsen av sykliske selskaper med store globale verdikjeder."
-     },
-     {
-      "area": "Handel",
-      "effect": "Forlenget våpenhvile gir eksportører og importører mer tid til å tilpasse seg uten at nye straffetollmurer rammer den globale vareflyten."
-     },
-     {
-      "area": "Renter",
-      "effect": "Mindre inflasjonspress fra tolløkninger kan gjøre at sentralbankene i større grad kan fokusere på innenlandsk vekst snarere enn importerte prissjokk."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Nederlandsk rettsinstans stanser salget av Metas smartbriller",
-    "summary": "En domstol i Amsterdam har pålagt Meta å stanse alt salg av sine kamerabaserte smartbriller i Nederland med umiddelbar virkning. Bakgrunnen er strenge personvernbekymringer knyttet til opptak av forbrukere uten eksplisitt samtykke.",
-    "why_it_matters": "Saken kan skape presedens for hvordan europeiske personvernmyndigheter vil regulere nye bærbare teknologiprodukter med innebygd kunstig intelligens og kameraer.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Strengere europeisk håndheving av personvern kan påføre teknologiselskaper økte kostnader til produktutvikling og tvinge fram kostbare endringer i maskinvaren."
-     },
-     {
-      "area": "Regulering",
-      "effect": "Nasjonale domstolers inngripen viser at EUs regelverk for personvern og digital sikkerhet håndheves strengere mot store plattformselskaper."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Økt regulatorisk motstand i Europa kan redusere vekstpotensialet for nye forbrukerelektronikksegmenter hos store teknologigiganter."
-     }
-    ],
-    "sources": [
-     {
-      "name": "NRK",
-      "url": "https://www.nrk.no/artikkel/nederland-forbyr-meta-briller-1536906",
-      "paywall": false
-     },
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "ESB signaliserer pause i rentehevingene",
-    "summary": "Den europeiske sentralbanken (ESB) vurderer å ta en pause i sine rentehevinger på det kommende møtet, ifølge sentralbanktoppen Yannis Stournaras. Årsaken er at inflasjonen viser tydeligere tegn til å bevege seg mot målet.",
-    "why_it_matters": "En stabilisering i eurosonens rentenivå gir forutsigbarhet for europeisk næringsliv og påformer indirekte renteforventningene også i de nordiske landene.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Renter",
-      "effect": "Lavere sannsynlighet for ytterligere pengepolitisk innstramming kan presse markedsrentene i europeiske obligasjonsmarkeder videre nedover."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Sikringen mot ytterligere renteøkninger kan dempe gjeldsbelastningen for husholdninger med flytende boliglån i eurosonen."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Utsiktene til en rentetopp gjør rentefølsomme sektorer som eiendom og vekstaksjer relativt mer attraktive for institusjonelle investorer."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkc3ejIyYk85alpraENzbFh5QWhtVE5SbWxTbjVFSHNtMjRPSjd5Mk9UNWZJcHlGdlNqb2ZwY2tPTjVmSU1RMUM4bXBUc1huRElWaFYwUkhqUV8zdlVvN1NwNTZEUi1PUlM0eVdMT0Z2RllHeF9JUGdqVHM3d3M1MU8wMHdSTGJFZ1B1cW9YNmZ5QUNJN0tMTzVPZ0dfMU9ydXhvSW9Sa3RPb0phYkE?oc=5",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Fallende europeiske gasspriser gir lettelser for energikrevende industri",
-    "summary": "Europeiske gasspriser er på vei mot sin lengste rekke med ukenedganger siden 2023, tross vinterkulden. Dette skyldes stabile lagre og tilfredsstillende forsyning av flytende naturgass (LNG).",
-    "why_it_matters": "Lavere energikostnader bedrer konkurransekraften for europeisk industri og reduserer faren for et nytt inflasjonssjokk i næringslivet.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Energi og råvarer",
-      "effect": "Lavere gasspriser reduserer produksjonskostnadene for kraftkrevende foretak, noe som kan bedre deres operative marginer."
-     },
-     {
-      "area": "Inflasjon",
-      "effect": "Svakere energipriser demper det samlede prispresset i vare- og tjenesteproduksjonen gjennom lavere underliggende kostnadsinflasjon."
-     },
-     {
-      "area": "Offentlige finanser",
-      "effect": "Mindre press på energisubsidier og offentlige støtteordninger frigjør kapital til andre budsjettformål i europeiske land."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONTRXb0p0bVRXd0tmelVNQ3NQTHNfbEZMeWtZNUUwcVU2U1pwN3MxaDU2X1VBQ3pBeG9VUVd6b25wWEh3U2NnY0ZYQmxOd1BtYlZLamZ2cFNEbkJqaWtUcHAtZzlxdHRYS0owZm8zT1JRekNZMG5YUS03cHBxbjd2YUVZX3JlYkpXQnhJQVFCY2JvY1Q5d3lkUW42R0pQQnhaLXFrLXVxdjFXb0RpRUkwZlBNRQ?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Arbeidsmarkedet snur i favør av norske arbeidsgivere foran 2027",
-    "summary": "Norske bedrifter opplever at det stramme arbeidsmarkedet er i ferd med å løsne opp, og næringslivet melder om en mer balansert situasjon inn mot det nye året. Rekrutteringsutfordringene avtar i flere sektorer.",
-    "why_it_matters": "Lavere lønnsvekstpress og økt tilgang på arbeidskraft kan dempe inflasjonspresset i norsk økonomi og gjøre det enklere for Norges Bank å vurdere rentekutt.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Arbeidsmarked",
-      "effect": "Redusert konkurranse om arbeidskraften kan dempe den årlige lønnsveksten og styrke bedriftene sin lønnsomhet."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Svakere vekst i reallønningene som følge av lavere lønnstillegg kan dempe den private konsumveksten i handelsstanden."
-     },
-     {
-      "area": "Renter",
-      "effect": "Mindre press på kostnadssiden hos bedriftene reduserer risikoen for en pris- og lønnsspiral, noe som gir Norges Bank større fleksibilitet."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Dagens Næringsliv",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY21xODRCQ1R0Tkh0NDROWjVqYy1kZmhCUlhYbFI3WG1xem1uemdxT2E4TTczanhGMHo5ejFtbFdRMnVsT01TTFU5aFNDeWpyM3hoeGxpUl81c3hmRHVFVDdKdm1RbmFOVTFJM1hoT2haVWUtNzNyVExHZ1pORWtJc2FENG9nbDZQRjQ4VHdISEpoX2ZBTWVPaF96azU0RlhaMFJmVXZRQ01MMG1yNzItaDhzVVJXNjhwQTJyUmN2RmlvVlRH?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Datainnbrudd rammer norsk bank og blottlegger sårbarhet",
-    "summary": "Lea Bank har vært utsatt for et alvorlig datainnbrudd hvor uvedkommende fikk tilgang til bankens kundeportal i nesten to uker. Sensitive personopplysninger har kommet på avveie.",
-    "why_it_matters": "Saken understreker de økende operasjonelle risikoene og kostnadene finansinstitusjoner står overfor knyttet til avanserte cybertrusler.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Strengere krav til digital sikkerhet kan tvinge finansforetak til å øke investeringene i IT-infrastruktur og beredskap."
-     },
-     {
-      "area": "Regulering",
-      "effect": "Datatilsynet og Finanstilsynet kan ilegge strenge sanksjoner og pålegge skjerpede kontroller for å sikre bedre beskyttelse av kundeinformasjon."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Redusert tillit til digitale finansløsninger kan oppstå midlertidig hos berørte kunder som rammes av identitetstyveri eller svindelforsøk."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/boers-og-finans/i/3BJwx9/datainnbrudd-i-bank-personopplysninger-paa-avveie?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "Fortsatt uro og anklager om brudd på julevåpenhvilen i Ukraina",
-    "summary": "Russland og Ukraina anklager hverandre gjensidig for å ha brutt den midlertidige julevåpenhvilen, til tross for at vestlige ledere har oppfordret til en lengre forlengelse inn i januar.",
-    "why_it_matters": "De stadige bruddene viser hvor krevende det er å få i stand varige fredsforhandlinger i en av nyere tids mest intense konflikter.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Mangelen på reell vilje til varig våpenhvile opprettholder den høye sikkerhetspolitiske spenningen mellom Russland og Nato-landene."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Tidligere landslagsspiller Erik Solér er død",
-    "summary": "Den kjente fotballspilleren, treneren og lederen Erik Solér har gått bort, 66 år gammel. Han huskes som en markant skikkelse i norsk fotballhistorie.",
-    "why_it_matters": "Solérs bortgang markerer slutten på en fargerik æra for norsk idrett og næringsliv tilknyttet fotballen.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Samfunn",
-      "effect": "Sorgen og oppmerksomheten rundt hans bortgang samler store deler av det norske idrettsmiljøet i minneord."
-     }
-    ],
-    "sources": [
-     {
-      "name": "NRK",
-      "url": "https://www.nrk.no/artikkel/erik-soler-er-dod-en-ordentlig-fargeklatt-1536894",
-      "paywall": false
-     },
-     {
-      "name": "Aftenposten",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5feWg4UFU0aEdjazNqLXdKV20zUjdEU0JvQjFBQ2NhQjd3Rkh1Z2pYcGNma0h2d2lYSXFVNHY4Y3RsRVBEWnNiQ0R6YmpaLU44NF9HanRrSVB4R1duOTF1T3FDdVJfNHpmcll3cw?oc=5",
       "paywall": false
      }
     ]
