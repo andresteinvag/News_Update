@@ -1,5 +1,252 @@
 [
  {
+  "id": "2026-12-30-08",
+  "hour": 8,
+  "date": "2026-12-30",
+  "generated": "30.12.2026 15:46",
+  "market_checked": "30.12.2026 15:46",
+  "markets": [
+   {
+    "name": "Brent-olje",
+    "symbol": "BZ=F",
+    "unit": "USD/fat",
+    "value": 84.96,
+    "change_pct": -2.925045703839124,
+    "timestamp": "30.12 kl. 15:37",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "Oslo Børs (OSEBX)",
+    "symbol": "^OSEBX",
+    "unit": "indekspoeng",
+    "value": 2188.25,
+    "change_pct": 0.9484751048350892,
+    "timestamp": "15:47 CET",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "S&P 500",
+    "symbol": "^GSPC",
+    "unit": "indekspoeng",
+    "value": 7400.32,
+    "change_pct": -0.10245804822143212,
+    "timestamp": "30.12 kl. 15:47",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "symbol": "^IXIC",
+    "unit": "indekspoeng",
+    "value": 24987.379,
+    "change_pct": -0.14860995802205013,
+    "timestamp": "30.12 kl. 15:47",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "Dow Jones",
+    "symbol": "^DJI",
+    "unit": "indekspoeng",
+    "value": 50452.43,
+    "change_pct": -0.12659260224109348,
+    "timestamp": "30.12 kl. 15:48",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "STOXX Europe 600",
+    "symbol": "^STOXX",
+    "unit": "indekspoeng",
+    "value": 663.84,
+    "change_pct": 0.35070746160359434,
+    "timestamp": "30.12 kl. 15:33",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "Nikkei 225",
+    "symbol": "^N225",
+    "unit": "indekspoeng",
+    "value": 61060.46,
+    "change_pct": 1.8569486150078252,
+    "timestamp": "30.12 kl. 07:45",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Hang Seng",
+    "symbol": "^HSI",
+    "unit": "indekspoeng",
+    "value": 22723.81,
+    "change_pct": 1.5201342057001854,
+    "timestamp": "30.12 kl. 09:09",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   }
+  ],
+  "overview": "Årets nest siste handelsdag preges av forsiktig optimisme i aksjemarkedene og økende spenning knyttet til kommende rentesignaler fra den amerikanske sentralbanken. Samtidig skaper nylige geopolitiske hendelser i Karibia og vedvarende forsyningskjedeutfordringer usikkerhet i råvare- og energimarkedene.",
+  "stories": [
+   {
+    "title": "Wall Street venter på rentesignaler fra Fed",
+    "summary": "Onsdag kveld publiserer den amerikanske sentralbanken referatet fra sitt siste rentemøte, noe som kan gi klare svar på om det kommer en renteøkning allerede i januar.",
+    "why_it_matters": "Rentebeslutninger i USA setter standarden for globale finansmarkeder og påvirker direkte rente- og kroneutviklingen i Norge.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Renter",
+      "effect": "Forventninger om strengere pengepolitikk kan presse markedsrentene oppover og øke lånekostnadene for både bedrifter og husholdninger globalt."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Høyere lange renter kan redusere nåverdien av fremtidige kontantstrømmer og legge press på verdsettelsen av vekst- og teknologiselskaper."
+     },
+     {
+      "area": "Kronekurs",
+      "effect": "Større renteforskjeller mellom Norge og USA kan svekke kronekursen dersom Norges Bank holder igjen takten i renteendringene."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/boers-og-finans/i/pMpzEG/wall-street-aapner-opp-venter-rentesignaler?utm_medium=rss",
+      "paywall": true
+     },
+     {
+      "name": "CNBC International",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53X1pic05teW5ya0xiYlkzZzNjU1huSjBVX2c2RXdfOUtWaEpsaGFuRnJCUFRhTVZJWUtKTDRXVUZNREdnbk5PdzBDVDVubS02Wi1yRHpPckpGV0hXV3Nia01raG5qMktCYTVVZ3g4WdIBdEFVX3lxTFB0dkZycGdzWjhqQ09kdndzNV9nbnJLQTZ5MnlTNklPZURnaDVyNWhBYjcwTDVGWFZ1cGtidGlwaGo3NERfQmNhSFB5QnZieTRvVHNYLU1NS1RfOEQzX2ctdUdDb2JsSHhJM0xjeEIwTHRua2Zt?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Jens Stoltenberg åpner for å bryte handlingsregelen i dårlige tider",
+    "summary": "Jens Stoltenberg varsler at det kan bli nødvendig å bruke mer enn tre prosent av Oljefondet dersom Norge havner i en dyp krise.",
+    "why_it_matters": "En oppmyking av handlingsregelen vil kunne endre rammene for norsk finanspolitikk og føre til økt offentlig pengebruk.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Offentlige finanser",
+      "effect": "Større uttak fra Oljefondet kan gi politikerne økt handlingsrom i krisetider, men det kan også fyre opp under innenlandsk inflasjon."
+     },
+     {
+      "area": "Kronekurs",
+      "effect": "Høyere oljefondbruk kan øke kronevekslingen og påvirke kronekursens verdi mot andre store internasjonale valutaer."
+     },
+     {
+      "area": "Renter",
+      "effect": "Utvidet offentlig pengebruk kan tvinge Norges Bank til å holde renten på et høyere nivå for å dempe etterspørselsveksten i økonomien."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/norsk-oekonomi/i/qOR58L/jens-stoltenberg-aapner-for-aa-bryte-handlingsregelen?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Strømregningen kan spise opp store deler av skattekuttet",
+    "summary": "Endringer som trer i kraft fra nyttår viser at økte strømkostnader kan motvirke effekten av lettelser i skatten for norske husholdninger.",
+    "why_it_matters": "Dette reduserer den reelle disponible inntekten for forbrukerne og kan dempe den private etterspørselen i detaljhandelen.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Forbrukere",
+      "effect": "Høyere faste utgifter til strøm betyr mindre penger til annetforbruk, noe som rammer handelsnæringen og tjenesteytende sektorer."
+     },
+     {
+      "area": "Inflasjon",
+      "effect": "Høye energipriser bidrar til å holde det generelle prispresset oppe, noe som gjør det krevende for Norges Bank å få inflasjonen ned til målet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/norsk-oekonomi/i/0v4d2o/dette-endres-fra-nyttaar-stroemregningen-kan-ta-hele-skattekuttet?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Visma-eierne frigjør 16,4 milliarder skattefritt",
+    "summary": "Eierne bak programvaregiganten Visma henter ut milliardverdier i en stor finansiell operasjon som kan tas ut uten skatt.",
+    "why_it_matters": "Slike store eieruttak belyser hvordan norske og internasjonale eiere tilpasser seg det skatterettslige regelverket.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Store kapitalfrigjøringer kan endre eierstrukturer og gi eierne midler til å reinvestere i nye vekstbedrifter eller oppstartsselskaper."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "At betydelige verdier tas ut skattefritt, kan forsterke den politiske debatten rundt utbytteskatt og formuesskatt for eiere."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUkk2d3RXamU3ejE3SlNRX29nbmxraFlnckticFQ0QmhrbUJ2MVI4S0JMUHFKTEsxTUdvSDhyRElFMkdnZlZ5RTJrN2pyR3IycTY1bTlyWE11YU5UWDNIb0NCNG5vOVlydkFCWDFtTVh5LTVMRFR5RW1QUW1KRXc2VG83SkxuTzZfcU5wU0owQ2c0cHB3YTlocWpzcEw5dDN1SlJRR3habFMzNldXRjl3?oc=5",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "USA og Cuba i ordskifte i FN etter militærangrep",
+    "summary": "FNs sikkerhetsråd og internasjonale ledere fordømmer USAs nylige militærangrep mot Cuba, mens diplomatene strides om lovligheten.",
+    "why_it_matters": "Konflikten øker den geopolitiske usikkerheten i regionen og skaper bekymring for stabiliteten i Latin-Amerika.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Angrepet isolerer USA diplomatisk og kan føre til at andre regimer søker tettere politisk og økonomisk samarbeid som mottrekk."
+     }
+    ],
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Harde kamper og fangeutveksling mellom Russland og Ukraina",
+    "summary": "Ukraina og Russland har gjennomført en større fangeutveksling i Belarus samtidig som nye dødelige angrep rammer frontlinjene.",
+    "why_it_matters": "Krigen fortsetter å skape store humanitære lidelser og setter sitt preg på den europeiske sikkerhetssituasjonen.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Sikkerhet",
+      "effect": "De vedvarende angrepene viser at partene fortsatt står langt fra hverandre til tross for diplomatiske forsøk på samtaler."
+     }
+    ],
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-28-08",
   "hour": 8,
   "date": "2026-12-28",
@@ -1143,310 +1390,6 @@
      {
       "name": "VG",
       "url": "https://www.vg.no/nyheter/i/2v3xEG/usa-samler-militaere-styrker-naer-cuba?utm_medium=rss",
-      "paywall": false
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-12-26-08",
-  "hour": 8,
-  "date": "2026-12-26",
-  "generated": "26.12.2026 14:51",
-  "market_checked": "26.12.2026 14:51",
-  "markets": [
-   {
-    "name": "Brent-olje",
-    "symbol": "BZ=F",
-    "unit": "USD/fat",
-    "value": 88.22,
-    "change_pct": 0.0,
-    "timestamp": "24.12 kl. 19:43",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Oslo Børs (OSEBX)",
-    "symbol": "^OSEBX",
-    "unit": "indekspoeng",
-    "value": 2154.98,
-    "change_pct": 0.0,
-    "timestamp": "23.12 kl. 00:00",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "S&P 500",
-    "symbol": "^GSPC",
-    "unit": "indekspoeng",
-    "value": 7430.93,
-    "change_pct": 0.0,
-    "timestamp": "24.12 kl. 19:41",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Nasdaq Composite",
-    "symbol": "^IXIC",
-    "unit": "indekspoeng",
-    "value": 25187.15,
-    "change_pct": 0.0,
-    "timestamp": "24.12 kl. 20:15",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Dow Jones",
-    "symbol": "^DJI",
-    "unit": "indekspoeng",
-    "value": 50539.15,
-    "change_pct": 0.0,
-    "timestamp": "24.12 kl. 19:50",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "STOXX Europe 600",
-    "symbol": "^STOXX",
-    "unit": "indekspoeng",
-    "value": 658.61,
-    "change_pct": 0.0,
-    "timestamp": "24.12 kl. 18:00",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Nikkei 225",
-    "symbol": "^N225",
-    "unit": "indekspoeng",
-    "value": 60245.04,
-    "change_pct": 0.0,
-    "timestamp": "25.12 kl. 07:45",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Hang Seng",
-    "symbol": "^HSI",
-    "unit": "indekspoeng",
-    "value": 22697.41,
-    "change_pct": 0.0,
-    "timestamp": "24.12 kl. 05:09",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   }
-  ],
-  "overview": "Nyhetsbildet i romjulen preges av geopolitisk uro med nye russiske angrep mot Ukraina og spenninger rundt USAs ambassade i Irak. Samtidig varsler Kina kapasitetskontroll innen sol- og batteriproduksjon, mens europeiske gasslagre viser tegn til stabilisering.",
-  "stories": [
-   {
-    "title": "Kina planlegger produksjonskontroll for solceller og batterier",
-    "summary": "Kinesiske myndigheter planlegger å innføre restriksjoner på kapasitetsveksten innen produksjon av solceller og batterier fra 2027. Målet er å dempe den massive overkapasiteten som har preget sektoren og presset globale marginer.",
-    "why_it_matters": "Dette kan bremse prisfallet på fornybar teknologi internasjonalt og påvirke investeringsbeslutninger i grønn industri globalt.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Redusert kinesisk overproduksjon kan løfte de globale markedsprisene og bedre marginene for vestlige produsenter av grønn teknologi."
-     },
-     {
-      "area": "Energi og råvarer",
-      "effect": "Høyere utstyrspriser kan midlertidig bremse utbyggingstakten for nye solkraftverk, men skape mer forutsigbare rammebetingelser på lang sikt."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR1JyRmpHTGhKZXBSSXdRLXV1N1FjNktweERkMEJIakNLV0RoamVFVmhkdzVodnpRQlJpdUs4Y2Vjc1BfYVJYeGJQN2xBeXdGZ0Zlc2RVeGRkaWlMcVdjczJSNDNMOGZhNW1XVnlCZWJKRnZjM1Nkc2s4MV9BRVlOUzZxRlJfTU5ueVpPZlJIRFNKcVp1YnllaEs4clJSbUFpeHY5ZEFDeW1RazBKelA4MWRkNA?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Avtagende tømming av europeiske gasslagre",
-    "summary": "Uttaket fra EUs gasslagre har avtatt, og lagernivåene ligger nå på linje med nivåene observert i 2021. Dette reduserer den umiddelbare faren for akutt energimangel gjennom resten av vintermånedene.",
-    "why_it_matters": "Utviklingen påvirker direkte europeiske gasspriser og dermed Norges eksportinntekter fra sokkelen.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Energi og råvarer",
-      "effect": "Mer komfortable lagernivåer kan legge en demper på gassprisene i Europa og redusere risikoen for prissjokk utover vinteren."
-     },
-     {
-      "area": "Offentlige finanser",
-      "effect": "Lavere eller mer stabile gasspriser kan redusere statens direkte petroleumsinntekter og dermed den løpende tilførselen til Statens pensjonsfond utland."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ0liem1OTWV6bUxmVnZIZUhsVWNHQU5PRjJfLU83T05Vc0JsZFVKWDlOMng5VXZRM2dlNDNyZWJ2OXVFa3dIY1NIM0xxcnc2RWpqbF9hUkl4VDNQa25YUTh5VHVUX0N4a1dTemJlX3VNLW1kQ3hQZ2QxVEl1UmNHNVRLRXNTTTVnQlFxWWdfYnlHZHNQVnRxSHBWdkV1QUNrRkVMVlBFMF9SQlFsQVlCNjZud0Y?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Dramatiske endringer i norsk arbeidsliv varslet",
-    "summary": "Ifølge E24 står norsk arbeidsliv overfor en omfattende endring som kan utgjøre hundretusenvis av kroner for mange ansatte. Endringen møtes med jubel fra fagforeningene, mens arbeidsgiverne uttrykker bekymring.",
-    "why_it_matters": "Endringer i norske lønns- eller pensjonsforhold kan gi betydelige utslag i bedriftenes kostnadsbilde og arbeidstakernes kjøpekraft.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Arbeidsmarked",
-      "effect": "Økte økonomiske rettigheter kan styrke arbeidstakernes disponible inntekt, men samtidig øke de samlede arbeidskraftkostnadene for bedriftene."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Bedriftenes driftsmarginer kan komme under press dersom kostnadsøkningen ikke lar seg velte over på sluttbrukerne i markedet."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/privatoekonomi/i/z0GJ2q/en-dramatisk-endring-for-norsk-arbeidsliv?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Kina mot skatterekord etter oppstramming overfor formuende",
-    "summary": "Kina er på vei mot å samle inn rekordhøye 300 milliarder dollar i inntektsskatt etter en omfattende innstramming rettet mot landets rikeste innbyggere. Myndighetene intensiverer skatteinndrivelsen for å bøte på strammere offentlige finanser.",
-    "why_it_matters": "En hardere skattelinje mot formuende kan påvirke privat kapitalflyt og forbruket i verdens nest største økonomi.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Offentlige finanser",
-      "effect": "Økte skatteinntekter kan gi sentrale kinesiske myndigheter større handlingsrom til å stimulere svakere deler av økonomien."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Strengere håndheving kan svekke risikoviljen blant kinesiske privatinvestorer og dempe etterspørselen etter luksusgoder og forbruksaksjer."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV0hRYU5CNW00eGV4SVpRN0QwNktUekMyV3ZXRk9zUG43WF84TGJXOHZxR0NSc1JHbGx2T2JlMl83OXBCSlRjMl9JY0ZDSzhTNGVrdDBIYzVnMzNhVlJEdFlXTXpWSGlESVQ5SUJWbWVlNmJqbzlmdWtET242Sm84elkyS1M?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Myndighetene myker opp omstridt lakseforbud",
-    "summary": "Det meldes om at et omstridt forbud knyttet til laksesektoren blir oppmyket. Dette gir lettelser for en næring som har vært underlagt krevende reguleringer og debatt.",
-    "why_it_matters": "Sjømatsektoren er en av Norges viktigste eksportnæringer, og endringer i regelverket slår direkte ut i selskapenes inntjeningsevne.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Mindre strenge rammebetingelser kan gi oppdrettsselskapene økt operasjonell fleksibilitet og lavere regulatoriske etterlevelseskostnader."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Regulatoriske lettelser kan styrke sentimentet rundt sjømataksjer på Oslo Børs og redusere usikkerhetspremien i sektoren."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Finansavisen",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMDlrcVRaaGZFU0pvYkMxOXAwaTBmTENoTmFHMnh3djByQlYta3FUTjdEcjVsWFRMbmJJd0MyUUZWNVh3MF9nNnZ5TGlmM1ZGTUVnQl8tdWY1X2dhQWN1VmpkSzNlQXg5bU5CMXZYZER2eVMtWGNzdk5BRUE4eTNvSmhKOGVtdWliaUFjOQ?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Kina vil fremskynde dataregler for kunstig intelligens",
-    "summary": "Kina planlegger å trappe opp arbeidet med å innføre nye dataregler som skal tilrettelegge for trening av modeller innen kunstig intelligens, melder statlig TV. Målet er å sikre at hjemlige teknologiselskaper har tilgang til data samtidig som statlig kontroll opprettholdes.",
-    "why_it_matters": "Regulering og tilrettelegging for KI er en sentral driver for den globale teknologikonkurransen mellom USA og Kina.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Regulering",
-      "effect": "Raskere etablering av standarder kan redusere juridisk usikkerhet for kinesiske teknologiselskaper og stimulere videre teknologiinvesteringer."
-     },
-     {
-      "area": "Konkurranse",
-      "effect": "Statlig støttede datarammer kan gi kinesiske KI-modeller bedre treningsforhold og skjerpe den globale teknologikonkurransen med vestlige aktører."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORFNSWUNoaHNySjBJUS11ZGpyS1pIcDNCZ2dhbEZ0bXJXeUlOck0wMkd3M2RhaUd0a2lMTWJlcTBnRnZtVTNhMXhmQUhsZ0R3bWp5TFVVSkh1Q2F1MGVpNjF1aHVQN21CWXd1UjlrN3poNjdlZHJLODNkdkNTczlOa2VhNEZuTHc0M3BwaElmdVRCU0w5eUxSam52bmtTQ3ZVaFktWlhyNFQ3LWlZNWluRi13?oc=5",
-      "paywall": true
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "Russiske angrep gjenopptatt mot Kyiv etter våpenhvile",
-    "summary": "Like etter at julevåpenhvilen utløp, gjennomførte Russland nye missilangrep mot den ukrainske hovedstaden Kyiv og andre byer. Én person er bekreftet omkommet og minst 13 er skadet, ifølge ukrainske myndigheter.",
-    "why_it_matters": "Angrepene understreker at krigen fortsetter med uforminsket styrke, og fjerner håp om en varig diplomatisk pause på kort sikt.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Eskalerte angrep mot sivil infrastruktur forsterker behovet for vestlig luftvernstøtte og opprettholder den vedvarende sikkerhetskrisen i Europa."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTzJLVXZUZEUwd095MnpZNTJpcDMtZUNBQWVSeWo2Z0x0T1ZFWFljaUZjNUpHYnFjZURmakNGUEJoTlk4Qlp4RGo1bFJ1RlRvRVV6bS10cXh6NDQ0cE5BZm1EdVMtWWloRURRQktaRXdhU2Z6Z2Z1RHJxSUJiX1cxZFdyeXlsbXc10gGOAUFVX3lxTE1rTFRId2xuZ1J2TGhqdDNHdHNmVC1aM3hkMEpOQ2w4dF9fSXoxSDNhWTJ0ZVJzQjF0Y3JZa2s5OWZOZ1NkNDBqbUtxczNITHlMbGdrTmhHTHVjYUNpZm81T3ZSQW1pcGV6ZzdBdmJ0R3dWOWZjaXVXVHNaRkpxbmIxejF5OFJrbFhhd3VpT2c?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Militstrusler mot USAs ambassade skaper frykt i Bagdad",
-    "summary": "Irakske myndigheter har skjerpet sikkerheten i Bagdad etter at den Iran-støttede militsen Kataib Hizbollah ba innbyggere holde seg minst 250 meter unna USAs ambassade. Irakske myndigheter lover å slå hardt ned på eventuelle angrep.",
-    "why_it_matters": "En opptrapping av konflikten mellom pro-iranske grupper og amerikanske interesser i Irak kan true den regionale stabiliteten i Midtøsten.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Økt spenningsnivå i Bagdad kan føre til fornyede militære konfrontasjoner og forstyrre den skjøre politiske balansen i Irak."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Boko Haram-angrep i Tsjad krevde over 50 soldatliv",
-    "summary": "Minst 56 tsjadiske soldater ble drept og 145 skadet i et voldsomt angrep utført av Boko Haram i Tsjadsjø-regionen. Tsjads hær opplyser at over 200 opprørere også ble drept i de påfølgende kampene.",
-    "why_it_matters": "Angrepet er et av de dødeligste i regionen på lenge og understreker den alvorlige sikkerhetskrisen i Sahel-området.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Den forverrede sikkerhetssituasjonen kan undergrave stabiliteten i Tsjad og vanskeliggjøre internasjonalt humanitært arbeid i det urolige grenseområdet."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5",
       "paywall": false
      }
     ]
