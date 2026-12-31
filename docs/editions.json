@@ -1,5 +1,342 @@
 [
  {
+  "id": "2026-12-31-08",
+  "hour": 8,
+  "date": "2026-12-31",
+  "generated": "31.12.2026 15:58",
+  "market_checked": "31.12.2026 15:58",
+  "markets": [
+   {
+    "name": "Brent-olje",
+    "symbol": "BZ=F",
+    "unit": "USD/fat",
+    "value": 88.99,
+    "change_pct": 4.743408662900195,
+    "timestamp": "31.12 kl. 15:04",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Oslo Børs (OSEBX)",
+    "symbol": "^OSEBX",
+    "unit": "indekspoeng",
+    "value": 2190.48,
+    "change_pct": 0.10190791728550419,
+    "timestamp": "30.12 kl. 00:00",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "S&P 500",
+    "symbol": "^GSPC",
+    "unit": "indekspoeng",
+    "value": 7298.37,
+    "change_pct": -1.3776431289457713,
+    "timestamp": "31.12 kl. 16:05",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "symbol": "^IXIC",
+    "unit": "indekspoeng",
+    "value": 24585.676,
+    "change_pct": -1.6076235926945404,
+    "timestamp": "31.12 kl. 16:05",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "Dow Jones",
+    "symbol": "^DJI",
+    "unit": "indekspoeng",
+    "value": 49708.24,
+    "change_pct": -1.475033016249172,
+    "timestamp": "31.12 kl. 16:05",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "STOXX Europe 600",
+    "symbol": "^STOXX",
+    "unit": "indekspoeng",
+    "value": 663.04,
+    "change_pct": -0.12051096649796644,
+    "timestamp": "31.12 kl. 15:50",
+    "previous_missing": false,
+    "status": "Siste handel"
+   },
+   {
+    "name": "Nikkei 225",
+    "symbol": "^N225",
+    "unit": "indekspoeng",
+    "value": 61060.46,
+    "change_pct": 0.0,
+    "timestamp": "30.12 kl. 07:45",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Hang Seng",
+    "symbol": "^HSI",
+    "unit": "indekspoeng",
+    "value": 22773.48,
+    "change_pct": 0.21858130304732715,
+    "timestamp": "31.12 kl. 05:08",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   }
+  ],
+  "overview": "Året 2026 avsluttes med tiltagende geopolitisk spenning i Midtøsten som løfter oljeprisen og skaper fornyet renteuro, samtidig som Kinas industrivekst bremser og proteksjonistiske handelstiltak tiltar. Mens Wall Street runder av året i motbakke, har Oslo Børs levert en relativt sterk avkastning støttet av solide energimarkeder.",
+  "stories": [
+   {
+    "title": "Eskalerende konflikt rundt Iran sender oljeprisen og amerikanske renter opp",
+    "summary": "Frykt for nye amerikanske og israelske militærangrep mot Iran har skapt kraftige spenninger i Midtøsten på årets siste handelsdag. Oljeprisen har steget markant i frykt for forstyrrelser i energiforsyningene, noe som samtidig har lagt et umiddelbart oppadgående press på amerikanske statsobligasjonsrenter.",
+    "why_it_matters": "En vedvarende oppgang i oljeprisen løfter norske petroleumsinntekter, men gir samtidig næring til global inflasjon og utsetter forventede rentekutt.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Frykt for forsyningsavbrudd i Persiabukta kan drive oljeprisen videre oppover og skape fornyet usikkerhet i det globale råvaremarkedet."
+     },
+     {
+      "area": "Renter",
+      "effect": "Høyere energipriser kan forsterke den underliggende prisveksten internasjonalt og tvinge sentralbankene til å holde styringsrentene høye lenger enn antatt."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "En varig høy råoljepris vil tilføre den norske statskassen betydelig større skatteinntekter og øke kapitaloverføringene inn til Oljefondet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcG5OdUM2SDdjVGp1M3lCMzVLN014TmFYQ3U1TmJaeTZlVjVTQmFwbXV6bzlrZlZWSURSbEIyTjBnVERfSURjRzZhR0NuX3I4ak5FaHNHQnVTbkpfSGkyd3l0cDRNNVNUNU02YzhFTktfNnFGUm1mQmhVVjdlVTlNS013?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Fed åpner for renteheving i januar etter seig prisvekst",
+    "summary": "Møtereferatet fra Federal Reserve viser at sentralbanktopper åpner for å sette opp styringsrenten i januar dersom inflasjonspresset ikke avtar tilstrekkelig. Samtidig viser ferske uketall at amerikanske førstegangssøkere til ledighetstrygd holder seg svært lave på 188 000, noe som vitner om et fortsatt stramt arbeidsmarked.",
+    "why_it_matters": "USAs rentebane setter premissene for globale kapitalmarkeder og begrenser Norges Banks handlingsrom til å senke den norske styringsrenten.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Renter",
+      "effect": "Fornyet haukete retorikk fra Federal Reserve kan presse lange renter oppover og redusere sannsynligheten for snarlige pengepolitiske lettelser globalt."
+     },
+     {
+      "area": "Kronekurs",
+      "effect": "Dersom renteforskjellen mot USA utvides i favør av dollar, kan det svekke kronen og importere ytterligere prisvekst til Norge."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Høyere diskonteringsrenter kan ramme vekstselskaper med fremtidig kontantstrøm negativt og dempe den generelle risikoappetitten på børsene."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/internasjonal-oekonomi/i/yz7WW2/fed-referatet-aapner-for-ny-renteheving-i-januar?utm_medium=rss",
+      "paywall": true
+     },
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRnRLLUNrWkNuNE0yaFh4dlNRYldPd2lSYlZ3T0NSMFh2MjNCWEhzWXJtaGpIVFNKS09XeENKX1NqY0UyWWxkeXgtUEtwWjNDRVEzQTdxUzV4VHZQTEFMLWhwZ1o0ZUVMaDg2cWhOTTV6MUI3RVpPaW1jUUpueHVnYXhXR0JNSmFOOW80Y3Bab1pOY0kxYmJrLWp5Rm92TnJiSDhfUE4tVkRISnRUczFfQQ?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Kinas industrisektor faller for tredje måned på rad",
+    "summary": "Kinesisk industriaktivitet falt for tredje måned på rad i desember, selv om ikke-industriell PMI akkurat unngikk sammentrekning ved å lande på 50 poeng. President Xi Jinping signaliserer samtidig at landets årsvekst for 2026 ender rundt 4,6 prosent, noe som markerer et avdempet vekstbilde.",
+    "why_it_matters": "Svakere industriaktivitet i Kina demper den globale etterspørselen etter energi og industriråvarer som norsk eksportnæring lever av.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Lavere industriell produksjon i Kina kan legge en demper på det globale oljeforbruket og begrense videre oppside for råvarepriser."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Eksportorienterte industribedrifter kan oppleve tregere etterspørsel i asiatiske verdikjeder og svakere marginer inn i det nye året."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC International",
+      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "paywall": false
+     },
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUWZtNlV1eHgtcUhneGxSdzRmNnRnRkNGdHZKUjMwUGUzU2lKMHFWLXMwdFRvZWN3cEpsMm5nREhyVklGcmd2dHFYcGhBSWFBenktMGNxQnlWV213M1M3YkY1SzJ1bVNCMmNiUE11TG1pOTBka3NyN0xMVUp2SFF5U3paR08xcXl6STBYdnhpamJ4ZzZSeThDZHZueWNUVUlCazVtOHZmaDEzaVZNUjM5UTJRZGJfanRhOUlZMw?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Kobberprisen stiger kraftig etter nye amerikanske tollsatser",
+    "summary": "Prisen på kobber har skutt i været etter at USA innførte nye tollbarrierer på råvaren mot slutten av året. Det proteksjonistiske tiltaket skaper umiddelbare forstyrrelser i forsyningskjedene for en av verdens viktigste industriråvarer.",
+    "why_it_matters": "Kobber er en kritisk innsatsfaktor i det grønne skiftet og elektrifisering, og fordyrede metaller kan bremse energiomstillingen og øke produksjonskostnader.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Inflasjon",
+      "effect": "Dyrere industrimetaller kan forplante seg inn i produksjonskostnadene for forbrukerelektronikk og kraftnett, noe som opprettholder kostnadspresset i industrien."
+     },
+     {
+      "area": "Handel",
+      "effect": "Innføringen av nye tollsatser øker faren for gjengjeldelsestiltak fra handelspartnere og skaper økt fragmentering i internasjonale råvaremarkeder."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Europeisk strømprissjokk utløser rekordimport av flytende naturgass",
+    "summary": "Europa opplever fornyet energipress med markante strømprishopp i vinterkulden, noe som har sendt europeiske gasspriser opp og utløst krisestemning. For å sikre energitilførselen importerer europeiske land nå flytende naturgass (LNG) på historisk høye volumnivåer.",
+    "why_it_matters": "Europas energisårbarhet sikrer vedvarende høy etterspørsel og sterke inntekter for norsk gasseksport gjennom rørnettet.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Den høye europeiske importetterspørselen holder gassprisene oppe og styrker inntjeningen til norske energiprodusenter på sokkelen."
+     },
+     {
+      "area": "Forbrukere",
+      "effect": "Høye europeiske kraftpriser kan smitte over på det sørnorske prisområdet og gi økte strømutgifter for husholdninger og næringsliv i vinter."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOODl4SnJ4bkV3RElWVzNfQVV4WEswZ3JIOFhWWGJPeVVndmVEMzJSeGotWm8tMkhHcXpZWTRvNTJKN3ltSUtncUs4WXIyZHRIZ3F1anRkUzNxQ0E3WTdMaWZFTXJxMmw0QXczNFZGRTVmOVdjakYtQTREV3cyYkQ2WTJMTnBtTlBCTkRaRVRDMFlUcmJXRFowTGtydzF1TC1OeEdDSkpwa2k?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZW0xYlU1WnBwMm9WUnhMbDJmQmlMdWRmNGRzWVRudmhXN2tCWGlPVUo2WGM5WnlwUmF1NWJrangyVEFRcHRxeWowNS0zYV9TVlMzMldzRGhBQXFUdmsxczNaeHlQVkdmS3FpYkpMYk45TmVRQi1KUmN4QlZIam1pYzF6dXZodVd4ZXkwME02aGhGel9YY0c1RDRybUNBb1pNS2NabzZaYzhOMTR2WGFfZkJkVktYZw?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Oslo Børs utklasser Wall Street på årets siste handelsdag",
+    "summary": "De ledende amerikanske aksjeindeksene falt fra start på årets siste handelsdag, tynget av stigende renter og geopolitisk uro. Fasiten for hele 2026 viser at Oslo Børs har levert en langt sterkere avkastning enn de amerikanske børsene, hjulpet av en tung sammensetning innen energi og råvarer.",
+    "why_it_matters": "Den sterke relative avkastningen på Oslo Børs har sikret solid verdiutvikling for norske fondssparere og styrket kapitaltilgangen i norsk næringsliv.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Den solide avkastningen på Hovedindeksen kan bidra til å opprettholde interesse fra utenlandske investorer for verdiaksjer på den norske børsen."
+     },
+     {
+      "area": "Forbrukere",
+      "effect": "Norske privatinvestorer med høy andel innenlandske fond opplever at kjøpekraften på sparemidlene har holdt seg godt tross urolige internasjonale markeder."
+     }
+    ],
+    "sources": [
+     {
+      "name": "E24",
+      "url": "https://e24.no/boers-og-finans/i/j3zowo/aarets-siste-handelsdag-paa-wall-street-rykker-nedover-fra-start?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "Kortvarig nyttårsvåpenhvile og fangeutveksling mellom Russland og Ukraina",
+    "summary": "Ukraina og Russland har gjennomført en utveksling av flere hundre krigsfanger og inngått en to dager lang våpenhvile i anledning nyttårsfeiringen. Til tross for avtalen anklager partene allerede hverandre for brudd langs frontlinjen.",
+    "why_it_matters": "Selv om utvekslingen har humanitær verdi, understreker de umiddelbare bruddene at tilliten er minimal og at en varig diplomatisk løsning på krigen forblir fjern.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Gjensidige anklager om våpenhvilebrudd viser at partene står like fastlåst og at risikoen for langvarig militær konflikt i Europa vedvarer uforminsket."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "USA innfører 15 års forbud mot kinesiske biler",
+    "summary": "President Donald Trump har signert en ny lov som stenger kinesiskproduserte biler ute fra det amerikanske markedet i 15 år fremover. Grepet begrunnes med nasjonal sikkerhet og behovet for å skjerme innenlandsk bilindustri og industriarbeidsplasser.",
+    "why_it_matters": "Dette representerer et av de kraftigste proteksjonistiske inngrepene i bilsektoren på årtier og vil akselerere den økonomiske frakoblingen mellom USA og Kina.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Handel",
+      "effect": "Det langvarige forbudet kan utløse harde motreaksjoner fra Beijing og tvinge globale bilprodusenter til å dele opp sine produksjonslinjer."
+     }
+    ],
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     },
+     {
+      "name": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yOVdmQ3pBR3ZGV05fbzh3MkdWSjcyWXdFTlQ0V196ZmZ3ODRfTjlZRjJ3WGR2NHRpSWhFenctblZScVJYU0VmWmw5X09jcFd6c2hzUHdVaVhLaXVSR3VTT2FSZjZucTR5LU9oRkxXVVE?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Hackerangrep mot Googles Gemini 4-kode utløser sikkerhetsalarm",
+    "summary": "Google bekrefter at en angriper klarte å stjele kildekoden til den kommende AI-modellen Gemini 4 i et datainnbrudd i romjulen. Samtidig opplyser konkurrenten Anthropic at de nylig har avverget et rettet cyberangrep i etterkant av hendelsen.",
+    "why_it_matters": "Tyveri av kjerneinfrastruktur innen kunstig intelligens reiser alvorlige sikkerhetsspørsmål om immaterielle rettigheter og spionasje mot teknologisektoren.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Regulering",
+      "effect": "Innbruddet vil trolig intensivere myndigheters krav om skjerpet digital beredskap og strengere sikkerhetsrutiner hos ledende utviklere av kunstig intelligens."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXFQQU1VZk9faDF4TDU5eUdEdXlHbmw1R1pVQkZKM19CSUhrNDBNTE91SWo5cEFCNkpaNzRDQkJhSlAyVS1iYXgzcklNUF9lMEpjbjNnenhPa1A4WnNiY3BuMHg1UFRVbi1JMFJFNWo4OWdHVzI5eVg3cnVTaVk2d21oNFptemJGOUVTUlRuSlFDaWotc3dlWVpMQXNScWpaVEsxSUx4ZVQ?oc=5",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-30-08",
   "hour": 8,
   "date": "2026-12-30",
@@ -1051,349 +1388,5 @@
    }
   ],
   "general_stories": []
- },
- {
-  "id": "2026-12-26-20",
-  "hour": 20,
-  "date": "2026-12-26",
-  "generated": "26.12.2026 23:38",
-  "market_checked": "26.12.2026 23:38",
-  "markets": [
-   {
-    "name": "Brent-olje",
-    "symbol": "BZ=F",
-    "unit": "USD/fat",
-    "value": 87.94,
-    "change_pct": -0.3173883473135408,
-    "timestamp": "24.12 kl. 19:43",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Oslo Børs (OSEBX)",
-    "symbol": "^OSEBX",
-    "unit": "indekspoeng",
-    "value": 2154.98,
-    "change_pct": 0.0,
-    "timestamp": "23.12 kl. 00:00",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "S&P 500",
-    "symbol": "^GSPC",
-    "unit": "indekspoeng",
-    "value": 7430.93,
-    "change_pct": 0.0,
-    "timestamp": "24.12 kl. 19:41",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Nasdaq Composite",
-    "symbol": "^IXIC",
-    "unit": "indekspoeng",
-    "value": 25187.15,
-    "change_pct": 0.0,
-    "timestamp": "24.12 kl. 20:15",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Dow Jones",
-    "symbol": "^DJI",
-    "unit": "indekspoeng",
-    "value": 50539.15,
-    "change_pct": 0.0,
-    "timestamp": "24.12 kl. 19:50",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "STOXX Europe 600",
-    "symbol": "^STOXX",
-    "unit": "indekspoeng",
-    "value": 658.61,
-    "change_pct": 0.0,
-    "timestamp": "24.12 kl. 18:00",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Nikkei 225",
-    "symbol": "^N225",
-    "unit": "indekspoeng",
-    "value": 60245.04,
-    "change_pct": 0.0,
-    "timestamp": "25.12 kl. 07:45",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Hang Seng",
-    "symbol": "^HSI",
-    "unit": "indekspoeng",
-    "value": 22697.41,
-    "change_pct": 0.0,
-    "timestamp": "24.12 kl. 05:09",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   }
-  ],
-  "overview": "Dagens nyhetsbilde preges av en opptrappet handels- og teknologikonflikt mellom USA og Kina, samtidig som globale boligmarkeder opplever den lengste realprisnedgangen på over 15 år. Samtidig sikrer vedvarende høye energikostnader rekordstore inntekter til produsentland som Norge, mens geopolitiske spenninger i Øst-Europa og Karibia skaper økt usikkerhet.",
-  "stories": [
-   {
-    "title": "Kina varsler mottiltak mot nye amerikanske eksportregler for databrikker",
-    "summary": "Kinesiske myndigheter truer med omfattende mottiltak etter at USAs president planlegger å signere nye restriksjoner på eksport av avansert brikketeknologi. Beijing advarer om at de ensidige tiltakene vil skape kaos i de internasjonale forsyningskjedene for halvledere. Konflikten forsterker den teknologiske handelskrigen og øker usikkerheten for globale teknologiselskaper.",
-    "why_it_matters": "Skjerpede eksportkontroller kan splitte verdens halvlederindustri og øke produksjonskostnadene for elektronikk på verdensbasis.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Næringsliv",
-      "effect": "Skjerpede restriksjoner kan tvinge internasjonale teknologiselskaper til kostbare omstruktureringer av sine forsyningskjeder for å opprettholde markedsadgang."
-     },
-     {
-      "area": "Handel",
-      "effect": "Eventuelle kinesiske gjengjeldelsestiltak innen kritiske råvarer eller komponenter kan eskalere handelskonflikten og skape uforutsigbare tollbarrierer globalt."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Halvlederprodusenter og beslektede teknologiselskaper kan oppleve fornyet kursuro som følge av svekkede inntektsforventninger i det kinesiske markedet."
-     }
-    ],
-    "sources": [
-     {
-      "name": "E24",
-      "url": "https://e24.no/internasjonal-oekonomi/i/JnE8Eb/kina-varsler-mottiltak-mot-usas-brikkelov?utm_medium=rss",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Globale realboligpriser i lengste fallperiode siden finanskrisen",
-    "summary": "Verdens boligpriser opplever nå den lengste sammenhengende nedgangsperioden målt i reelle verdier siden 2008. Vedvarende høye renter og inflasjonspress har svekket kjøpekraften og lagt en demper på eiendomsomsetningen i mange industrialiserte land. Selv om nominelle priser holder seg stabile enkelte steder, krymper husholdningenes reelle formuesverdier.",
-    "why_it_matters": "Vedvarende fall i realboligpriser demper husholdningenes opplevde formue og kan begrense det samlede private konsumet i verdensøkonomien.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Bolig",
-      "effect": "Vedvarende høyt rentenivå begrenser lånekapasiteten til husholdningene og kan forlenge perioden med svak realprisutvikling i eiendomsmarkedet."
-     },
-     {
-      "area": "Forbrukere",
-      "effect": "Redusert reell boligformue kan gjøre husholdninger mer forsiktige med diskresjonært forbruk for å prioritere sparing og gjeldsbetjening."
-     },
-     {
-      "area": "Renter",
-      "effect": "Sentralbankenes rentekutt kan bli fremskyndet dersom et svakere boligmarked og lavere etterspørsel truer den generelle økonomiske stabiliteten."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcTg3WVlyMG0wZXg5cmRybkE5ZTBkRE1iQkw3bnVHNzhORXYtTFhjMEJBcVpXV1BEN2EwbnJiaVZqNWJHTC1sRThGS2o4aThEeGlPbjlqbmdLMlFKbFVYY01waXpwRlg3WU5yUll5X2h1dFotMkVZZnpOTWhyXzBpQnVSLW8?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Russisk LNG strømmer til Europa før varslet importforbud",
-    "summary": "Europeiske havner mottar nå store volumer av russisk flytende naturgass (LNG) i forkant av et ventet importforbud fra EU. Samtidig går tappingen av EUs gasslagre saktere enn ventet, og lagerbeholdningene ligger på linje med nivåene fra 2021. Det kortsiktige tilbudsoverskuddet gir midlertidig markedsstabilitet før forsyningslinjene må legges om.",
-    "why_it_matters": "Endringer i den europeiske gassbalansen påvirker kontinentets industrikostnader og inntektsgrunnlaget for norsk gasseksport direkte.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Energi og råvarer",
-      "effect": "Kortsiktig høyt tilbud kan presse spotprisene på gass nedover før et fullt importforbud potensielt strammer til markedet igjen."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Norsk petroleumssektor kan oppleve vedvarende sterk etterspørsel etter rørgass dersom bortfallet av russisk LNG må erstattes av pålitelige europeiske leverandører."
-     },
-     {
-      "area": "Inflasjon",
-      "effect": "Lavere gasspriser på kort sikt kan bidra til å dempe energidrevet inflasjonspress i europeisk industri og forbrukermarked."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOHc5alo5elllVnl5X0RPeDNLNlRDTUxydF9xUGlROU1rRWpnV1VHamhzOWxzakJTbmNPRnZmQVU1ZS1rY1lELUg3X0IzeENJdXIxY25GUUV3Z3RqRzQxWE9ubU5rLWJJcl81SW1rNThHVDJmQmc4Mzc0Mnl2TWNFeFkxQUJENW1NTGE5eWtxYlZWcjAwSF9jdmoydkJkMDB5akNKbmlRc01PM3JEOUZLNnNB?oc=5",
-      "paywall": true
-     },
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ0liem1OTWV6bUxmVnZIZUhsVWNHQU5PRjJfLU83T05Vc0JsZFVKWDlOMng5VXZRM2dlNDNyZWJ2OXVFa3dIY1NIM0xxcnc2RWpqbF9hUkl4VDNQa25YUTh5VHVUX0N4a1dTemJlX3VNLW1kQ3hQZ2QxVEl1UmNHNVRLRXNTTTVnQlFxWWdfYnlHZHNQVnRxSHBWdkV1QUNrRkVMVlBFMF9SQlFsQVlCNjZud0Y?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Energiregning på flere tusen milliarder gir kjempeinntekter til Norge og USA",
-    "summary": "Store globale energiomkostninger har påført forbrukende land en samlet regning på 6.700 milliarder kroner, mens nettoeksportører håver inn. Både USA, Russland og Norge opplever store finansielle gevinster som følge av høye gass- og oljepriser. Den vedvarende kapitaloverføringen fra importører til råvareprodusenter preger statsfinansene i Europa.",
-    "why_it_matters": "De enorme petroleumsinntektene gir Norge betydelig økonomisk handlingsrom, men understreker samtidig sårbarheten til våre viktigste handelspartnere.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Offentlige finanser",
-      "effect": "Betydelig tilførsel av petroleumsinntekter øker statens handlingsrom og styrker den langsiktige kapitalbasen i Statens pensjonsfond utland."
-     },
-     {
-      "area": "Kronekurs",
-      "effect": "Høye eksportinntekter fra petroleumssektoren kan gi underliggende støtte til kronen, selv om valutatransaksjoner og globale rentedifferanser fortsatt motvirker effekten."
-     },
-     {
-      "area": "Energi og råvarer",
-      "effect": "Europeisk industri bærer en tung kostnadsbyrde som på sikt kan stimulere til raskere utfasing av fossil energi eller varig produksjonsflytting."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Finansavisen",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYnFyWEpEeFVZYm5NOVd5QVk5QkJBVlM4YjNMblA3bGJaRzBTU0NtaU1xS1hQOHhUSjJyRXBKVXdjRWVZV3o4Zm05T1dRbkNmQ0VyNGsxMjktZVRobmJHaDByQWpDRUJRc3I3dXFXT1RZZWJ5Mk1sbGxVZGVUbmxvcU0wRGlRWnFpbFRHNms4dHcxWjZsZUNQNnpMejMteWVOLTl1ZDdGZDhNZk5EdXNCMW9kd1psOGVWcENR?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "Demografisk nedgang bremser vekstutsiktene for amerikansk økonomi",
-    "summary": "Lavere befolkningsvekst og fallende fødselstall pekes ut som en voksende trussel mot USAs økonomiske ekspansjon over tid. En stagnerende arbeidsstyrke gjør det vanskeligere å opprettholde høyt produksjonstempo uten kraftig vekst i produktiviteten. Økonomer advarer om at dette representerer et varig skifte i dynamikken for verdens største økonomi.",
-    "why_it_matters": "Svakere økonomisk fart i USA vil på sikt dempe den globale etterspørselen og påvirke internasjonale investeringsstrømmer.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Arbeidsmarked",
-      "effect": "Svakere vekst i arbeidsstyrken kan forsterke mangelen på kvalifisert arbeidskraft og drive opp lønnsveksten på mellomlang sikt."
-     },
-     {
-      "area": "Offentlige finanser",
-      "effect": "En aldrende befolkning med færre yrkesaktive kan øke presset på føderale budsjetter gjennom høyere pensjons- og helseutgifter."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Bedrifter kan bli tvunget til å investere kraftigere i automatisering og kunstig intelligens for å kompensere for knapphet på personell."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Dagens Næringsliv",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVE44eDk0LXpxd1FZUG9fVm8xSmdZeGQzczFjazdkcEZmRlVwRUpJSG1XaDlZM2FkaFJuZjNvdjJQREZNemJOc1pHcG5XTm50c1BNMEZPQXRINVpmSEJENEdxYk95bTJXSFJ4RkRNbUVXUU9KRmtFUlFBZ2RBdzB3QjdNYWRwZ1NXbndPVjA5cVN2ZjhJbTZYeUJhbjFDVzhoWFgzTGpUQlkzYlF4UEJ3N3JHdWZpclRPcWVfWTNtN0luOTdNQ2NKTUdZdzI0UQ?oc=5",
-      "paywall": true
-     }
-    ]
-   },
-   {
-    "title": "BlackRock øker veddemål mot kjente aksjer på Oslo Børs",
-    "summary": "Den amerikanske gigantforvalteren BlackRock har bygget opp nye short-posisjoner i flere populære norske folkeaksjer. Veddemålene reflekterer forventninger om kursfall eller utfordrende rammebetingelser for de aktuelle selskapene fremover. Posisjonene setter fokus på prisingen av det norske aksjemarkedet inn mot årsskiftet.",
-    "why_it_matters": "Når internasjonale tungvektere shorter norske kjerneaksjer, kan det forsterke kurssvingninger og påvirke avkastningen til tusenvis av norske småsparere.",
-    "region": "Norge",
-    "impact": [
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Økt short-volum fra tunge institusjoner kan skape salgspress og økt kursvolatilitet i berørte selskaper notert på Oslo Børs."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Selskapene som utsettes for veddemål mot aksjekursen kan oppleve mer krevende rammebetingelser dersom de må hente ny egenkapital i markedet."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Finansavisen",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZl9UYzdQVXRqRjhCcS1Zb1prNEwybHZzSlNraExIUkZJYnlTbHhhR1ktSlE5TjRxRGRjWXRNYUVnMU9JRU5uV2hxNjBCNlRqRVdvNWdxYTVEQ2xjSUFlcFBwSFBGMkhKSzNoZmdZVDlmVTR5R3pfZ2MtcEJ4MVZSMTF1RVF6N3EtTUxZS1hNSUtGeDZi?oc=5",
-      "paywall": true
-     }
-    ]
-   }
-  ],
-  "general_stories": [
-   {
-    "title": "Russland gjenopptar rakettangrep mot Kyiv etter julevåpenhvile",
-    "summary": "Kort tid etter at den to dager lange julevåpenhvilen utløp, rettet russiske styrker nye rakettangrep mot den ukrainske hovedstaden Kyiv og andre byer. Angrepene førte til dødsfall, en rekke skadde og tap av oppvarming for over 3.000 leiligheter. Ukrainske ledere advarer om at omfattende angrep kan fortsette frem mot nyttår.",
-    "why_it_matters": "Eskaleringen viser at håpet om varige våpenhviler forblir fjernt, og den forsterker den humanitære krisen midt på vinteren.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Gjenopptatte angrep på sivil infrastruktur øker behovet for vestlig militærstøtte og bekrefter fraværet av reelle diplomatiske forhandlingsspor på kort sikt."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Associated Press",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "paywall": false
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "Polen og Finland melder om nye russiske luftromskrenkelser",
-    "summary": "En russisk drone krasjet lørdag på et jorde i det sørøstlige Polen, mens Finland etterforsker nye mulige krenkelser av sitt luftrom like etter en lignende hendelse nylig. Hendelsene vekker sterk bekymring blant NATO-allierte langs østgrensen. Norsk etterretningssjef har samtidig uttalt at man må være forberedt på et farligere og mer uberegnelig Russland fremover.",
-    "why_it_matters": "Stadig flere militære hendelser nær eller over grensene til NATO-land øker faren for misforståelser og direkte eskalering.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Uhell eller bevisste provokasjoner nær grensene kan tvinge NATO-landene til ytterligere forsterkning av luftovervåking og permanent beredskap i nærområdene."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "paywall": false
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-      "paywall": false
-     }
-    ]
-   },
-   {
-    "title": "USA samler marinestyrker nær Cuba midt i stigende spenning",
-    "summary": "Et amerikansk krigsskip og over et dusin militære tankfly har blitt observert i Florida og farvannene like utenfor Cuba de siste dagene. Oppbyggingen skjer samtidig med at rådgivere i Washington beskriver det cubanske regimet som isolert og sårbart, noe som har utløst frykt for mulige militære aksjoner. Det er imidlertid ikke bekreftet noen formell angrepsordre fra amerikanske myndigheter.",
-    "why_it_matters": "En militær opptrapping rett utenfor USAs kyst skaper betydelig diplomatisk uro og kan påvirke stabiliteten i hele Karibia.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Geopolitikk",
-      "effect": "Økt amerikansk militær tilstedeværelse kan utløse diplomatiske mottiltak fra Cubas allierte og skape forhøyet usikkerhet for skipsfarten i Karibia."
-     }
-    ],
-    "sources": [
-     {
-      "name": "CNBC International",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YNFVDMW5sNkJGUTBvbHJIdkhuUkZpUERGWTZwazhEbWlqSWFab1Q1M3dwa2RvR3hwLWpab0pTM0RXVzY1ZWJoeE9TaFF6VWVWUW1CcHA5NWpfckdFcFJWaDFkbU5fM05P0gFuQVVfeXFMTW5xd0RPRTIxYk1NT1NKQUFyWE1sNEFTWV80RzhjOG92YkI5cF80OVJfY082c0lSd2VHMGU1NXphQmJwNjBfaWJGeEplRGVVeWFfaVBTd0dPRzlqVmlfM2FlRVB5cDVhUUFiWTVTcXc?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "CNN",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNFdKUEpUTEUwQmpCY3R2TldvdkFqTTJwd1ZWek9oUFBUS2QwWk5TZm9sdWNqWndWR2JBdmM3Q1lxYUJKajVyV0ZqM0hJVmZJWWptSkJqVElpc3NFc3kzZkNaUUVVYkE?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "VG",
-      "url": "https://www.vg.no/nyheter/i/2v3xEG/usa-samler-militaere-styrker-naer-cuba?utm_medium=rss",
-      "paywall": false
-     }
-    ]
-   }
-  ]
  }
 ]
