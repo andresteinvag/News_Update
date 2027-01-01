@@ -1,5 +1,370 @@
 [
  {
+  "id": "2027-01-01-08",
+  "hour": 8,
+  "date": "2027-01-01",
+  "generated": "01.01.2027 16:27",
+  "market_checked": "01.01.2027 16:27",
+  "markets": [
+   {
+    "name": "Brent-olje",
+    "symbol": "BZ=F",
+    "unit": "USD/fat",
+    "value": 90.26,
+    "change_pct": 1.4271266434430885,
+    "timestamp": "31.12 kl. 22:59",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Oslo Børs (OSEBX)",
+    "symbol": "^OSEBX",
+    "unit": "indekspoeng",
+    "value": 2190.48,
+    "change_pct": 0.0,
+    "timestamp": "30.12 kl. 00:00",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "S&P 500",
+    "symbol": "^GSPC",
+    "unit": "indekspoeng",
+    "value": 7265.61,
+    "change_pct": -0.44886734983291543,
+    "timestamp": "31.12 kl. 22:30",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "symbol": "^IXIC",
+    "unit": "indekspoeng",
+    "value": 24493.168,
+    "change_pct": -0.3762678723985391,
+    "timestamp": "31.12 kl. 23:15",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Dow Jones",
+    "symbol": "^DJI",
+    "unit": "indekspoeng",
+    "value": 49520.78,
+    "change_pct": -0.37712057397324417,
+    "timestamp": "31.12 kl. 22:30",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "STOXX Europe 600",
+    "symbol": "^STOXX",
+    "unit": "indekspoeng",
+    "value": 662.68,
+    "change_pct": -0.05429536679536495,
+    "timestamp": "31.12 kl. 18:00",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Nikkei 225",
+    "symbol": "^N225",
+    "unit": "indekspoeng",
+    "value": 61060.46,
+    "change_pct": 0.0,
+    "timestamp": "30.12 kl. 07:45",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   },
+   {
+    "name": "Hang Seng",
+    "symbol": "^HSI",
+    "unit": "indekspoeng",
+    "value": 22773.48,
+    "change_pct": 0.0,
+    "timestamp": "31.12 kl. 05:08",
+    "previous_missing": false,
+    "status": "Stengt – siste handel"
+   }
+  ],
+  "overview": "Inngangen til 2027 preges av en markant eskalering i global proteksjonisme etter at USA innfører nye tollsatser på biler, møbler og metaller, samtidig som den amerikanske tiårsrenten holder seg over fem prosent. I Europa trer EUs importforbud mot russisk LNG i kraft, mens teknologibransjen og finanssektoren møter henholdsvis skjerpet delstatsregulering av kunstig intelligens og rekordhøy bankledighet i Sveits.",
+  "stories": [
+   {
+    "title": "Trumps nye tollsjokk: Biltoll mot Canada økes til 35 prosent og rammer norske møbler",
+    "summary": "Donald Trump innleder året med å trappe opp den globale handelsoffensiven ved å øke tollsatsene på canadiske biler og bildeler til 35 prosent. Samtidig rammer nye amerikanske tollsatser en rekke andre varekategorier, inkludert kobber og enkelte norske sofaer og lenestoler som ilegges inntil 30 prosent toll.",
+    "why_it_matters": "Tiltakene forsterker den globale proteksjonistiske bølgen, skaper usikkerhet for eksportrettet industri og risikerer å øke importinflasjonen i USA.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Handel",
+      "effect": "Økte amerikanske tollsatser på biler og råvarer kan forstyrre etablerte nordamerikanske forsyningskjeder og utløse gjengjeldelsestiltak fra viktige handelspartnere som Canada."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Norske møbelprodusenter med eksport til USA risikerer redusert konkurransekraft og tapte markedsandeler som følge av en tollsats på inntil 30 prosent."
+     },
+     {
+      "area": "Inflasjon",
+      "effect": "Høyere importbarrierer på metaller og konsumvarer i USA kan bremse desinflasjonen og gjøre det mer krevende for Federal Reserve å kutte styringsrenten."
+     }
+    ],
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "paywall": false
+     },
+     {
+      "name": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hRlh1QU1OWmF4VmRIaVI1V3dMckpXdTFsb1dVTVNhRk9fcEJpR3NqVHVhbzZBTFVrR0VfSXhUUjF6U1kxaW5JcjIzU0ZQUVh0VmhjaEMwcXJjMG5WdllOOXJUa1ZyWFAyMkJNTlFrd9IBdEFVX3lxTFAxSTQzdmNudFE4SklNOGFRb3dxT2NtYy01VDBXcXc2ZXQxSmEtMEpKdjZ1NnJvM2pDRVZZWXpNWnRHTTIzTUF1WTBpNEctaGdHY0J2MjNqUGR1emdyemJWQWctdmw2c0ZvNTBjYVBKV1l5X2dK?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "E24",
+      "url": "https://e24.no/internasjonal-oekonomi/i/g30gK9/trump-varsler-nye-tollsatser-dette-gjelder-for-biler-moebler-og-kobber?utm_medium=rss",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Amerikansk tiårsrente avslutter året over 5 prosent",
+    "summary": "Renten på tiårige amerikanske statsobligasjoner har passert fem prosent ved overgangen til 2027. Investorer priser inn store fremtidige låneopptak fra amerikanske myndigheter samt frykt for at vedvarende tollbarrierer vil holde prisveksten oppe.",
+    "why_it_matters": "Tiårsrenten i USA fungerer som en global ankerrente, og et vedvarende høyt nivå gjør kapital dyrere over hele verden og påvirker internasjonale valutakurser.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Høye risikofrie renter reduserer nåverdien av selskapers fremtidige kontantstrømmer og gjør rentebærende papirer mer attraktive på bekostning av høyt prisede vekstaksjer."
+     },
+     {
+      "area": "Renter",
+      "effect": "Et vedvarende høyt amerikansk rentenivå kan forhindre andre sentralbanker, inkludert Norges Bank, fra å sette ned styringsrenten like raskt som tidligere ventet."
+     },
+     {
+      "area": "Kronekurs",
+      "effect": "En bred rentefordel i favør av amerikanske dollar kan legge vedvarende svekkelsespress på den norske kronen dersom rentedifferansen mot utlandet opprettholdes."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcG5OdUM2SDdjVGp1M3lCMzVLN014TmFYQ3U1TmJaeTZlVjVTQmFwbXV6bzlrZlZWSURSbEIyTjBnVERfSURjRzZhR0NuX3I4ak5FaHNHQnVTbkpfSGkyd3l0cDRNNVNUNU02YzhFTktfNnFGUm1mQmhVVjdlVTlNS013?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "EUs forbud mot import av russisk LNG trer i kraft",
+    "summary": "Den europeiske union har iverksatt et historisk og fullstendig forbud mot import av russisk flytende naturgass. Grepet markerer det endelige energibruddet med Moskva og krever at europeiske gasskjøpere erstatter store volumer i det globale LNG-markedet.",
+    "why_it_matters": "Som Europas ledende gassleverandør får Norge en enda mer sentral strategisk rolle for kontinentets energisikkerhet.",
+    "region": "Norge",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Utfasingen av russisk LNG kan holde de europeiske gassprisene strukturelt høye gjennom vinteren og øke kontinentets sårbarhet for eventuelle forsyningsavbrudd."
+     },
+     {
+      "area": "Offentlige finanser",
+      "effect": "Vedvarende høye europeiske gasspriser sikrer store eksportinntekter for norske energiselskaper og gir betydelige inntekter til statskassen og Oljefondet."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU05URGpBNnY4UnJKTnAxc2pGdzlscEc5d3l2dEh3ZHNWaW0xdzVYOVpDVHhTNVZTT2hYcko4b1l3R3VBdUJIcVFReV9aS3VfTXM0TngxSVRDT19wQUZBTmNZdXBvMmlnalZqdHR2N1lDa1RXQnlIRHpYSTYzZ0NZSEVNUEdidXJyVEc0YzlmdFRzOTE4RkdzNHNNczVSM2FmNW1hRE9qamRzTFBVTV9tcDVNczhyWWU2YXU3UFA3MA?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "New York innfører banebrytende sikkerhetslov for kunstig intelligens",
+    "summary": "Delstaten New Yorks nye lov RAISE Act trer i kraft 1. januar og pålegger teknologiselskaper som OpenAI, Anthropic, Google og Meta omfattende sikkerhetsstandarder. Utviklere må heretter rapportere kritiske modellhendelser og sikkerhetsbrudd til myndighetene innen 72 timer.",
+    "why_it_matters": "Delstatsreguleringen i New York kan etablere en de facto nasjonal standard for KI-utvikling i USA og påvirke globale teknologiselskapers overholdelseskostnader.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Næringsliv",
+      "effect": "Betydelige overholdelseskostnader og strenge rapporteringskrav kan øke etableringshindrene i teknologisektoren og gi de største etablerte aktørene et relativt fortrinn over mindre oppstartsselskaper."
+     },
+     {
+      "area": "Regulering",
+      "effect": "Amerikanske delstatsinitiativer kan tvinge frem mer enhetlige føderale standarder i USA og inspirere tilsvarende tilsynsgrep i andre internasjonale jurisdiksjoner."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5}]},{",
+      "paywall": false
+     },
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "BYD med svakeste salgsvekst på seks år tross eksportrekord",
+    "summary": "Kinas største elbilprodusent BYD rapporterte sin svakeste årlige salgsvekst på seks år som følge av beinhard innenlandsk konkurranse og priskrig. Samtidig opplevde selskapet en kraftig oppgang internasjonalt, med over 1,8 millioner solgte kjøretøy utenfor Kina.",
+    "why_it_matters": "Nedkjølingen i det kinesiske hjemmemarkedet tvinger kinesiske elbilprodusenter til å søke ekspansjon i Europa og andre markeder, noe som skjerper den globale konkurransen.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Konkurranse",
+      "effect": "Intensivert krafteksport fra kinesiske bilprodusenter kan presse marginene til etablerte europeiske og amerikanske bilkonsern som allerede sliter med svakere etterspørsel etter elbiler."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Fortsatt marginpress og priskrig i elbilsektoren kan skape vedvarende kursusikkerhet for børsnoterte bilprodusenter og deres underleverandører i månedene fremover."
+     }
+    ],
+    "sources": [
+     {
+      "name": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3F0anRGSmpMeW04MmQyWnczb01WLUQyaGRGakVBcUZ1eEYtVFJ1bDVSY0g4bV9kZ3k3RUZEY3l3S09DeW93cGRsZU1hOEc0VDlWYTlSY1Nqb2dtR1h2eGRzVkVaQXp2MlMxWEFnOXNCNDBHbVoyV0J1LXpMQ3pKWkhHeDRkb0VvLXEtMERFZzhpZEtVdndr0gGcAUFVX3lxTE9pTzE0a1dTbkE1clNOZ0dHbEZjbXlMQTA0elhJS1J5LXM4ZWdUNTNBTzdnanctSHhVa2I2SWJhMVdvRzl2bl9PNVRKenhoRWR6ZHRSUl9USXVwN25zZVRxMkp6SHJ1aVB0WFZuZTEycUVYTU8xQ1ZOa2hOMHJMdnlRQ184YmxzM2ZrZWVQTFlMZUxKQlQya2MxQncxWQ?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYmtyeU01RlVhbENrVlJfc3lBVTB0Uk5LNVpaajZxRVBNWlR0ZzhORzZLX1QtZ1AwZUI4MEVNTE44aTFnakhFU3FYeWtIRUFib1ViRHVCczB2UGlFUW10WWlhZkFXaF8tZTV2SDBzSTVzdWQxbTVXdjFiZFFDUndibzlRSjNQSFNwbG9IZG5sbWsydUM3eXhkU18tUDhpMTNGWW5IY3lqNHpRT1NwckxGeGtvQnAydw?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Arbeidsledigheten i sveitsisk banksektor på det høyeste nivået på over 30 år",
+    "summary": "Arbeidsledigheten blant bankansatte i Sveits har nådd et historisk høydepunkt etter vedvarende omstruktureringer og nedbemanninger. Krisen er sterkt preget av etterdønningene etter UBS sitt oppkjøp av Credit Suisse og bred kostnadskutt i internasjonal formuesforvaltning.",
+    "why_it_matters": "Sveits er verdens største forvalter av internasjonal formue, og sektorkrisen illustrerer strukturelle endringer og marginpress i global finans.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Arbeidsmarked",
+      "effect": "Strukturelle kutt og sammenslåinger tvinger høyt gasjerte finansspesialister til å omskolere seg eller søke muligheter i fremvoksende finanssentre utenfor Sveits."
+     },
+     {
+      "area": "Næringsliv",
+      "effect": "Bankenes aggressive kostnadskutt kan styrke egenkapitalavkastningen på sikt, men redusert konkurranse i formuesforvaltning kan svekke tjenestetilbudet for internasjonale velstående kunder."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRXJiakxhUXVVamlyT3o1dk5ET0hqRFBVTlZNMVFnS2N6ZXB6cjJKcWdxQmo1cHdMd2hSMXhGTkhfRlBOeFFNOTF5Xzdjc3lfT2s0OXRJaHcwMmx5MS1xYWNOb29LRjBxajNBalZ2ZUVTOHROaU9ibTZYYWVGeVFybmJrSTQ?oc=5",
+      "paywall": true
+     },
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR3pmSWk0MVhxdTY4ejFMVFh6cG0zSlNvdk05OEtPT1BST0w5OEc1VGNWQjhGWlJ4Mkt3RFl5UXlFUm5WV0QtcjJGS2hBcG5WRDFTSW5OQVBQRW9xUjlwbFBEMHUteG1EUGwtd3VxVWx3UTByd205UnVkZ0x1V2laVEk0Sk84WmNPTDRxaDVMcWJNTXMtWExkYVdBQWZPcm1USjZPcDhDNjdibVByZF9ReVhR?oc=5",
+      "paywall": true
+     }
+    ]
+   },
+   {
+    "title": "Ny gigantkonkurs i Kina med krav på 1.800 milliarder kroner",
+    "summary": "En ny storstilt konkurs har rammet Kinas eiendoms- og gjeldssektor, med samlede kreditorkrav på over 1 800 milliarder kroner. Hendelsen bekrefter at de alvorlige balanseproblemene i landets bygg- og eiendomsmarked fortsatt ikke er løst.",
+    "why_it_matters": "Kinas eiendomssektor har tradisjonelt vært en motor for global råvareetterspørsel, og uløste gjeldsfloker demper landets økonomiske vekstutsikter.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Energi og råvarer",
+      "effect": "Fortsatt oppbremsing i kinesisk byggeaktivitet kan legge en demper på den globale etterspørselen etter industrimetaller som jernmalm og stål."
+     },
+     {
+      "area": "Aksjemarkedet",
+      "effect": "Kreditortap og usikkerhet i kinesisk finanssektor kan øke risikopremiene for internasjonale investorer med eksponering mot fremvoksende asiatiske markeder."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Finansavisen",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON1RJZ3psZGhtVUZFMHVYQ19qd0xPZC11TmVFRTBjR3NHbTBkZUhwZ0tvbTl1M3R6SEQyTjJqVHZzeGMxRnBsSzBVQ3IxNGtxV1dMQ3ZmN1l2ZmEwUFh2eURXU2VVRjZJSzhqb3pTb05FSEQ0WHhvd19ZUGVBSndKUlVad3ZlQXRuWmZjMVE0LTlOQmpIZlhKRzVJU2luWHMwa2JZeGMzSWFON2hXUW5BdE1BNGVKSldoXzhV?oc=5",
+      "paywall": true
+     }
+    ]
+   }
+  ],
+  "general_stories": [
+   {
+    "title": "Storbritannias historiske forbud mot tobakk trer i kraft for nye generasjoner",
+    "summary": "Personer som fyller 18 år i Storbritannia fra og med 1. januar 2027, vil aldri kunne kjøpe tobakksvarer lovlig. Lovverket hever aldersgrensen med ett år hvert år for å skape landets første røykfrie generasjon.",
+    "why_it_matters": "Tiltaket gjør Storbritannia til det første landet i Europa med et generasjonsforbud mot tobakk, og ordningen følges nøye som en mulig modell for andre vestlige helsemyndigheter.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Regulering",
+      "effect": "Forbudet kan over tid redusere belastningen på det britiske helsevesenet betraktelig, men kan samtidig skape grobunn for et voksende illegalt marked for smuglersigaretter."
+     }
+    ],
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+      "paywall": false
+     },
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Minst 14 drept i nye israelske angrep på Gazastripen",
+    "summary": "Fortsatte israelske luftangrep på Gazastripen tok livet av minst 14 palestinere på årets første dag, inkludert en familie på syv personer. Angrepene fant sted samtidig som titusenvis av demonstranter samlet seg i Istanbul for å protestere mot krigføringen.",
+    "why_it_matters": "De uavbrutte kamphandlingene opprettholder en alvorlig humanitær krise og hindrer fremgang mot en våpenhvile i regionen.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Geopolitikk",
+      "effect": "Fortsatte militære operasjoner og høye sivile tapstall svekker utsiktene til snarlige diplomatiske løsninger og opprettholder regional sikkerhetsrisiko i Midtøsten."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
+      "paywall": false
+     }
+    ]
+   },
+   {
+    "title": "Voldsomt vintervær og snøstorm rammer California",
+    "summary": "En langvarig vinterstorm har rammet det sørlige California med store nedbørsmengder og snøstormforhold i fjellet på nyttårsdagen. Uværet har ført til stengte veier, strømbrudd og vanskelige redningsforhold for lokale myndigheter.",
+    "why_it_matters": "Uværet rammer USAs mest folkerike delstat og synliggjør sårbarheten i transport- og strømnettet i møte med kraftige vintersystemer.",
+    "region": "Verden",
+    "impact": [
+     {
+      "area": "Samfunn",
+      "effect": "Omfattende oversvømmelser og snøkaos kan føre til store materielle skader på infrastruktur og skape betydelige forsinkelser for lokal transport og forsyningskjeder."
+     }
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5",
+      "paywall": false
+     },
+     {
+      "name": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckZYanM5R3A1MjZsRzdUQm5oZUJLa05LOEEwVTRLQU5hNTJ3eG5yMUFWSzhpNHM4eWJ4RjZnc2FDdnpOaGRlMlFRcWNoX2dtUTQ4c3o1NFl3VXZQdlJZRFJid2ZwTEJrTnRjNVVIeGcwVDhiZExPdTVIdm51d1pFRTJyNG1yZ1hsbXg0NTd3?oc=5",
+      "paywall": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-31-08",
   "hour": 8,
   "date": "2026-12-31",
@@ -1263,130 +1628,5 @@
     ]
    }
   ]
- },
- {
-  "id": "2026-12-27-08",
-  "hour": 8,
-  "date": "2026-12-27",
-  "generated": "27.12.2026 15:05",
-  "market_checked": "27.12.2026 15:05",
-  "markets": [
-   {
-    "name": "Brent-olje",
-    "symbol": "BZ=F",
-    "unit": "USD/fat",
-    "value": 87.94,
-    "change_pct": 0.0,
-    "timestamp": "24.12 kl. 19:43",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Oslo Børs (OSEBX)",
-    "symbol": "^OSEBX",
-    "unit": "indekspoeng",
-    "value": 2154.98,
-    "change_pct": 0.0,
-    "timestamp": "23.12 kl. 00:00",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "S&P 500",
-    "symbol": "^GSPC",
-    "unit": "indekspoeng",
-    "value": 7430.93,
-    "change_pct": 0.0,
-    "timestamp": "24.12 kl. 19:41",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Nasdaq Composite",
-    "symbol": "^IXIC",
-    "unit": "indekspoeng",
-    "value": 25187.15,
-    "change_pct": 0.0,
-    "timestamp": "24.12 kl. 20:15",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Dow Jones",
-    "symbol": "^DJI",
-    "unit": "indekspoeng",
-    "value": 50539.15,
-    "change_pct": 0.0,
-    "timestamp": "24.12 kl. 19:50",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "STOXX Europe 600",
-    "symbol": "^STOXX",
-    "unit": "indekspoeng",
-    "value": 658.61,
-    "change_pct": 0.0,
-    "timestamp": "24.12 kl. 18:00",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Nikkei 225",
-    "symbol": "^N225",
-    "unit": "indekspoeng",
-    "value": 60245.04,
-    "change_pct": 0.0,
-    "timestamp": "25.12 kl. 07:45",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   },
-   {
-    "name": "Hang Seng",
-    "symbol": "^HSI",
-    "unit": "indekspoeng",
-    "value": 22697.41,
-    "change_pct": 0.0,
-    "timestamp": "24.12 kl. 05:09",
-    "previous_missing": false,
-    "status": "Stengt – siste handel"
-   }
-  ],
-  "overview": "Globale handels- og teknologispenninger tilspisser seg ettersom Kina forbereder mottiltak mot amerikanske restriksjoner, samtidig som geopolitisk uro i Midtøsten fortsetter å tære på regionale statsfinanser. Her hjemme skaper datasentres planer om egne gasskraftverk debatt om kraftbalansen, mens en datasikkerhetshendelse hos DNB Finans setter fokus på sårbarheter i finanssektoren.",
-  "stories": [
-   {
-    "title": "Kina fullfører gransking av handelshindre og varsler mottiltak mot USA",
-    "summary": "Kinesiske myndigheter har fullført undersøkelser av påståtte amerikanske handelshindre, men holder foreløpig tilbake de endelige konklusjonene. Samtidig advarer Beijing om mottiltak mot skjerpede amerikanske eksportrestriksjoner for databrikker, noe kinesiske myndigheter frykter kan skape kaos i de globale forsyningskjedene.",
-    "why_it_matters": "En eskalering i handelskonflikten mellom verdens to største økonomier kan forstyrre internasjonale verdikjeder for teknologi og ramme global vekst.",
-    "region": "Verden",
-    "impact": [
-     {
-      "area": "Handel",
-      "effect": "Nye gjensidige restriksjoner og tollbarrierer kan forsinke leveranser av avansert teknologi og tvinge globale selskaper til kostbare omlegginger av forsyningskjeder."
-     },
-     {
-      "area": "Næringsliv",
-      "effect": "Europeiske og asiatiske teknologibedrifter risikerer å havne i en krevende skvis dersom eksportregler tvinger dem til å velge mellom amerikanske og kinesiske markeder."
-     },
-     {
-      "area": "Aksjemarkedet",
-      "effect": "Økt geopolitisk usikkerhet rundt halvledersektoren kan føre til forhøyet volatilitet og dempet risikovilje blant investorer i globale vekstaksjer."
-     }
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
-      "paywall": false
-     },
-     {
-      "name": "CNBC International",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTUZIbm9xR3JXQVlsS3NHNko0MG5XYzFxWEVHZFJBRWVNOUJhWC0xNVVDVDhNcFYyemdXbHlEZDhsbkt1Y0RVQXBZbnlXdWhfWlFqbHdKNjdVbnNlU1Z4NEtGaFRNMmlLWHp3b2tyYk40WGFFYjJqQXhvM1VtNDA3RG9nbU9fNXYzbEdKZnVBS3g4Q1lKS25JUDdwcHPSAaIBQVVfeXFMTnl4LU1ORTJUQ3pEZ05CelhsZFZodldvUzRRMWxxZmhZZ0pkTW9pQ2xNTUJDMlJQT3JaeDU5UkN0MDdCMGFXQkV2VUZ0N2RBSHh5clhhZFF2Y3NtTEJnODhsRGhFcE5IcG9veVZZNHBmalRpZFoxZUstSkUyM0RpOGtaRDM3VTNYeDRmbndlejIyMnhyOEF5UjFuOVhaYk1ibFFn?oc=5},{",
-      "paywall": true
-     }
-    ]
-   }
-  ],
-  "general_stories": []
  }
 ]
